@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: Learn GDScript From Zero\n"
 "Report-Msgid-Bugs-To: https://github.com/GDQuest/learn-gdscript\n"
 "POT-Creation-Date: 2026-01-21 11:55+0100\n"
-"PO-Revision-Date: 2026-10-06 19:14+0000\n"
-"Last-Translator: Matias Särs <m7s@tutanota.com>\n"
+"PO-Revision-Date: 2026-11-29 19:30+0000\n"
+"Last-Translator: bittin1ddc447d824349b2 <bittin1ddc447d824349b2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/learn-gdscript-from-zero/supplementary/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Generated-By: Babel 2.10.3\n"
-"X-Generator: Weblate 2026.10.1.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: script_checking/error_database.csv
 msgid "error_explanation"
@@ -61,29 +61,28 @@ msgid "If you wrote some conditions or a piece of code that is meant to produce 
 msgstr "Om du har skrivit några villkor eller en kodsnutt som är avsedd att ge ett värde, se till att spara resultatet i en variabel eller använda det i ett [code]if[/code]-uttryck eller något annat som utnyttjar värdet."
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "You get this error when you use the result of a function that doesn't return a value."
-msgstr "Det här felet uppstår när du använder ett specialtecken som GDScript inte känner igen."
+msgstr "Du får det här felet när du använder resultatet av en funktion som inte returnerar ett värde."
 
 #: script_checking/error_database.csv
 msgid "Some functions only do an action, like [code]rotate()[/code] or [code]move_local_x()[/code]. These functions return no result, so there is no value to use in a calculation or to store in a variable."
-msgstr ""
+msgstr "Vissa funktioner utför bara en handling, som [code]rotate()[/code] eller [code]move_local_x()[/code]. Dessa funktioner returnerar inget resultat, så det finns inget värde att använda i en beräkning eller att lagra i en variabel."
 
 #: script_checking/error_database.csv
 msgid "For example, if you write [code]rotate(2) * delta[/code], you are asking Godot to multiply the result of [code]rotate(2)[/code] by [code]delta[/code]. But [code]rotate()[/code] doesn't return any result; it only rotates a sprite. So there is nothing to multiply by delta and you get this error."
-msgstr ""
+msgstr "Om du till exempel skriver [code]rotate(2) * delta[/code], ber du Godot att multiplicera resultatet av [code]rotate(2)[/code] med [code]delta[/code]. Men [code]rotate()[/code] returnerar inget resultat; den roterar bara en sprite. Det finns alltså ingenting att multiplicera med [code]delta[/code], och därför får du det här felet."
 
 #: script_checking/error_database.csv
 msgid "To solve this problem, you need to use a function that returns a value in your code or make the calculation somewhere else without using the result of a function call."
-msgstr ""
+msgstr "För att lösa detta problem behöver du använda en funktion som returnerar ett värde i din kod, eller utföra beräkningen på annat håll utan att använda resultatet av ett funktionsanrop."
 
 #: script_checking/error_database.csv
 msgid "For example, instead of writing [code]rotate(2) * delta[/code], you would write [code]rotate(2 * delta)[/code]."
-msgstr ""
+msgstr "Till exempel, istället för att skriva [code]rotate(2) * delta[/code], skriver du [code]rotate(2 * delta)[/code]."
 
 #: script_checking/error_database.csv
 msgid "If you're not sure if a function returns a value, check the code reference."
-msgstr ""
+msgstr "Om du är osäker på om en funktion returnerar ett värde, kontrollera kodreferensen."
 
 #: script_checking/error_database.csv
 msgid "You get this error when you put parentheses [code]()[/code] after a variable, as if you were calling a function."
@@ -955,7 +954,7 @@ msgstr "Förvarar hur många celler som finns på bredden ([code]board_size.x[/c
 
 #: course/documentation.csv
 msgid "any"
-msgstr ""
+msgstr "any"
 
 #: course/documentation.csv
 msgid "String"
