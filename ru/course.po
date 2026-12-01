@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Learn GDScript From Zero\n"
 "Report-Msgid-Bugs-To: https://github.com/GDQuest/learn-gdscript\n"
 "POT-Creation-Date: 2026-01-21 11:55+0100\n"
-"PO-Revision-Date: 2026-11-29 16:51+0000\n"
+"PO-Revision-Date: 2026-12-01 14:51+0000\n"
 "Last-Translator: Ruslan Sychev <rsdwtf@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/learn-gdscript-from-zero/course/ru/>\n"
 "Language: ru\n"
@@ -1837,7 +1837,7 @@ msgstr "Ваша функция должна переместиться впер
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
 msgid "Remember that the turtle only knows a few functions: [code]move_forward()[/code] to draw a straight line and [code]turn_right()[/code] to the right. Call these functions with the correct arguments to draw the square."
-msgstr ""
+msgstr "Помните, что черепашка умеет выполнять только несколько функций: [code]move_forward()[/code] для рисования прямой линии и [code]turn_right()[/code] для поворота направо. Вызовите эти функции с правильными аргументами, чтобы нарисовать квадрат."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
@@ -2248,7 +2248,7 @@ msgstr "Вам нужно изменить положение X у черепа�
 #. TRANSLATORS: Practice hint
 #: course/lesson-7-member-variables/lesson.bbcode:133
 msgid "To change the turtle's position to 100 pixels on the X axis, write [code]position.x = 100[/code]. You can write [code]position.y = 100[/code] to move the turtle to 100 pixels on the Y axis."
-msgstr ""
+msgstr "Чтобы переместить черепашку на 100 пикселей по оси X, напишите [code]position.x = 100[/code]. Чтобы переместить черепашку на 100 пикселей по оси Y, напишите [code]position.y = 100[/code]."
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-8-defining-variables/lesson.bbcode:1
@@ -2631,7 +2631,7 @@ msgstr "Определите функцию [code]heal()[/code] с помощь�
 #. TRANSLATORS: Practice hint
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:74
 msgid "The first line is [code]func heal(amount):[/code]"
-msgstr ""
+msgstr "Первая строка: [code]func heal(amount):[/code]"
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-10-the-game-loop/lesson.bbcode:1
@@ -3354,7 +3354,7 @@ msgstr "Не забудьте использовать её в функции [c
 #. TRANSLATORS: Practice hint
 #: course/lesson-12-using-variables/lesson.bbcode:85
 msgid "To define the variable, use [code]var angular_speed = 4[/code]"
-msgstr ""
+msgstr "Чтобы объявить переменную, используйте [code]var angular_speed = 4[/code]"
 
 #. TRANSLATORS: Practice title
 #: course/lesson-12-using-variables/lesson.bbcode:107
@@ -3384,12 +3384,12 @@ msgstr "Ой-ёй! Здесь что-то не так. Можете это ис�
 #. TRANSLATORS: Practice hint
 #: course/lesson-12-using-variables/lesson.bbcode:107
 msgid "You need to make [code]angular_speed[/code] script-wide so it's available to all functions"
-msgstr ""
+msgstr "Вам нужно сделать [code]angular_speed[/code] общедоступным, чтобы он был доступен для всех функций"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-12-using-variables/lesson.bbcode:107
 msgid "Define [code]angular_speed[/code] at the top of the script instead"
-msgstr ""
+msgstr "Вместо этого определите [code]angular_speed[/code] в верхней части скрипта"
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-13-conditions/lesson.bbcode:1
@@ -3613,17 +3613,17 @@ msgstr "Использование условий"
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "Each [code]if[/code] statement below has a wrong comparison sign. Fix the comparison signs so every condition is [code]true[/code] and every [code]print()[/code] message runs."
-msgstr ""
+msgstr "В каждом приведенном ниже операторе [code]if[/code] использован неправильный знак сравнения. Исправьте знаки сравнения так, чтобы каждое условие было [code]true[/code] и выполнялось каждое сообщение [code]print()[/code]."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "Only change the comparison signs ([code]>[/code], [code]<[/code], [code]==[/code], [code]!=[/code]). Do not change the values or the messages."
-msgstr ""
+msgstr "Изменяйте только знаки сравнения ([code]>[/code], [code]<[/code], [code]==[/code], [code]!=[/code]). Не изменяйте значения или сообщения."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "Here are the four comparison signs and what they mean:"
-msgstr ""
+msgstr "Вот четыре знака сравнения и их значение:"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:107
@@ -3640,7 +3640,7 @@ msgstr "[ul] [code]>[/code] Больше [code]<[/code] Меньше [code]==[/c
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "For example, if [code]health[/code] is equal to [code]100[/code] and the message says \"health is greater than five,\" the correct comparison is [code]health > 5[/code], because 100 is greater than 5. That makes the condition evaluate to [code]true[/code] and print the message."
-msgstr ""
+msgstr "Например, если [code]health[/code] равно [code]100[/code], а в сообщении сказано «health больше пяти», то правильное сравнение будет [code]health > 5[/code], поскольку 100 больше 5. В результате условие оценивается как [code]true[/code], и сообщение выводится на экран."
 
 #. TRANSLATORS: Practice description
 #: course/lesson-13-conditions/lesson.bbcode:107
@@ -3651,17 +3651,17 @@ msgstr "Сравнение значений позволяет нам прини
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "Read each [code]print()[/code] message carefully. The message tells you what the comparison should mean. Then pick the sign that matches best."
-msgstr ""
+msgstr "Внимательно прочтите каждое сообщение [code]print()[/code]. В сообщении объясняется, что должно означать данное сравнение. Затем выберите знак, который лучше всего подходит."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "Remember: you only need to change the [code]>[/code], [code]<[/code], [code]==[/code], or [code]!=[/code] symbols. Do not change numbers or the [code]print()[/code] calls!"
-msgstr ""
+msgstr "Помните: вам нужно изменить только символы [code]>[/code], [code]<[/code], [code]==[/code] или [code]!=[/code]. Не изменяйте числа и сообщения [code]print()[/code]!"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "For the last line, \"not equal to seven\" means you need the [code]!=[/code] sign: [code]health != 7[/code]."
-msgstr ""
+msgstr "В последней строке выражение «не равно семи» означает, что вам нужен знак [code]!=[/code]: [code]health != 7[/code]."
 
 #. TRANSLATORS: Practice title
 #: course/lesson-13-conditions/lesson.bbcode:149
@@ -3707,7 +3707,7 @@ msgstr "Как бы нам ни хотелось, наш робот не дол�
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:149
 msgid "The starting code already adds the amount to the [code]health[/code] variable: [code]health += amount[/code] is already there. You need to add a check [b]after[/b] it, otherwise the health will overshoot your limit."
-msgstr ""
+msgstr "В исходном коде сумма уже добавляется к переменной [code]health[/code]: строка [code]health += amount[/code] уже присутствует. Вам нужно добавить проверку [b]после[/b] неё, иначе значение health превысит установленный лимит."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:149
@@ -3718,7 +3718,7 @@ msgstr "Используйте [code]if health > 80:[/code], чтобы опре
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:149
 msgid "Inside that [code]if[/code] block, set health back to the limit: [code]health = 80[/code]. That's how you limit the value."
-msgstr ""
+msgstr "Внутри блока [code]if[/code] верните значение здоровья к максимальному значению: [code]health = 80[/code]. Так вы ограничиваете значение."
 
 #. TRANSLATORS: Practice title
 #: course/lesson-13-conditions/lesson.bbcode:178
@@ -3758,6 +3758,9 @@ msgid ""
 "[code]take_damage(10)[/code]\n"
 "[code]take_damage(10)[/code]"
 msgstr ""
+"[code]take_damage(10)[/code]\n"
+"[code]take_damage(10)[/code]\n"
+"[code]take_damage(10)[/code]"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:178
@@ -3773,7 +3776,7 @@ msgstr "Наличие отрицательного значения здоро�
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:178
 msgid "Start by subtracting the damage: [code]health -= amount[/code]. This is how you apply damage."
-msgstr ""
+msgstr "Начнем с вычитания урона: [code]health -= amount[/code]. Именно так наносится урон."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:178
