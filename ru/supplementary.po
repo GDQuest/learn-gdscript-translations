@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: Learn GDScript From Zero\n"
 "Report-Msgid-Bugs-To: https://github.com/GDQuest/learn-gdscript\n"
 "POT-Creation-Date: 2026-01-21 11:55+0100\n"
-"PO-Revision-Date: 2026-09-25 07:51+0000\n"
-"Last-Translator: Teijo <kpyk99@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 10:39+0000\n"
+"Last-Translator: Безрукавый максим Денисович <max6722867@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/learn-gdscript-from-zero/supplementary/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -18,135 +18,131 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.10.3\n"
-"X-Generator: Weblate 2026.10.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: script_checking/error_database.csv
 msgid "error_explanation"
-msgstr "error_explanation"
+msgstr "объяснение_ошибки"
 
 #: script_checking/error_database.csv
 msgid "error_suggestion"
-msgstr "error_suggestion"
+msgstr "совет_по_исправлению"
 
 #: script_checking/error_database.csv
 msgid "You get this error when:"
-msgstr ""
+msgstr "Ты получаешь эту ошибку, когда:"
 
 #: script_checking/error_database.csv
 msgid "[ul]"
-msgstr ""
+msgstr "[ul]"
 
 #: script_checking/error_database.csv
 msgid "You write a function inside another function."
-msgstr ""
+msgstr "Ты пишешь одну функцию внутри другой функции."
 
 #: script_checking/error_database.csv
 msgid "You write a piece of code that calculates a value, but that value is not used or assigned to a variable."
-msgstr ""
+msgstr "Ты пишешь фрагмент кода, который вычисляет значение, но это значение нигде не используется и не присваивается переменной."
 
 #: script_checking/error_database.csv
 msgid "[/ul]"
-msgstr ""
+msgstr "[/ul]"
 
 #: script_checking/error_database.csv
 msgid "The error means that you have a piece of code that's not having any effect because it is not used or placed in the correct context."
-msgstr ""
+msgstr "Эта ошибка означает, что у тебя есть фрагмент кода, который не оказывает никакого эффекта, потому что он не используется или находится не в том контексте."
 
 #: script_checking/error_database.csv
 msgid "If you wrote a function inside of another function, extract the inner function, place it later in your code, and remove the indentation."
-msgstr ""
+msgstr "Если ты написал одну функцию внутри другой, вынеси внутреннюю функцию, размести её ниже в коде и убери отступ."
 
 #: script_checking/error_database.csv
 msgid "If you wrote some conditions or a piece of code that is meant to produce a value, make sure to store the result in a variable or use it in an [code]if[/code] statement or something that will use the value."
-msgstr ""
+msgstr "Если ты написал условия или фрагмент кода, который должен возвращать значение, обязательно сохрани результат в переменной или используй его в инструкции [code]if[/code] либо в другом месте, где это значение будет использоваться."
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "You get this error when you use the result of a function that doesn't return a value."
-msgstr "Вы получаете эту ошибку, когда используете специальный символ, который GDScript не распознаёт."
+msgstr "Ты получаешь эту ошибку, когда используешь результат функции, которая ничего не возвращает."
 
 #: script_checking/error_database.csv
 msgid "Some functions only do an action, like [code]rotate()[/code] or [code]move_local_x()[/code]. These functions return no result, so there is no value to use in a calculation or to store in a variable."
-msgstr ""
+msgstr "Некоторые функции просто выполняют действие, например [code]rotate()[/code] или [code]move_local_x()[/code]. Такие функции ничего не возвращают, поэтому их результат нельзя использовать в вычислениях или сохранять в переменной."
 
 #: script_checking/error_database.csv
 msgid "For example, if you write [code]rotate(2) * delta[/code], you are asking Godot to multiply the result of [code]rotate(2)[/code] by [code]delta[/code]. But [code]rotate()[/code] doesn't return any result; it only rotates a sprite. So there is nothing to multiply by delta and you get this error."
-msgstr ""
+msgstr "Например, если ты напишешь [code]rotate(2) * delta[/code], ты попросишь Godot умножить результат [code]rotate(2)[/code] на [code]delta[/code]. Но [code]rotate()[/code] ничего не возвращает — она только поворачивает спрайт. Поэтому умножать на delta нечего, и ты получаешь эту ошибку."
 
 #: script_checking/error_database.csv
 msgid "To solve this problem, you need to use a function that returns a value in your code or make the calculation somewhere else without using the result of a function call."
-msgstr ""
+msgstr "Чтобы решить эту проблему, тебе нужно использовать в коде функцию, которая возвращает значение, или выполнить вычисление отдельно, не используя результат вызова функции."
 
 #: script_checking/error_database.csv
 msgid "For example, instead of writing [code]rotate(2) * delta[/code], you would write [code]rotate(2 * delta)[/code]."
-msgstr ""
+msgstr "Например, вместо того чтобы писать [code]rotate(2) * delta[/code], ты можешь написать [code]rotate(2 * delta)[/code]."
 
 #: script_checking/error_database.csv
 msgid "If you're not sure if a function returns a value, check the code reference."
-msgstr ""
+msgstr "Если ты не уверен, возвращает ли функция значение, проверь справочник по коду."
 
 #: script_checking/error_database.csv
 msgid "You get this error when you put parentheses [code]()[/code] after a variable, as if you were calling a function."
-msgstr ""
+msgstr "Ты получаешь эту ошибку, когда ставишь круглые скобки [code]()[/code] после переменной, как будто вызываешь функцию."
 
 #: script_checking/error_database.csv
 msgid "The parentheses tell Godot to call that name as a function. The problem is that the variable holds a value like a number, a string, part of a vector, etc., and not a function, so you cannot call it as a function."
-msgstr ""
+msgstr "Круглые скобки указывают Godot вызвать это имя как функцию. Проблема в том, что переменная хранит значение, например число, строку, часть вектора и т. д., а не функцию. Поэтому ты не можешь вызвать её как функцию."
 
 #: script_checking/error_database.csv
 msgid "For example, [code]position.x[/code] is a [code]float[/code]. Writing [code]position.x()[/code] makes Godot try to call a function named [code]x[/code]."
-msgstr ""
+msgstr "Например, [code]position.x[/code] — это значение типа [code]float[/code]. Запись [code]position.x()[/code] заставляет Godot попытаться вызвать функцию с именем [code]x[/code]."
 
 #: script_checking/error_database.csv
 msgid "Look at the name right before the parentheses in the error message, and remove those parentheses."
-msgstr ""
+msgstr "Посмотри на имя непосредственно перед скобками в сообщении об ошибке и удали эти скобки."
 
 #: script_checking/error_database.csv
 msgid "If you want to [b]store or change[/b] a value, use the [b]=[/b] symbol. For example, [code]health = 10[/code] or [code]position.x = 100.0[/code]."
-msgstr ""
+msgstr "Если ты хочешь **сохранить или изменить** значение, используй символ [b]=[/b]. Например, [code]health = 10[/code] или [code]position.x = 100.0[/code]."
 
 #: script_checking/error_database.csv
 msgid "If you meant to [b]use[/b] the value, write it without the parentheses. For example, [code]var new_health = health + 20[/code]."
-msgstr ""
+msgstr "Если ты хотел **использовать** значение, напиши его без круглых скобок. Например, [code]var new_health = health + 20[/code]."
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "This error message tells you that Godot couldn't find the member variable you're trying to access. There are two common reasons for this:"
-msgstr "Это сообщение об ошибке сообщает вам, что Godot не нашел функцию, которую вы пытаетесь вызвать. Либо это означает, что:"
+msgstr "Это сообщение об ошибке означает, что Godot не удалось найти переменную-член, к которой ты пытаешься обратиться. Для этого есть две распространённые причины:"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "1. There is a typo in the name of the member variable."
-msgstr "2. В названии функции, которую вы пытаетесь вызвать, допущена опечатка."
+msgstr "1. В имени переменной-члена допущена опечатка."
 
 #: script_checking/error_database.csv
 msgid "2. The value before the dot (.) is not the type of value you expect, so it does not have that member variable."
-msgstr ""
+msgstr "2. Значение перед точкой (.) имеет не тот тип, который ты ожидаешь, поэтому у него нет такой переменной-члена."
 
 #: script_checking/error_database.csv
 msgid "For example, let's say you have a variable representing a number of characters: [code]var character = 5[/code] and you try to access the [code]y[/code] member variable on it: [code]character.y[/code]. Because [code]character[/code] is a whole number, it has no [code]y[/code] member variable. The error message tells you the type it found ([code]int[/code] in this case)."
-msgstr ""
+msgstr "Например, допустим, у тебя есть переменная, представляющая количество персонажей: [code]var character = 5[/code], и ты пытаешься обратиться к её переменной-члену [code]y[/code]: [code]character.y[/code]. Поскольку [code]character[/code] — это целое число, у него нет переменной-члена [code]y[/code]. В сообщении об ошибке указан тип значения, который Godot обнаружил (в данном случае [code]int[/code])."
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "You also get this error when you try to access a member variable on a [code]null[/code] value (an empty variable)."
-msgstr "Вы получаете эту ошибку, когда пытаетесь присвоить значение тому, что не является переменной."
+msgstr "Вы также получаете эту ошибку, когда вы пытаетесь получить доступ к переменной члена на значение [код]нул[/code] (пустая переменная)."
 
 #: script_checking/error_database.csv
 msgid "Look at the value before the dot in the line with the error."
-msgstr ""
+msgstr "Посмотри на значение перед точкой в строке с ошибкой."
 
 #: script_checking/error_database.csv
 msgid "Make sure that the names before and after the dot have no typos. Any difference like a capital letter, one letter missing or being added, or letters being swapped can cause this error."
-msgstr ""
+msgstr "Убедись, что в именах до и после точки нет опечаток. Любое отличие — например, заглавная буква, пропущенная или лишняя буква либо перестановка букв — может вызвать эту ошибку."
 
 #: script_checking/error_database.csv
 msgid "If the value is the wrong type, check where it comes from. Is it a [code]Vector2[/code] or [code]int[/code]? A [code]Vector2[/code] has [code]x[/code] and [code]y[/code] member variables, but an [code]int[/code] does not."
-msgstr ""
+msgstr "Если значение имеет неправильный тип, проверь, откуда оно берётся. Это [code]Vector2[/code] или [code]int[/code]? У [code]Vector2[/code] есть переменные-члены [code]x[/code] и [code]y[/code], а у [code]int[/code] их нет."
 
 #: script_checking/error_database.csv
 msgid "This error message tells you that Godot did not find the function you are trying to call. This either means that:"
-msgstr "Это сообщение об ошибке сообщает вам, что Godot не нашел функцию, которую вы пытаетесь вызвать. Либо это означает, что:"
+msgstr "Это сообщение об ошибке означает, что Godot не удалось найти функцию, которую ты пытаешься вызвать. Это означает одно из двух:"
 
 #: script_checking/error_database.csv
 msgid "1. The function does not exist."
@@ -154,7 +150,7 @@ msgstr "1. Функция не существует."
 
 #: script_checking/error_database.csv
 msgid "2. There is a typo in the name of the function you are trying to call."
-msgstr "2. В названии функции, которую вы пытаетесь вызвать, допущена опечатка."
+msgstr "2. В имени функции, которую ты пытаешься вызвать, допущена опечатка."
 
 #: script_checking/error_database.csv
 msgid "While we humans can read words even when they are spelled incorrectly, the computer only understands exact matches. For a computer, [i]3[/i] and [i]three[/i] or [i]foward[/i] (missing an [i]r[/i]) and [i]forward[/i] are not the same thing."
@@ -206,11 +202,11 @@ msgstr "Чтобы получить доступ к подкомпоненту [
 
 #: script_checking/error_database.csv
 msgid "[code]for cell_position in cell_positions_array:"
-msgstr "[code]for cell_position in cell_positions_array:"
+msgstr "[код] для позиции в сотовой позиции аррей:"
 
 #: script_checking/error_database.csv
 msgid "    cell_position.x += 1.0[/code]"
-msgstr "    cell_position.x += 1.0[/code]"
+msgstr "    cell position.x += 1.0[/code]"
 
 #: script_checking/error_database.csv
 msgid "You get this error when you try to assign a value to something that is not a variable."
