@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Learn GDScript From Zero\n"
 "Report-Msgid-Bugs-To: https://github.com/GDQuest/learn-gdscript\n"
 "POT-Creation-Date: 2026-01-21 11:55+0100\n"
-"PO-Revision-Date: 2026-12-05 08:02+0000\n"
+"PO-Revision-Date: 2026-12-05 10:39+0000\n"
 "Last-Translator: Безрукавый максим Денисович <max6722867@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/learn-gdscript-from-zero/supplementary/ru/>\n"
 "Language: ru\n"
@@ -22,11 +22,11 @@ msgstr ""
 
 #: script_checking/error_database.csv
 msgid "error_explanation"
-msgstr "error_explanation"
+msgstr "объяснение_ошибки"
 
 #: script_checking/error_database.csv
 msgid "error_suggestion"
-msgstr "error_suggestion"
+msgstr "совет_по_исправлению"
 
 #: script_checking/error_database.csv
 msgid "You get this error when:"
@@ -110,11 +110,11 @@ msgstr "Если ты хотел **использовать** значение, 
 
 #: script_checking/error_database.csv
 msgid "This error message tells you that Godot couldn't find the member variable you're trying to access. There are two common reasons for this:"
-msgstr "Это сообщение об ошибке сообщает вам, что Godot не нашел функцию, которую вы пытаетесь вызвать. Либо это означает, что:"
+msgstr "Это сообщение об ошибке означает, что Godot не удалось найти переменную-член, к которой ты пытаешься обратиться. Для этого есть две распространённые причины:"
 
 #: script_checking/error_database.csv
 msgid "1. There is a typo in the name of the member variable."
-msgstr "2. В названии функции, которую вы пытаетесь вызвать, допущена опечатка."
+msgstr "1. В имени переменной-члена допущена опечатка."
 
 #: script_checking/error_database.csv
 msgid "2. The value before the dot (.) is not the type of value you expect, so it does not have that member variable."
@@ -125,9 +125,8 @@ msgid "For example, let's say you have a variable representing a number of chara
 msgstr "Например, допустим, у тебя есть переменная, представляющая количество персонажей: [code]var character = 5[/code], и ты пытаешься обратиться к её переменной-члену [code]y[/code]: [code]character.y[/code]. Поскольку [code]character[/code] — это целое число, у него нет переменной-члена [code]y[/code]. В сообщении об ошибке указан тип значения, который Godot обнаружил (в данном случае [code]int[/code])."
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "You also get this error when you try to access a member variable on a [code]null[/code] value (an empty variable)."
-msgstr "Вы получаете эту ошибку, когда пытаетесь присвоить значение тому, что не является переменной."
+msgstr "Вы также получаете эту ошибку, когда вы пытаетесь получить доступ к переменной члена на значение [код]нул[/code] (пустая переменная)."
 
 #: script_checking/error_database.csv
 msgid "Look at the value before the dot in the line with the error."
@@ -143,7 +142,7 @@ msgstr "Если значение имеет неправильный тип, п
 
 #: script_checking/error_database.csv
 msgid "This error message tells you that Godot did not find the function you are trying to call. This either means that:"
-msgstr "Это сообщение об ошибке сообщает вам, что Godot не нашел функцию, которую вы пытаетесь вызвать. Либо это означает, что:"
+msgstr "Это сообщение об ошибке означает, что Godot не удалось найти функцию, которую ты пытаешься вызвать. Это означает одно из двух:"
 
 #: script_checking/error_database.csv
 msgid "1. The function does not exist."
@@ -151,7 +150,7 @@ msgstr "1. Функция не существует."
 
 #: script_checking/error_database.csv
 msgid "2. There is a typo in the name of the function you are trying to call."
-msgstr "2. В названии функции, которую вы пытаетесь вызвать, допущена опечатка."
+msgstr "2. В имени функции, которую ты пытаешься вызвать, допущена опечатка."
 
 #: script_checking/error_database.csv
 msgid "While we humans can read words even when they are spelled incorrectly, the computer only understands exact matches. For a computer, [i]3[/i] and [i]three[/i] or [i]foward[/i] (missing an [i]r[/i]) and [i]forward[/i] are not the same thing."
@@ -203,11 +202,11 @@ msgstr "Чтобы получить доступ к подкомпоненту [
 
 #: script_checking/error_database.csv
 msgid "[code]for cell_position in cell_positions_array:"
-msgstr "[code]for cell_position in cell_positions_array:"
+msgstr "[код] для позиции в сотовой позиции аррей:"
 
 #: script_checking/error_database.csv
 msgid "    cell_position.x += 1.0[/code]"
-msgstr "    cell_position.x += 1.0[/code]"
+msgstr "    cell position.x += 1.0[/code]"
 
 #: script_checking/error_database.csv
 msgid "You get this error when you try to assign a value to something that is not a variable."
