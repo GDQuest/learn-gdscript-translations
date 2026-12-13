@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Learn GDScript From Zero\n"
 "Report-Msgid-Bugs-To: https://github.com/GDQuest/learn-gdscript\n"
 "POT-Creation-Date: 2026-01-21 11:55+0100\n"
-"PO-Revision-Date: 2026-12-13 03:33+0000\n"
+"PO-Revision-Date: 2026-12-13 13:09+0000\n"
 "Last-Translator: SeyhaLite <seyhalite@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Khmer (Central) <https://hosted.weblate.org/projects/learn-gdscript-from-zero/course/km/>\n"
 "Language: km\n"
@@ -1803,7 +1803,7 @@ msgstr "Function របស់អ្នកត្រូវ ផ្លាស់ទ�
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
 msgid "Remember that the turtle only knows a few functions: [code]move_forward()[/code] to draw a straight line and [code]turn_right()[/code] to the right. Call these functions with the correct arguments to draw the square."
-msgstr ""
+msgstr "សូមចងចាំថា អណ្តើកស្គាល់តែអនុគមន៍មួយចំនួនប៉ុណ្ណោះ៖ [code]move_forward()[/code] ដើម្បីគូរបន្ទាត់ត្រង់ និង [code]turn_right()[/code] ដើម្បីបត់ទៅស្តាំ។ សូមហៅអនុគមន៍ទាំងនេះដោយផ្តល់អាគុយម៉ង់ត្រឹមត្រូវ ដើម្បីគូរការ៉េ។"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
@@ -2487,14 +2487,8 @@ msgstr "ដោយសន្មត់ថា amount ជាចំនួនវិជ�
 
 #. TRANSLATORS: Quiz explanation
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:36
-#, fuzzy
 msgid "Both of these lines increase the [code]health[/code] of the robot by [code]amount[/code]."
-msgstr ""
-"បន្ទាត់កូដទាំងពីរនេះ សុទ្ធតែបង្កើន [code]health[/code] របស់រ៉ូបូត ដោយចំនួន [code]amount[/code] ដូចខាងក្រោម៖\n"
-"[code]\n"
-"health += amount\n"
-"health = health + amount\n"
-"[/code]"
+msgstr "បន្ទាត់កូដទាំងពីរនេះសុទ្ធតែបង្កើន [code]health[/code] របស់រ៉ូបូតចំនួន [code]amount[/code]។"
 
 #. TRANSLATORS: Quiz answer
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:36
@@ -2532,15 +2526,13 @@ msgstr "នៅក្នុងហ្គេម របស់យើង តួអង�
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:52
-#, fuzzy
 msgid "Add an instruction to the [code]take_damage()[/code] function so it subtracts [code]amount[/code] from the [code]health[/code] variable."
-msgstr "បន្ថែមក្នុង function [code]take_damage()[/code] ដើម្បីឱ្យវាដក [code]amount[/code] ចេញពី var [code]health[/code] ដែលបានកំណត់ទុកជាមុន។"
+msgstr "បន្ថែមការណែនាំមួយទៅក្នុងអនុគមន៍ [code]take_damage()[/code] ដើម្បីឱ្យវាដក [code]amount[/code] ចេញពីអថេរ [code]health[/code]។"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:52
-#, fuzzy
 msgid "I will call the [code]take_damage()[/code] function like this when you run the practice: [code]take_damage(50)[/code]"
-msgstr "បន្ថែមក្នុង function [code]take_damage()[/code] ដើម្បីឱ្យវាដក [code]amount[/code] ចេញពី var [code]health[/code] ដែលបានកំណត់ទុកជាមុន។"
+msgstr "ខ្ញុំនឹងហៅអនុគមន៍ [code]take_damage()[/code] ដូចនេះនៅពេលអ្នកដំណើរការការអនុវត្ត៖ [code]take_damage(50)[/code]"
 
 #. TRANSLATORS: Practice description
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:52
@@ -4555,63 +4547,58 @@ msgstr "ម្តងទៀតហើយ Robot បានសម្រេចចិ�
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "[b]Your task is to complete the [code]move_to_bottom()[/code] function to move the robot down to the bottom row.[/b]"
-msgstr "បំពេញ func [code]move_to_bottom()[/code] ដើម្បីឱ្យ​ robot ផ្លាស់ទីទៅផ្នែកខាងក្រោមនៃក្តារ។"
+msgstr "[b]ភារកិច្ចរបស់អ្នកគឺបំពេញអនុគមន៍ [code]move_to_bottom()[/code] ដើម្បីផ្លាស់ទីរ៉ូបូតចុះទៅជួរដេកខាងក្រោមបំផុត។[/b]"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "We store the robot's position on the board in a variable named [code]cell[/code]."
-msgstr "ចំណាំ៖ យើងផ្លាស់ទី robot រហូតដល់ទីតាំងរបស់វាតិចជាង ទទឹងក្តារមួយ ព្រោះយើង រាប់ក្រឡាចាប់ពី [code]0[/code]។"
+msgstr "យើងរក្សាទុកទីតាំងរបស់រ៉ូបូតនៅលើក្តារក្នុងអថេរមួយឈ្មោះថា [code]cell[/code]។"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "The board size is stored in a variable named [code]board_size[/code], which holds a [code]Vector2[/code] value."
 msgstr "ទំហំក្តារត្រូវបានរក្សាទុកក្នុងអថេរឈ្មោះ [code]board_size[/code] ដែលមានតម្លៃ [code]Vector2[/code]។"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "To move the robot, change [code]cell[/code] one step at a time. If you add [code]Vector2(0, 1)[/code] to [code]cell[/code], the robot will move down one row."
-msgstr ""
+msgstr "ដើម្បីផ្លាស់ទីរ៉ូបូត សូមផ្លាស់ប្តូរ [code]cell[/code] មួយជំហានម្តងៗ។ ប្រសិនបើអ្នកបូក [code]Vector2(0, 1)[/code] ទៅឱ្យ [code]cell[/code] រ៉ូបូតនឹងផ្លាស់ទីចុះក្រោមមួយជួរដេក។"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "Use a [code]for[/code] loop and the `[code]board_size[/code]` variable to make the function work for any board size."
-msgstr "ប្រើរង្វិល [code]while[/code] ដើម្បីផ្លាស់ទីរ៉ូបូមួយជំហានម្តង ដូច្នេះអនុគមន៍ដំណើរការសម្រាប់ទំហំក្តារណាមួយ។"
+msgstr "ប្រើរង្វិលជុំ [code]for[/code] និងអថេរ `[code]board_size[/code]` ដើម្បីធ្វើឱ្យអនុគមន៍ដំណើរការសម្រាប់ទំហំក្តារណាមួយ។"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "To check your code, I will call the [code]move_to_bottom()[/code] function. After calling it, [code]cell.y[/code] should be equal to [code]board_size.y - 1[/code]. This is the bottom row of the board."
-msgstr ""
+msgstr "ដើម្បីពិនិត្យកូដរបស់អ្នក ខ្ញុំនឹងហៅអនុគមន៍ [code]move_to_bottom()[/code]។ បន្ទាប់ពីហៅវារួច [code]cell.y[/code] គួរតែស្មើនឹង [code]board_size.y - 1[/code]។ នេះគឺជាជួរដេកខាងក្រោមបំផុតនៃក្តារ។"
 
 #. TRANSLATORS: Practice description
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "Use a for loop to move the robot from the top of the board to the bottom."
 msgstr "សូមប្រើប្រាស់ for loop ដើម្បីឱ្យ Robot ផ្លាស់ទីពីផ្នែកខាងលើនៃក្តារទៅផ្នែកខាងក្រោម។"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "The robot starts on row [code]0[/code] and has to get to the last row. Because rows are counted from [code]0[/code], the last row is [code]board_size.y - 1[/code]."
-msgstr ""
+msgstr "រ៉ូបូតចាប់ផ្តើមនៅជួរដេក [code]0[/code] ហើយត្រូវទៅដល់ជួរដេកចុងក្រោយ។ ដោយសារជួរដេកត្រូវបានរាប់ចាប់ពី [code]0[/code] ជួរដេកចុងក្រោយគឺ [code]board_size.y - 1[/code]។"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "[code]cell[/code] is a [code]Vector2[/code]. To move the robot down one row, add [code]Vector2(0, 1)[/code] to [code]cell[/code] (or add 1 to [code]cell.y[/code])."
-msgstr ""
+msgstr "[code]cell[/code] គឺជា [code]Vector2[/code]។ ដើម្បីផ្លាស់ទីរ៉ូបូតចុះក្រោមមួយជួរដេក សូមបូក [code]Vector2(0, 1)[/code] ទៅឱ្យ [code]cell[/code] (ឬបូក 1 ទៅឱ្យ [code]cell.y[/code])។"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "The robot starts on row [code]0[/code], so it needs to move [code]board_size.y - 1[/code] steps to reach the last row. Call [code]range(board_size.y - 1)[/code] to create an array with that many numbers to loop over."
-msgstr ""
+msgstr "រ៉ូបូតចាប់ផ្តើមនៅជួរដេក [code]0[/code] ដូច្នេះវាត្រូវផ្លាស់ទី [code]board_size.y - 1[/code] ជំហានដើម្បីទៅដល់ជួរដេកចុងក្រោយ។ ហៅ [code]range(board_size.y - 1)[/code] ដើម្បីបង្កើត array ដែលមានចំនួនលេខប៉ុណ្ណោះសម្រាប់ធ្វើ loop។"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "Use [code]for number in range(board_size.y - 1):[/code] and add [code]Vector2(0, 1)[/code] to [code]cell[/code] inside the loop. The loop variable [code]number[/code] is only a counter here, so we don't need to use it."
-msgstr ""
+msgstr "ប្រើ [code]for number in range(board_size.y - 1):[/code] ហើយបូក [code]Vector2(0, 1)[/code] ទៅឱ្យ [code]cell[/code] នៅខាងក្នុង loop។ អថេររង្វិល [code]number[/code] គ្រាន់តែជាតួរាប់នៅទីនេះប៉ុណ្ណោះ ដូច្នេះយើងមិនចាំបាច់ប្រើវាទេ។"
 
 #. TRANSLATORS: Practice title
 #: course/lesson-18-for-loops/lesson.bbcode:111
@@ -4952,19 +4939,18 @@ msgstr "គោលការណ៍ដូចគ្នា នេះក៏អាច�
 
 #. TRANSLATORS: Note title
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:55
-#, fuzzy
 msgid "How do you know to name the variable cell?"
-msgstr "តើអ្នកចូលទៅកាន់អថេររងដោយរបៀបណា?"
+msgstr "តើអ្នកដឹងដោយរបៀបណាថាត្រូវដាក់ឈ្មោះអថេរនោះថា cell?"
 
 #. TRANSLATORS: Note content
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:56
 msgid "The variable [code]cell[/code] defined right after the [code]for[/code] keyword is the name of the loop's [b]cursor[/b] variable. In each loop iteration, Godot assigns a value from the path to this variable."
-msgstr ""
+msgstr "អថេរ [code]cell[/code] ដែលកំណត់ភ្លាមៗបន្ទាប់ពីពាក្យគន្លឹះ [code]for[/code] គឺជាឈ្មោះនៃអថេរ [b]cursor[/b] របស់ loop។ ក្នុងរាល់ការធ្វើ loop នីមួយៗ Godot នឹងផ្តល់តម្លៃមួយពីផ្លូវ (path) ទៅឱ្យអថេរនេះ។"
 
 #. TRANSLATORS: Note content
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:57
 msgid "The variable name [code]cell[/code] is arbitrary; you could call it [code]coordinate[/code] or [code]point[/code] if you wanted. This code does the same thing as the code above, but with a different variable name:"
-msgstr ""
+msgstr "ឈ្មោះអថេរ [code]cell[/code] គឺអាចដាក់តាមចិត្តបាន។ អ្នកអាចហៅវាថា [code]coordinate[/code] ឬ [code]point[/code] ក៏បានប្រសិនបើអ្នកចង់។ កូដនេះធ្វើរឿងដូចគ្នានឹងកូដខាងលើ ប៉ុន្តែប្រើឈ្មោះអថេរផ្សេងគ្នា៖"
 
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:69
 msgid "For each coordinate in an array named [code]selected_units[/code], we check if there is a unit in that cell. If so, we select it."
@@ -5826,9 +5812,8 @@ msgstr "អ្នកលេងដឹងថាមាន ដាវ និង ខែ
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
-#, fuzzy
 msgid "Your task is to find the sword and the shield in the array using their index, then call [code]use_item()[/code] on each of them so the player can equip those items."
-msgstr "ភារកិច្ចរបស់អ្នកគឺរ​ក ដាវមួយ និង ខែលមួយ ក្នុង array ដោយប្រើ index (លេខរៀង) របស់ពួកវា រួច call (ហៅ) [code]use_item()[/code] លើរបស់នីមួយៗ ដើម្បីឱ្យអ្នកលេងអាច equip (ពាក់/ប្រើប្រាស់) របស់ទាំងនោះបាន។"
+msgstr "ភារកិច្ចរបស់អ្នកគឺរក ដាវ និងខែល ក្នុង array ដោយប្រើ index (លេខរៀង) របស់ពួកវា រួចហៅ [code]use_item()[/code] លើរបស់នីមួយៗ ដើម្បីឱ្យអ្នកលេងអាច equip (ពាក់/ប្រើប្រាស់) របស់ទាំងនោះបាន។"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
@@ -5838,7 +5823,7 @@ msgstr "អ្នកអាចមើលឃើញ inventory ត្រូវបា�
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
 msgid "The [code]inventory[/code] array in the code contains the same items in the same order as on the right."
-msgstr ""
+msgstr "Array [code]inventory[/code] នៅក្នុងកូដមានផ្ទុករបស់របរដូចគ្នា និងតាមលំដាប់ដូចគ្នានឹងអ្វីដែលបង្ហាញនៅខាងស្តាំ។"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
@@ -6002,15 +5987,13 @@ msgstr "ជាក់ស្តែង dictionary ប្រើ [i]hashing algorithm
 
 #. TRANSLATORS: Note content
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:47
-#, fuzzy
 msgid "In this case, hashing consists of converting a given key into a whole number. The dictionary then uses that number as an array's index!"
-msgstr "ក្នុងករណីនេះ hashing គឺការបំប្លែង key ដែលយើងផ្តល់ឱ្យ ទៅជាលេខគត់មួយដែលមានលក្ខណៈ unique។ បន្ទាប់មក dictionary នឹងប្រើលេខនោះជា index (ទីតាំង) នៅក្នុង array!"
+msgstr "ក្នុងករណីនេះ hashing គឺជាការបំប្លែង key ដែលបានផ្តល់ឱ្យ ទៅជាលេខគត់មួយ។ បន្ទាប់មក dictionary នឹងប្រើលេខនោះជា index (លេខរៀង) នៅក្នុង array!"
 
 #. TRANSLATORS: Note content
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:48
-#, fuzzy
 msgid "That's how a dictionary works: when you give it a key, it converts it into a index and uses that index to retrieve the corresponding value in the computer's memory."
-msgstr "នេះគឺជាដំណើរការរបស់ dictionary៖ ពេលអ្នកផ្តល់ key ឱ្យវា វានឹងបំប្លែង key នោះទៅជា index មួយ រួចប្រើ index នោះដើម្បីទាញយក value ដែលត្រូវគ្នាពីកន្លែងផ្ទុកទិន្នន័យរបស់កុំព្យូទ័រ។"
+msgstr "នេះគឺជាដំណើរការរបស់ dictionary៖ ពេលអ្នកផ្តល់ key ឱ្យវា វានឹងបំប្លែង key នោះទៅជា index មួយ រួចប្រើ index នោះដើម្បីទាញយក value ដែលត្រូវគ្នាពីអង្គចងចាំ (memory) របស់កុំព្យូទ័រ។"
 
 #. TRANSLATORS: Note content
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:49
