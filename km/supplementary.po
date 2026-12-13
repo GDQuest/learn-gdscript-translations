@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Learn GDScript From Zero\n"
 "Report-Msgid-Bugs-To: https://github.com/GDQuest/learn-gdscript\n"
 "POT-Creation-Date: 2026-01-21 11:55+0100\n"
-"PO-Revision-Date: 2026-12-13 03:43+0000\n"
+"PO-Revision-Date: 2026-12-13 13:09+0000\n"
 "Last-Translator: SeyhaLite <seyhalite@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Khmer (Central) <https://hosted.weblate.org/projects/learn-gdscript-from-zero/supplementary/km/>\n"
 "Language: km\n"
@@ -26,11 +26,11 @@ msgstr "ការពន្យល់_អំពីកំហុស"
 
 #: script_checking/error_database.csv
 msgid "error_suggestion"
-msgstr "error_suggestion"
+msgstr "ការណែនាំ_កែកំហុស"
 
 #: script_checking/error_database.csv
 msgid "You get this error when:"
-msgstr "អ្នកនឹងជួបកំហុស error នេះនៅពេល៖"
+msgstr "យើងនឹងជួបកំហុសនេះនៅពេល៖"
 
 #: script_checking/error_database.csv
 msgid "[ul]"
@@ -38,11 +38,11 @@ msgstr "[ul]"
 
 #: script_checking/error_database.csv
 msgid "You write a function inside another function."
-msgstr "អ្នកសរសេរ អនុគមន៍មួយ នៅខាងក្នុង អនុគមន៍ មួយទៀត។"
+msgstr "យើងសរសេរអនុគមន៍មួយនៅខាងក្នុងអនុគមន៍មួយទៀត។"
 
 #: script_checking/error_database.csv
 msgid "You write a piece of code that calculates a value, but that value is not used or assigned to a variable."
-msgstr "អ្នកសរសេរកូដដែលគណនាបាន តម្លៃមួយ ប៉ុន្តែអ្នកមិនបានប្រើតម្លៃនោះ ឬរក្សាទុកវាក្នុងអថេរ (variable) ទេ។"
+msgstr "យើងសរសេរកូដដែលគណនាតម្លៃមួយ ប៉ុន្តែមិនបានយកតម្លៃនោះទៅប្រើ ឬទុកក្នុងអថេរ (variable) ទេ។"
 
 #: script_checking/error_database.csv
 msgid "[/ul]"
@@ -50,176 +50,155 @@ msgstr "[/ul]"
 
 #: script_checking/error_database.csv
 msgid "The error means that you have a piece of code that's not having any effect because it is not used or placed in the correct context."
-msgstr "កំហុស error នេះមានន័យថា កូដមួយផ្នែករបស់អ្នកមិនបានធ្វើអ្វីទេ ព្រោះអ្នកមិនបានប្រើវា ឬដាក់វានៅទីតាំងត្រឹមត្រូវ។"
+msgstr "កំហុសនេះមានន័យថា កូដមួយផ្នែករបស់យើងមិនបានធ្វើការអ្វីទេ ព្រោះយើងមិនបានប្រើវា ឬដាក់វានៅកន្លែងមិនត្រឹមត្រូវ។"
 
 #: script_checking/error_database.csv
 msgid "If you wrote a function inside of another function, extract the inner function, place it later in your code, and remove the indentation."
-msgstr "បើអ្នកសរសេរអនុគមន៍មួយនៅក្នុងអនុគមន៍មួយទៀត សូមយកអនុគមន៍ខាងក្នុងចេញពីទីនោះ ហើយដាក់វានៅខាងក្រោមអនុគមន៍ខាងក្រៅក្នុងកូដរបស់អ្នក។ បន្ទាប់មក បន្ថយការចូលបន្ទាត់ (indentation) របស់វាមួយកម្រិត។"
+msgstr "បើយើងសរសេរអនុគមន៍មួយនៅក្នុងអនុគមន៍មួយទៀត សូមដកអនុគមន៍ខាងក្នុងនោះចេញ ដាក់វានៅផ្នែកខាងក្រោមក្នុងកូដរបស់យើង ហើយលុបការដកឃ្លាដើមបន្ទាត់ (Tab) របស់វាចេញ។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "If you wrote some conditions or a piece of code that is meant to produce a value, make sure to store the result in a variable or use it in an [code]if[/code] statement or something that will use the value."
-msgstr "បើអ្នកសរសេរលក្ខខណ្ឌ ឬកូដមួយផ្នែកដែលមានគោលបំណងបង្កើតតម្លៃ សូមប្រាកដថា អ្នករក្សាទុកលទ្ធផលក្នុងអថេរ (variable) ឬប្រើវាក្នុងសេចក្ដីបញ្ជា [code]if[/code] ឬកូដផ្សេងទៀតដែលយកតម្លៃនោះទៅប្រើ។"
+msgstr "បើយើងសរសេរលក្ខខណ្ឌ ឬកូដមួយផ្នែកដែលបង្កើតតម្លៃ សូមប្រាកដថាយើងទុកលទ្ធផលនោះក្នុងអថេរ (variable) ឬប្រើវាក្នុងលក្ខខណ្ឌ [code]if[/code] ឬកូដផ្សេងទៀតដែលត្រូវការតម្លៃនោះ។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "You get this error when you use the result of a function that doesn't return a value."
-msgstr "អ្នកនឹងជួបកំហុសនេះ នៅពេលអ្នកយកលទ្ធផលពីអនុគមន៍មួយដែលមិនបញ្ជូនតម្លៃត្រឡប់មកវិញ។"
+msgstr "យើងនឹងជួបកំហុសនេះ នៅពេលយើងយកលទ្ធផលពីអនុគមន៍មួយដែលមិនបញ្ជូនតម្លៃមកវិញ។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "Some functions only do an action, like [code]rotate()[/code] or [code]move_local_x()[/code]. These functions return no result, so there is no value to use in a calculation or to store in a variable."
-msgstr "អនុគមន៍ខ្លះធ្វើសកម្មភាពតែមួយប៉ុណ្ណោះ ដូចជា [code]rotate()[/code] ឬ [code]move_local_x()[/code]។ អនុគមន៍ទាំងនេះមិនបញ្ជូនលទ្ធផលត្រឡប់មកវិញទេ ដូច្នេះគ្មានតម្លៃសម្រាប់យកទៅគណនា ឬរក្សាទុកក្នុងអថេរទេ។"
+msgstr "អនុគមន៍ខ្លះគ្រាន់តែធ្វើសកម្មភាពប៉ុណ្ណោះ ដូចជា [code]rotate()[/code] ឬ [code]move_local_x()[/code]។ អនុគមន៍ទាំងនេះមិនបញ្ជូនលទ្ធផលមកវិញទេ ដូច្នេះគ្មានតម្លៃសម្រាប់យកទៅគណនា ឬទុកក្នុងអថេរទេ។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "For example, if you write [code]rotate(2) * delta[/code], you are asking Godot to multiply the result of [code]rotate(2)[/code] by [code]delta[/code]. But [code]rotate()[/code] doesn't return any result; it only rotates a sprite. So there is nothing to multiply by delta and you get this error."
-msgstr "ឧទាហរណ៍ បើអ្នកសរសេរ [code]rotate(2) * delta[/code] នោះអ្នកកំពុងប្រាប់ Godot ឱ្យយកលទ្ធផលពី [code]rotate(2)[/code] មកគុណនឹង [code]delta[/code]។ ប៉ុន្តែ [code]rotate()[/code] មិនបញ្ជូនលទ្ធផលត្រឡប់មកវិញទេ វាគ្រាន់តែបង្វិលរូបភាព sprite ប៉ុណ្ណោះ។ ដូច្នេះ គ្មានតម្លៃសម្រាប់យកទៅគុណនឹង delta ទេ ហើយអ្នកក៏ជួបកំហុសនេះ។"
+msgstr "ឧទាហរណ៍ បើយើងសរសេរ [code]rotate(2) * delta[/code] នោះយើងកំពុងប្រាប់ Godot ឱ្យយកលទ្ធផលពី [code]rotate(2)[/code] មកគុណនឹង [code]delta[/code]។ ប៉ុន្តែ [code]rotate()[/code] មិនបញ្ជូនលទ្ធផលមកវិញទេ វាគ្រាន់តែបង្វិល sprite ប៉ុណ្ណោះ។ ដូច្នេះ គ្មានតម្លៃសម្រាប់យកទៅគុណនឹង delta ទេ ហើយយើងក៏ជួបកំហុសនេះ។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "To solve this problem, you need to use a function that returns a value in your code or make the calculation somewhere else without using the result of a function call."
-msgstr "ដើម្បីដោះស្រាយបញ្ហានេះ អ្នកត្រូវប្រើអនុគមន៍ដែលបញ្ជូនតម្លៃត្រឡប់មកវិញក្នុងកូដរបស់អ្នក ឬធ្វើការគណនានៅកន្លែងផ្សេង ដោយមិនយកលទ្ធផលពីការហៅអនុគមន៍មកប្រើ។"
+msgstr "ដើម្បីដោះស្រាយបញ្ហានេះ យើងត្រូវប្រើអនុគមន៍ដែលបញ្ជូនតម្លៃមកវិញក្នុងកូដរបស់យើង ឬគណនានៅកន្លែងផ្សេង ដោយមិនប្រើលទ្ធផលពីការហៅអនុគមន៍នោះទេ។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "For example, instead of writing [code]rotate(2) * delta[/code], you would write [code]rotate(2 * delta)[/code]."
-msgstr "ឧទាហរណ៍ ជំនួសឱ្យការសរសេរ [code]rotate(2) * delta[/code] អ្នកគួរសរសេរ [code]rotate(2 * delta)[/code] វិញ។"
+msgstr "ឧទាហរណ៍ ជំនួសឱ្យការសរសេរ [code]rotate(2) * delta[/code] យើងគួរសរសេរ [code]rotate(2 * delta)[/code] វិញ។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "If you're not sure if a function returns a value, check the code reference."
-msgstr "បើអ្នកមិនប្រាកដថា អនុគមន៍មួយបញ្ជូនតម្លៃត្រឡប់មកវិញឬអត់ សូមមើលឯកសារយោងកូដ (code reference)។"
+msgstr "បើយើងមិនប្រាកដថា អនុគមន៍មួយបញ្ជូនតម្លៃមកវិញឬអត់ សូមមើលឯកសារយោងកូដ (code reference)។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "You get this error when you put parentheses [code]()[/code] after a variable, as if you were calling a function."
-msgstr "អ្នកនឹងជួបកំហុសនេះ នៅពេលអ្នកដាក់វង់ក្រចក [code]()[/code] នៅពីក្រោយអថេរ ដូចជាអ្នកកំពុងហៅអនុគមន៍មួយ។"
+msgstr "យើងនឹងជួបកំហុសនេះ នៅពេលយើងដាក់វង់ក្រចក [code]()[/code] នៅពីក្រោយអថេរ ដូចជាយើងកំពុងហៅអនុគមន៍មួយ។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "The parentheses tell Godot to call that name as a function. The problem is that the variable holds a value like a number, a string, part of a vector, etc., and not a function, so you cannot call it as a function."
-msgstr "វង់ក្រចកប្រាប់ Godot ឱ្យហៅឈ្មោះនោះជាអនុគមន៍។ ប៉ុន្តែ អថេរនោះផ្ទុកតម្លៃដូចជា ចំនួនលេខ អក្សរ (string) ឬផ្នែកមួយនៃវ៉ិចទ័រ (vector) ជាដើម។ វាមិនមែនជាអនុគមន៍ទេ ដូច្នេះអ្នកមិនអាចហៅវាជាអនុគមន៍បានទេ។"
+msgstr "វង់ក្រចកប្រាប់ Godot ឱ្យហៅឈ្មោះនោះជាអនុគមន៍។ បញ្ហាគឺថា អថេរនោះផ្ទុកតម្លៃដូចជា ចំនួនលេខ អក្សរ (string) ឬផ្នែកមួយនៃវ៉ិចទ័រ (vector) ជាដើម មិនមែនជាអនុគមន៍ទេ ដូច្នេះយើងមិនអាចហៅវាជាអនុគមន៍បានទេ។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "For example, [code]position.x[/code] is a [code]float[/code]. Writing [code]position.x()[/code] makes Godot try to call a function named [code]x[/code]."
-msgstr "ឧទាហរណ៍ [code]position.x[/code] ជាតម្លៃ [code]float[/code]។ បើអ្នកសរសេរ [code]position.x()[/code] នោះ Godot នឹងព្យាយាមហៅអនុគមន៍ដែលមានឈ្មោះ [code]x[/code]។"
+msgstr "ឧទាហរណ៍ [code]position.x[/code] ជាតម្លៃ [code]float[/code]។ ការសរសេរ [code]position.x()[/code] ធ្វើឱ្យ Godot ព្យាយាមហៅអនុគមន៍ដែលមានឈ្មោះ [code]x[/code]។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "Look at the name right before the parentheses in the error message, and remove those parentheses."
 msgstr "មើលឈ្មោះដែលនៅខាងមុខវង់ក្រចកក្នុងសារកំហុស ហើយលុបវង់ក្រចកទាំងនោះចេញ។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "If you want to [b]store or change[/b] a value, use the [b]=[/b] symbol. For example, [code]health = 10[/code] or [code]position.x = 100.0[/code]."
-msgstr "បើអ្នកចង់ [b]រក្សាទុក ឬប្តូរ[/b] តម្លៃមួយ សូមប្រើសញ្ញា [b]=[/b]។ ឧទាហរណ៍ [code]health = 10[/code] ឬ [code]position.x = 100.0[/code]។"
+msgstr "បើយើងចង់ [b]រក្សាទុក ឬប្តូរ[/b] តម្លៃមួយ សូមប្រើសញ្ញា [b]=[/b]។ ឧទាហរណ៍ [code]health = 10[/code] ឬ [code]position.x = 100.0[/code]។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "If you meant to [b]use[/b] the value, write it without the parentheses. For example, [code]var new_health = health + 20[/code]."
-msgstr "បើអ្នកចង់ [b]ប្រើ[/b] តម្លៃនោះ សូមសរសេរវាដោយមិនដាក់វង់ក្រចក។ ឧទាហរណ៍ [code]var new_health = health + 20[/code]។"
+msgstr "បើយើងចង់ [b]ប្រើ[/b] តម្លៃនោះ សូមសរសេរវាដោយមិនដាក់វង់ក្រចក។ ឧទាហរណ៍ [code]var new_health = health + 20[/code]។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "This error message tells you that Godot couldn't find the member variable you're trying to access. There are two common reasons for this:"
-msgstr "សារកំហុសនេះប្រាប់អ្នកថា Godot រកមិនឃើញអថេរសមាជិក (member variable) ដែលអ្នកកំពុងព្យាយាមចូលប្រើទេ។ ជាទូទៅ មានមូលហេតុពីរយ៉ាង៖"
+msgstr "សារកំហុសនេះប្រាប់យើងថា Godot រកមិនឃើញអថេរខាងក្នុង (member variable) ដែលយើងកំពុងព្យាយាមប្រើទេ។ ជាទូទៅ មានមូលហេតុពីរយ៉ាង៖"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "1. There is a typo in the name of the member variable."
-msgstr "1. អ្នកវាយឈ្មោះអថេរសមាជិក (member variable) ខុស។"
+msgstr "1. យើងវាយឈ្មោះអថេរខាងក្នុង (member variable) ខុស។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "2. The value before the dot (.) is not the type of value you expect, so it does not have that member variable."
-msgstr "2. តម្លៃដែលនៅមុនសញ្ញាចុច (.) មិនមែនជាប្រភេទតម្លៃដែលអ្នករំពឹងទុកទេ ដូច្នេះវាមិនមានអថេរសមាជិកនោះទេ។"
+msgstr "2. តម្លៃដែលនៅមុនសញ្ញាចុច (.) មិនមែនជាប្រភេទដែលយើងគិតទុកទេ ដូច្នេះវាមិនមានអថេរខាងក្នុងនោះទេ។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "For example, let's say you have a variable representing a number of characters: [code]var character = 5[/code] and you try to access the [code]y[/code] member variable on it: [code]character.y[/code]. Because [code]character[/code] is a whole number, it has no [code]y[/code] member variable. The error message tells you the type it found ([code]int[/code] in this case)."
-msgstr "ឧទាហរណ៍ ឧបមាថា អ្នកមានអថេរមួយតំណាងឱ្យចំនួនតួអង្គ៖ [code]var character = 5[/code] ហើយអ្នកព្យាយាមចូលប្រើអថេរសមាជិក [code]y[/code] របស់វា៖ [code]character.y[/code]។ ដោយសារ [code]character[/code] ជាចំនួនគត់ វាមិនមានអថេរសមាជិក [code]y[/code] ទេ។ សារកំហុសនឹងប្រាប់អ្នកពីប្រភេទតម្លៃដែលវាបានរកឃើញ (ក្នុងឧទាហរណ៍នេះគឺ [code]int[/code])។"
+msgstr "ឧទាហរណ៍ បើយើងមានអថេរមួយតំណាងឱ្យចំនួនតួអង្គ៖ [code]var character = 5[/code] ហើយយើងព្យាយាមប្រើអថេរខាងក្នុង [code]y[/code] របស់វា៖ [code]character.y[/code]។ ដោយសារ [code]character[/code] ជាចំនួនគត់ វាមិនមានអថេរខាងក្នុង [code]y[/code] ទេ។ សារកំហុសនឹងប្រាប់យើងពីប្រភេទតម្លៃដែលវារកឃើញ (ក្នុងករណីនេះគឺ [code]int[/code])។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "You also get this error when you try to access a member variable on a [code]null[/code] value (an empty variable)."
-msgstr "អ្នកក៏នឹងជួបកំហុសនេះដែរ នៅពេលអ្នកព្យាយាមចូលប្រើអថេរសមាជិករបស់តម្លៃ [code]null[/code] (អថេរដែលគ្មានតម្លៃ)។"
+msgstr "យើងក៏នឹងជួបកំហុសនេះដែរ នៅពេលយើងព្យាយាមប្រើអថេរខាងក្នុងរបស់តម្លៃ [code]null[/code] (អថេរដែលគ្មានតម្លៃ)។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "Look at the value before the dot in the line with the error."
 msgstr "មើលតម្លៃដែលនៅមុនសញ្ញាចុច ក្នុងបន្ទាត់ដែលមានកំហុស។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "Make sure that the names before and after the dot have no typos. Any difference like a capital letter, one letter missing or being added, or letters being swapped can cause this error."
-msgstr "សូមពិនិត្យថា ឈ្មោះនៅមុន និងក្រោយសញ្ញាចុចមិនមានការវាយខុស។ ភាពខុសគ្នាដូចជា អក្សរធំ អក្សរមួយតួបាត់ ឬបន្ថែម ឬការដាក់អក្សរប្តូរទីតាំងគ្នា អាចបណ្ដាលឱ្យមានកំហុសនេះ។"
+msgstr "សូមពិនិត្យមើលថា ឈ្មោះនៅមុន និងក្រោយសញ្ញាចុចមិនមានវាយខុសទេ។ ភាពខុសគ្នាតែបន្តិច ដូចជាអក្សរធំ អក្សរតូច បាត់ ឬលើសមួយតួ ឬដាក់អក្សរឆ្លាស់គ្នា សុទ្ធតែអាចបង្កកំហុសនេះ។"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "If the value is the wrong type, check where it comes from. Is it a [code]Vector2[/code] or [code]int[/code]? A [code]Vector2[/code] has [code]x[/code] and [code]y[/code] member variables, but an [code]int[/code] does not."
-msgstr "បើតម្លៃនោះមានប្រភេទមិនត្រឹមត្រូវ សូមពិនិត្យមើលថាវាមកពីណា។ តើវាជា [code]Vector2[/code] ឬ [code]int[/code]? [code]Vector2[/code] មានអថេរសមាជិក [code]x[/code] និង [code]y[/code] ប៉ុន្តែ [code]int[/code] មិនមានទេ។"
+msgstr "បើតម្លៃ នោះមានប្រភេទមិនត្រឹមត្រូវ សូមពិនិត្យមើលថាវាមកពីណា។ តើវាជា [code]Vector2[/code] ឬ [code]int[/code]? ជា [code]Vector2[/code] មានអថេរខាងក្នុង [code]x[/code] និង [code]y[/code] ប៉ុន្តែជា [code]int[/code] មិនមានទេ។"
 
 #: script_checking/error_database.csv
 msgid "This error message tells you that Godot did not find the function you are trying to call. This either means that:"
-msgstr "សារកំហុស error នេះប្រាប់ថា Godot រកមិនឃើញ អនុគមន៍ (function) ដែលអ្នកកំពុងព្យាយាមហៅទេ។ វាអាចមានន័យថា ៖"
+msgstr "សារកំហុសនេះប្រាប់យើងថា Godot រកមិនឃើញអនុគមន៍ (function) ដែលយើងកំពុងព្យាយាមហៅទេ។ វាអាចមានន័យថា៖"
 
 #: script_checking/error_database.csv
 msgid "1. The function does not exist."
-msgstr "១. អនុគមន៍ (function) នោះមិនមានទេ។"
+msgstr "1. អនុគមន៍ (function) នោះមិនមានទេ។"
 
 #: script_checking/error_database.csv
 msgid "2. There is a typo in the name of the function you are trying to call."
-msgstr "2. មានការវាយអក្សរខុស (typo) ក្នុងឈ្មោះ អនុគមន៍ (function) ដែលអ្នកកំពុងព្យាយាមហៅ។"
+msgstr "2. មានការវាយអក្សរខុស (typo) ក្នុងឈ្មោះអនុគមន៍ (function) ដែលយើងកំពុងព្យាយាមហៅ។"
 
 #: script_checking/error_database.csv
 msgid "While we humans can read words even when they are spelled incorrectly, the computer only understands exact matches. For a computer, [i]3[/i] and [i]three[/i] or [i]foward[/i] (missing an [i]r[/i]) and [i]forward[/i] are not the same thing."
-msgstr "ខណៈដែលយើងជាមនុស្សអាចអានពាក្យបាន ទោះសរសេរខុសក៏ដោយ កុំព្យូទ័រយល់ តែអ្វីដែលត្រូវគ្នាច្បាស់ៗ តែប៉ុណ្ណោះ។ សម្រាប់កុំព្យូទ័រ [i]3[/i] និង [i]three[/i] ឬ [i]foward[/i] (ខ្វះ [i]r[/i]) និង [i]forward[/i] មិនមែនជារឿងដូចគ្នាទេ។"
+msgstr "ទោះបីមនុស្សយើងអាចអានពាក្យយល់បានពេលសរសេរខុសក៏ដោយ ក៏កុំព្យូទ័រយល់តែអ្វីដែលត្រូវគ្នាបេះបិទប៉ុណ្ណោះ។ សម្រាប់កុំព្យូទ័រ [i]3[/i] និង [i]three[/i] ឬ [i]foward[/i] (ខ្វះ [i]r[/i]) និង [i]forward[/i] មិនដូចគ្នាទេ។"
 
 #: script_checking/error_database.csv
 msgid "Look at the function name in the error message. Carefully compare it with the function names listed in the practice goals or the functions already in your code."
-msgstr "សូមមើលឈ្មោះអនុគមន៍ (function) ក្នុងសារកំហុស។ ប្រៀបធៀបវាដោយ ប្រុងប្រយ័ត្ន ជាមួយឈ្មោះអនុគមន៍ដែលមានក្នុងគោលដៅលំហាត់ ឬអនុគមន៍ដែលមានរួចហើយក្នុងកូដរបស់អ្នក។"
+msgstr "សូមមើលឈ្មោះអនុគមន៍ (function) ក្នុងសារកំហុស។ ប្រៀបធៀបវាដោយប្រុងប្រយ័ត្នជាមួយឈ្មោះអនុគមន៍ដែលមានក្នុងគោលដៅលំហាត់ ឬអនុគមន៍ដែលមានរួចហើយក្នុងកូដរបស់យើង។"
 
 #: script_checking/error_database.csv
 msgid "Are there any differences? Whether it's one letter, an underscore ('_'), or a capital letter? If you spot any differences, change the function name in your code."
-msgstr "តើមានភាពខុសគ្នាអ្វីទេ? ទោះជាអក្សរតែមួយ សញ្ញាគូសក្រោម ('_') ឬអក្សរធំ? បើអ្នកឃើញភាពខុសគ្នា សូមកែឈ្មោះអនុគមន៍ (function) ក្នុងកូដរបស់អ្នក។"
+msgstr "តើមានភាពខុសគ្នាអ្វីទេ? ទោះជាអក្សរតែមួយ សញ្ញាគូសក្រោម ('_') ឬអក្សរធំ? បើយើងឃើញភាពខុសគ្នា សូមកែឈ្មោះអនុគមន៍ (function) ក្នុងកូដរបស់យើង។"
 
 #: script_checking/error_database.csv
 msgid "This error message tells you that the values you used with an operator are not compatible with each other. For example, you can add two [code]Vector2[/code] values together, but you cannot add a [code]Vector2[/code] and an [code]int[/code] (a whole number) like [code]Vector2(1, 1) + 3[/code]."
-msgstr "សារកំហុសនេះប្រាប់ថា តម្លៃដែលអ្នកប្រើជាមួយសញ្ញាគណនា (operator) នោះ មិនត្រូវគ្នាជាមួយគ្នាទេ។ ឧទាហរណ៍ អ្នកអាចបូកតម្លៃ [code]Vector2[/code] ពីរចូលគ្នាបាន ប៉ុន្តែអ្នកមិនអាចបូក [code]Vector2[/code] ជាមួយ [code]int[/code] (ចំនួនគត់) ដូចជា [code]Vector2(1, 1) + 3[/code] បានទេ។"
+msgstr "សារកំហុសនេះប្រាប់យើងថា តម្លៃដែលយើងប្រើជាមួយសញ្ញាគណនា (operator) នោះ មិនត្រូវគ្នាទេ។ ឧទាហរណ៍ យើងអាចបូកតម្លៃ [code]Vector2[/code] ពីរចូលគ្នាបាន ប៉ុន្តែយើងមិនអាចបូក [code]Vector2[/code] ជាមួយ [code]int[/code] (ចំនួនគត់) ដូចជា [code]Vector2(1, 1) + 3[/code] បានទេ។"
 
 #: script_checking/error_database.csv
 msgid "Operators are like recipes: each one only works with specific ingredients (kinds of values). The [code]+[/code] operator knows how to combine two numbers, or two vectors, but it cannot mix a vector and a number. For numeric values, the rules usually follow the ones you've learned in math classes: you can multiply, divide, or add numbers together. You can multiply or divide a [code]Vector2[/code] by a number. And so on."
-msgstr "សញ្ញាគណនា (operator) គឺដូចជារូបមន្តធ្វើម្ហូប៖ ប្រភេទនីមួយៗដំណើរការតែជាមួយគ្រឿងផ្សំជាក់លាក់ (ប្រភេទតម្លៃ) ប៉ុណ្ណោះ។ សញ្ញា [code]+[/code] ដឹងពីរបៀបបូកចំនួនពីរ ឬ vector ពីរ ប៉ុន្តែវាមិនអាចលាយ vector ជាមួយចំនួនបានទេ។ សម្រាប់តម្លៃជាលេខ ក្បួនភាគច្រើនដូចអ្វីដែលអ្នកបានរៀនក្នុងម៉ោងគណិតវិទ្យា៖ អ្នកអាចគុណ ចែក ឬបូកលេខចូលគ្នាបាន។ អ្នកអាចគុណ ឬចែក [code]Vector2[/code] នឹងចំនួនមួយបាន។ ហើយផ្សេងៗទៀត។"
+msgstr "សញ្ញាគណនា (operator) គឺដូចជារូបមន្តធ្វើម្ហូប៖ ប្រភេទនីមួយៗដំណើរការតែជាមួយគ្រឿងផ្សំជាក់លាក់ (ប្រភេទតម្លៃ) ប៉ុណ្ណោះ។ សញ្ញា [code]+[/code] ដឹងពីរបៀបបូកចំនួនពីរ ឬ vector ពីរ ប៉ុន្តែវាមិនអាចលាយ vector ជាមួយចំនួនបានទេ។ សម្រាប់តម្លៃជាលេខ ក្បួនភាគច្រើនដូចអ្វីដែលយើងបានរៀនក្នុងម៉ោងគណិតវិទ្យា៖ យើងអាចគុណ ចែក ឬបូកលេខចូលគ្នាបាន ហើយយើងអាចគុណ ឬចែក [code]Vector2[/code] នឹងចំនួនមួយបាន ជាដើម។"
 
 #: script_checking/error_database.csv
 msgid "First, identify the two values the error message points to. Are they compatible? If you're adding or subtracting, they should be the same type: two numbers or two vectors."
-msgstr "ដំបូង សូមកំណត់តម្លៃពីរដែលសារកំហុសបង្ហាញ។ តើវាត្រូវគ្នាទេ? បើអ្នកកំពុងបូក ឬដក វាគួរជាប្រភេទដូចគ្នា៖ លេខពីរ ឬ vector ពីរ។"
+msgstr "ដំបូង សូមរកមើលតម្លៃពីរដែលសារកំហុសបង្ហាញ។ តើវាត្រូវគ្នាទេ? បើយើងកំពុងបូក ឬដក វាគួរជាប្រភេទដូចគ្នា៖ លេខពីរ ឬ vector ពីរ។"
 
 #: script_checking/error_database.csv
 msgid "When working with variables, think about the value they hold. [code]position[/code], for example, holds a [code]Vector2[/code], so you can add another [code]Vector2[/code] to it directly: [code]position = position + Vector2(1, 1)[/code]. Or you can change one component, like [code]position.x = position.x + 1[/code]."
-msgstr "ពេលធ្វើការជាមួយអថេរ (variable) សូមគិតអំពីតម្លៃដែលវាផ្ទុក។ ឧទាហរណ៍ [code]position[/code] ផ្ទុក [code]Vector2[/code] ដូច្នេះអ្នកអាចបូក [code]Vector2[/code] មួយទៀតចូលវាដោយផ្ទាល់៖ [code]position = position + Vector2(1, 1)[/code]។ ឬអ្នកអាចប្តូរផ្នែកមួយ ដូចជា [code]position.x = position.x + 1[/code]។"
+msgstr "ពេលធ្វើការជាមួយអថេរ (variable) សូមគិតអំពីតម្លៃដែលវាផ្ទុក។ ឧទាហរណ៍ [code]position[/code] ផ្ទុក [code]Vector2[/code] ដូច្នេះយើងអាចបូក [code]Vector2[/code] មួយទៀតចូលវាដោយផ្ទាល់៖ [code]position = position + Vector2(1, 1)[/code]។ ឬយើងអាចប្តូរផ្នែកមួយ ដូចជា [code]position.x = position.x + 1[/code]។"
 
 #: script_checking/error_database.csv
 msgid "You get this error when the name between the [code]for[/code] and [code]in[/code] is not a valid variable name, or you are missing the [code]in[/code] keyword."
-msgstr "អ្នកទទួលបាន error នេះនៅពេលដែលឈ្មោះរវាង [code]for[/code] និង [code]in[/code] មិនមែនជា variable name ដែលត្រឹមត្រូវ ឬអ្នកខ្វះ [code]in[/code] keyword។"
+msgstr "យើងនឹងជួបកំហុសនេះនៅពេលដែលឈ្មោះរវាង [code]for[/code] និង [code]in[/code] មិនមែនជាឈ្មោះ variable ដែលត្រឹមត្រូវ ឬយើងខ្វះពាក្យគន្លឹះ [code]in[/code]។"
 
 #: script_checking/error_database.csv
 msgid "In a [code]for[/code] loop, the [code]in[/code] keyword only accepts a valid temporary variable name to assign values in each loop iteration. The loop creates a new variable with the desired name and assigns each element of the array to it."
-msgstr "នៅក្នុង [code]for[/code] loop, [code]in[/code] keyword ទទួលយកតែ variable name បណ្តោះអាសន្នដែលត្រឹមត្រូវប៉ុណ្ណោះ ដើម្បីផ្តល់តម្លៃនៅក្នុង loop iteration នីមួយៗ។ Loop នេះបង្កើត variable ថ្មីមួយជាមួយឈ្មោះដែលអ្នកចង់បាន ហើយផ្តល់ element នីមួយៗនៃ array ទៅវា។"
+msgstr "នៅក្នុង [code]for[/code] loop ពាក្យគន្លឹះ [code]in[/code] ទទួលយកតែឈ្មោះ variable បណ្តោះអាសន្នដែលត្រឹមត្រូវប៉ុណ្ណោះ ដើម្បីផ្តល់តម្លៃនៅក្នុងជុំនៃ loop នីមួយៗ។ Loop នេះបង្កើត variable ថ្មីមួយជាមួយឈ្មោះដែលយើងចង់បាន ហើយផ្តល់ធាតុ (element) នីមួយៗនៃ array ទៅវា។"
 
 #: script_checking/error_database.csv
 msgid "To fix this error, you need to ensure that the name between the [code]for[/code] and [code]in[/code] keywords is a valid variable name with no punctuation or spaces."
-msgstr "ដើម្បីដោះស្រាយ error នេះ អ្នកត្រូវប្រាកដ ថាឈ្មោះរវាង [code]for[/code] និង [code]in[/code] keywords គឺជា variable name ដែលត្រឹមត្រូវ ដោយគ្មាន punctuation ឬ spaces។"
+msgstr "ដើម្បីកែកំហុសនេះ យើងត្រូវប្រាកដថាឈ្មោះរវាងពាក្យគន្លឹះ [code]for[/code] និង [code]in[/code] គឺជាឈ្មោះ variable ដែលត្រឹមត្រូវ ដោយគ្មានសញ្ញាផ្សេងៗ (ដូចជា . ឬ ,) ឬដកឃ្លា (spaces) ទេ។"
 
 #: script_checking/error_database.csv
 msgid "For example, this code is invalid: [code]for cell_position.x in cell_positions_array:[/code] because [code]cell_position.x[/code] isn't a valid variable name."
-msgstr "ឧទាហរណ៍ កូដនេះមិនត្រឹមត្រូវទេ៖ [code]for cell_position.x in cell_positions_array:[/code] ព្រោះ [code]cell_position.x[/code] មិនមែនជា variable name ដែលត្រឹមត្រូវ។"
+msgstr "ឧទាហរណ៍ កូដនេះមិនត្រឹមត្រូវទេ៖ [code]for cell_position.x in cell_positions_array:[/code] ព្រោះ [code]cell_position.x[/code] មិនមែនជាឈ្មោះ variable ដែលត្រឹមត្រូវទេ។"
 
 #: script_checking/error_database.csv
 msgid "To access the [code]x[/code] sub-component of the variable, you need to do that inside of the loop's body:"
-msgstr "ដើម្បីចូលប្រើ [code]x[/code] sub-component នៃ variable អ្នកត្រូវធ្វើបែបនេះនៅក្នុង loop's body៖"
+msgstr "ដើម្បីចូលប្រើផ្នែករង [code]x[/code] នៃ variable យើងត្រូវធ្វើបែបនេះនៅក្នុងតួ (body) នៃ loop៖"
 
 #: script_checking/error_database.csv
 msgid "[code]for cell_position in cell_positions_array:"
@@ -231,47 +210,47 @@ msgstr "    cell_position.x += 1.0[/code]"
 
 #: script_checking/error_database.csv
 msgid "You get this error when you try to assign a value to something that is not a variable."
-msgstr "អ្នកទទួលបាន error នេះនៅពេល អ្នកព្យាយាមផ្តល់តម្លៃទៅ អ្វីដែលមិនមែនជា variable។"
+msgstr "យើងនឹងជួបកំហុសនេះនៅពេលយើងព្យាយាមផ្តល់តម្លៃទៅឱ្យអ្វីមួយដែលមិនមែនជា variable។"
 
 #: script_checking/error_database.csv
 msgid "You can only assign values to variables. You cannot assign values to function calls or calculations."
-msgstr "អ្នកអាចផ្តល់តម្លៃទៅ variables ប៉ុណ្ណោះ។ អ្នកមិនអាច ផ្តល់តម្លៃទៅ function calls ឬ calculations បានទេ។"
+msgstr "យើងអាចផ្តល់តម្លៃទៅឱ្យ variables ប៉ុណ្ណោះ។ យើងមិនអាចផ្តល់តម្លៃទៅឱ្យការហៅ function ឬការគណនាបានទេ។"
 
 #: script_checking/error_database.csv
 msgid "For example, you cannot write [code]randi() = 5[/code] because [code]randi()[/code] is a function call, not a variable."
-msgstr "ឧទាហរណ៍ អ្នកមិនអាចសរសេរ [code]randi() = 5[/code] បានទេ ព្រោះ [code]randi()[/code] គឺជា function call មិនមែន variable។"
+msgstr "ឧទាហរណ៍ យើងមិនអាចសរសេរ [code]randi() = 5[/code] បានទេ ព្រោះ [code]randi()[/code] គឺជាការហៅ function មិនមែនជា variable ទេ។"
 
 #: script_checking/error_database.csv
 msgid "Check what you wrote on the left side of the equal sign (=). Make sure it is a variable name."
-msgstr "ពិនិត្យមើលអ្វីដែលអ្នកបាន សរសេរនៅខាងឆ្វេង នៃសញ្ញាស្មើ (=)។ ប្រាកដ ថាវាជា variable name។"
+msgstr "ពិនិត្យមើលអ្វីដែលយើងបានសរសេរនៅខាងឆ្វេងនៃសញ្ញាស្មើ (=)។ សូមប្រាកដថាវាជាឈ្មោះ variable។"
 
 #: script_checking/error_database.csv
 msgid "If you see parentheses () on the left side, you might be trying to assign to a function call. Remove the parentheses and the function call."
-msgstr "ប្រសិនបើអ្នកឃើញ parentheses () នៅខាងឆ្វេង អ្នកប្រហែលជា ព្យាយាមផ្តល់តម្លៃទៅ function call។ លុប parentheses និង function call ចេញ។"
+msgstr "ប្រសិនបើយើងឃើញវង់ក្រចក () នៅខាងឆ្វេង យើងប្រហែលជាកំពុងព្យាយាមផ្តល់តម្លៃទៅឱ្យការហៅ function។ សូមលុបវង់ក្រចក និងការហៅ function នោះចេញ។"
 
 #: script_checking/error_database.csv
 msgid "If you are trying to check if two values are equal in a condition, use two equal signs (==) instead of one (=)."
-msgstr "ប្រសិនបើអ្នកព្យាយា មពិនិត្យមើលថាតើតម្លៃពីរស្មើគ្នា ដែរឬទេនៅក្នុង condition សូមប្រើសញ្ញាស្មើពីរ (==) ជំនួសឱ្យមួយ (=)។"
+msgstr "ប្រសិនបើយើងព្យាយាមពិនិត្យមើលថាតើតម្លៃពីរស្មើគ្នាដែរឬទេនៅក្នុងលក្ខខណ្ឌ សូមប្រើសញ្ញាស្មើពីរ (==) ជំនួសឱ្យមួយ (=)។"
 
 #: script_checking/error_database.csv
 msgid "You get this error when you try to change the value of a constant."
-msgstr "អ្នកទទួលបាន error នេះនៅពេលអ្នកព្យាយាម ផ្លាស់ប្តូរតម្លៃនៃ constant។"
+msgstr "យើងនឹងជួបកំហុសនេះនៅពេលយើងព្យាយាមផ្លាស់ប្តូរតម្លៃនៃ constant។"
 
 #: script_checking/error_database.csv
 msgid "A constant is a name that holds a value that cannot change. It's like a variable, but once you set its value, you cannot replace it."
-msgstr "constant គឺជាឈ្មោះ មួយដែលផ្ទុកតម្លៃដែលមិនអាចផ្លាស់ប្តូរបាន។ វាដូចជា variable ប៉ុន្តែនៅពេលអ្នកកំណត់តម្លៃរបស់វាហើយ អ្នកមិនអាច យកតម្លៃផ្សេងមកប្ដូរ ឬ ជំនួសវាបានទេ។"
+msgstr "constant គឺជាឈ្មោះមួយដែលផ្ទុកតម្លៃដែលមិនអាចផ្លាស់ប្តូរបាន។ វាដូចជា variable ប៉ុន្តែនៅពេលយើងកំណត់តម្លៃរបស់វាហើយ យើងមិនអាចជំនួសវាបានទេ។"
 
 #: script_checking/error_database.csv
 msgid "For example, if you write [code]const MAX_SPEED = 100[/code], you cannot later write [code]MAX_SPEED = 200[/code] or [code]MAX_SPEED += 50[/code]."
-msgstr "ឧទាហរណ៍ ប្រសិនបើអ្នកសរសេរ [code]const MAX_SPEED = 100[/code] អ្នកមិនអាចសរសេរ [code]MAX_SPEED = 200[/code] ឬ [code]MAX_SPEED += 50[/code] នៅពេលក្រោយបានទេ។"
+msgstr "ឧទាហរណ៍ ប្រសិនបើយើងសរសេរ [code]const MAX_SPEED = 100[/code] យើងមិនអាចសរសេរ [code]MAX_SPEED = 200[/code] ឬ [code]MAX_SPEED += 50[/code] នៅពេលក្រោយបានទេ។"
 
 #: script_checking/error_database.csv
 msgid "Many constants are built into Godot and GDScript, and you cannot change them either. For instance, you cannot write [code]Vector2 = 5[/code] or [code]PI = 3[/code]. Constant names usually use capital letters."
-msgstr "constants ជាច្រើនត្រូវបាន បង្កើតឡើងនៅក្នុង Godot និង GDScript ហើយអ្នកក៏មិនអាចផ្លាស់ប្តូរពួកវាបានដែរ។ ឧទាហរណ៍ អ្នកមិនអាចសរសេរ [code]Vector2 = 5[/code] ឬ [code]PI = 3[/code] បានទេ។ ឈ្មោះ constants ជាធម្មតាប្រើអក្សរធំ។"
+msgstr "constants ជាច្រើនមានស្រាប់នៅក្នុង Godot និង GDScript ហើយយើងក៏មិនអាចផ្លាស់ប្តូរពួកវាបានដែរ។ ឧទាហរណ៍ យើងមិនអាចសរសេរ [code]Vector2 = 5[/code] ឬ [code]PI = 3[/code] បានទេ។ ឈ្មោះ constants ជាធម្មតាប្រើអក្សរធំ។"
 
 #: script_checking/error_database.csv
 msgid "Look at what you are trying to change. If it is a constant (defined with the [code]const[/code] keyword or built into Godot), you have two options:"
-msgstr "មើលអ្វី ដែលអ្នកកំពុងព្យាយាម ផ្លាស់ប្តូរ។ ប្រសិនបើវាជា constant (កំណត់ដោយប្រើ [code]const[/code] keyword ឬបង្កើតឡើងនៅក្នុង Godot) អ្នកមានជម្រើសពីរ៖"
+msgstr "មើលអ្វីដែលយើងកំពុងព្យាយាមផ្លាស់ប្តូរ។ ប្រសិនបើវាជា constant (កំណត់ដោយប្រើពាក្យគន្លឹះ [code]const[/code] ឬមានស្រាប់ក្នុង Godot) យើងមានជម្រើសពីរ៖"
 
 #: script_checking/error_database.csv
 msgid "1. If the value should never change, or it comes from Godot, remove the line that tries to change it."
@@ -279,31 +258,31 @@ msgstr "1. ប្រសិនបើតម្លៃមិនគួរផ្លា
 
 #: script_checking/error_database.csv
 msgid "2. If the value needs to change, use [code]var[/code] instead of [code]const[/code] when you first create it."
-msgstr "2. ប្រសិនបើតម្លៃត្រូវការផ្លាស់ប្តូរ សូមប្រើ [code]var[/code] ជំនួសឱ្យ [code]const[/code] នៅពេលអ្នកបង្កើតវាដំបូង។"
+msgstr "2. ប្រសិនបើតម្លៃត្រូវការផ្លាស់ប្តូរ សូមប្រើ [code]var[/code] ជំនួសឱ្យ [code]const[/code] នៅពេលយើងបង្កើតវាដំបូង។"
 
 #: script_checking/error_database.csv
 msgid "You get this error when you mix spaces and tabs in your indentation. This happens when you have a space before a tab, or a tab before a space at the start of a line."
-msgstr "អ្នកទទួលបាន error នេះនៅពេល អ្នកលាយឡំ spaces និង tabs ក្នុងការ indent របស់អ្នក។ វាកើតឡើងនៅពេលអ្នកមាន space មុន tab ឬ tab មុន space នៅដើមបន្ទាត់។"
+msgstr "យើងនឹងជួបកំហុសនេះនៅពេលយើងលាយឡំ spaces និង tabs ក្នុងការដកឃ្លាដើមបន្ទាត់ (Tab) របស់យើង។ វាកើតឡើងនៅពេលយើងមាន space មុន tab ឬ tab មុន space នៅដើមបន្ទាត់។"
 
 #: script_checking/error_database.csv
 msgid "In GDScript, you must use only tabs (not spaces) to indent your code. When you press the Tab key on your keyboard, it creates a tab character."
-msgstr "នៅក្នុង GDScript អ្នកត្រូវប្រើតែ tabs (មិនមែន spaces) ដើម្បី indent កូដរបស់អ្នក។ នៅពេលអ្នកចុចគ្រាប់ចុច Tab នៅលើ keyboard របស់អ្នក វានឹងបង្កើត tab character។"
+msgstr "នៅក្នុង GDScript យើងត្រូវប្រើតែ tabs (មិនមែន spaces) ដើម្បីដកឃ្លាដើមបន្ទាត់ (indent) កូដរបស់យើង។ នៅពេលយើងចុចគ្រាប់ចុច Tab នៅលើក្តារចុច (keyboard) របស់យើង វានឹងបង្កើតតួអក្សរ tab។"
 
 #: script_checking/error_database.csv
 msgid "If you accidentally type a space before a tab, or a tab before a space, the computer gets confused about your code's indentation."
-msgstr "ប្រសិនបើអ្នកវាយ space ដោយចៃដន្យមុន tab ឬ tab មុន space កុំព្យូទ័រនឹងមានការភាន់ច្រឡំអំពី indentation នៃកូដរបស់អ្នក។"
+msgstr "ប្រសិនបើយើងវាយ space ដោយចៃដន្យមុន tab ឬ tab មុន space កុំព្យូទ័រនឹងភាន់ច្រឡំអំពីការដកឃ្លាដើមបន្ទាត់ (Tab) នៃកូដរបស់យើង។"
 
 #: script_checking/error_database.csv
 msgid "To fix this error, go to the line mentioned in the error message. Delete any space characters at the very beginning of the line, and remove any spaces that appear after your tab characters."
-msgstr "ដើម្បីដោះស្រាយ error នេះ សូមទៅកាន់បន្ទាត់ ដែលបានលើកឡើងនៅក្នុង error message។ លុប space characters ណាមួយនៅដើមបំផុត នៃបន្ទាត់ ហើយលុប spaces ណាមួយដែលបង្ហាញបន្ទាប់ពី tab characters របស់អ្នក។"
+msgstr "ដើម្បីកែកំហុសនេះ សូមទៅកាន់បន្ទាត់ដែលបានលើកឡើងនៅក្នុងសារកំហុស។ លុប space characters ណាមួយនៅដើមបន្ទាត់ ហើយលុប spaces ណាមួយដែលនៅបន្ទាប់ពី tab characters របស់យើង។"
 
 #: script_checking/error_database.csv
 msgid "Tab characters look like an arrow pointing at a vertical line in your code: ⇥. Spaces look like centered dots: ·. Look closely to spot the difference."
-msgstr "Tab characters មើលទៅដូចជា​ ព្រួញដែលសំដៅទៅរកបន្ទាត់បញ្ឈរ នៅក្នុងកូដរបស់អ្នក៖ ⇥ ។ Spaces មើលទៅដូចជាចំណុចនៅកណ្តាល៖ ·។ មើលឱ្យបានច្បាស់ដើម្បីរកភាពខុសគ្នា។"
+msgstr "Tab characters មើលទៅដូចជាព្រួញដែលសំដៅទៅរកបន្ទាត់បញ្ឈរនៅក្នុងកូដរបស់យើង៖ ⇥។ Spaces មើលទៅដូចជាចំណុចនៅកណ្តាល៖ ·។ សូមមើលឱ្យបានច្បាស់ដើម្បីសម្គាល់ភាពខុសគ្នា។"
 
 #: script_checking/error_database.csv
 msgid "Then, make sure the line starts with only tab characters for indentation, with no spaces mixed in."
-msgstr "បន្ទាប់មក ប្រាកដថាបន្ទាត់ចាប់ផ្តើមដោយតែ tab characters សម្រាប់ indentation ដោយគ្មាន spaces លាយឡំ។"
+msgstr "បន្ទាប់មក ប្រាកដថាបន្ទាត់ចាប់ផ្តើមដោយតែ tab characters សម្រាប់ការដកឃ្លាដើមបន្ទាត់ (Tab) ដោយគ្មាន spaces លាយឡំ។"
 
 #: script_checking/error_database.csv
 msgid "A cyclic reference is when a class references itself, directly or indirectly."
@@ -315,15 +294,15 @@ msgstr "វាមានមូលហេតុដែលអាចកើតមាន
 
 #: script_checking/error_database.csv
 msgid "1. You used the class name in the class itself."
-msgstr "1. អ្នកបានប្រើឈ្មោះ class នៅក្នុង class ខ្លួនឯង។"
+msgstr "1. យើងបានប្រើឈ្មោះ class នៅក្នុង class ខ្លួនឯង។"
 
 #: script_checking/error_database.csv
 msgid "2. Your code refers to another class that refers to this class, causing an endless reference cycle."
-msgstr "2. កូដរបស់អ្នកបានភ្ជាប់ទៅកាន់ class មួយទៀត ហើយ class នោះក៏ភ្ជាប់មកកាន់ class នេះវិញ បណ្តាលឱ្យកើតជាការភ្ជាប់ទៅវិញទៅមកជារង្វង់ដែលមិនចេះបញ្ចប់។"
+msgstr "2. កូដរបស់យើងយោងទៅ class មួយទៀត ហើយ class នោះក៏យោងមក class នេះវិញ បង្កើតជាវដ្តយោងទៅវិញទៅមកមិនចេះចប់។"
 
 #: script_checking/error_database.csv
 msgid "Either way, due to how GDScript works in Godot 3, unfortunately,you cannot do this. Godot 4 should solve this problem, but you need to work around it in the meantime."
-msgstr "ដោយសាររបៀបដំណើរការរបស់ GDScript ក្នុង Godot 3 ជាអកុសល អ្នកមិនអាចធ្វើបែបនេះបានទេ។ Godot 4 នឹងដោះស្រាយបញ្ហានេះ ប៉ុន្តែបច្ចុប្បន្នអ្នកត្រូវរកវិធីកែប្រែបណ្តោះអាសន្នសិន។"
+msgstr "ដោយសាររបៀបដំណើរការរបស់ GDScript ក្នុង Godot 3 ជាអកុសល យើងមិនអាចធ្វើបែបនេះបានទេ។ Godot 4 នឹងដោះស្រាយបញ្ហានេះ ប៉ុន្តែបច្ចុប្បន្នយើងត្រូវរកវិធីកែសម្រួលបណ្តោះអាសន្នសិន។"
 
 #: script_checking/error_database.csv
 msgid "Erase the type hint in the error line, and the problem should disappear."
@@ -331,15 +310,15 @@ msgstr "លុប type hint នៅត្រង់បន្ទាត់ដែល�
 
 #: script_checking/error_database.csv
 msgid "At GDQuest, when we face this error, we remove the type hints on lines causing cyclic references. It solves the problem in the vast majority of cases."
-msgstr "នៅ GDQuest ពេលជួប error នេះ យើងតែងលុប type hints នៅត្រង់បន្ទាត់ដែលបង្កជាការភ្ជាប់ជុំ (cyclic reference)។ វិធីនេះដោះស្រាយបញ្ហាបានប្រហែល ៩០% ករណី។"
+msgstr "នៅ GDQuest ពេលជួបកំហុសនេះ យើងតែងលុប type hints នៅត្រង់បន្ទាត់ដែលបង្កជាការយោងជុំ (cyclic reference)។ វិធីនេះដោះស្រាយបញ្ហាបានក្នុងករណីភាគច្រើនបំផុត។"
 
 #: script_checking/error_database.csv
 msgid "The indentation of your code (the number of tab characters at the start of the line) is incorrect."
-msgstr "ការដាក់ចន្លោះ (indentation) នៃកូដអ្នក (ចំនួន Tab នៅដើមបន្ទាត់) មិនត្រឹមត្រូវ។"
+msgstr "ការដកឃ្លាដើមបន្ទាត់ (Tab) នៃកូដរបស់យើង (ចំនួន Tab នៅដើមបន្ទាត់) មិនត្រឹមត្រូវទេ។"
 
 #: script_checking/error_database.csv
 msgid "You are missing one or more tabs, or you inserted too many."
-msgstr "អ្នកប្រហែលជាវាយ Tab ខ្វះ ឬវាយច្រើនពេក។"
+msgstr "យើងប្រហែលជាវាយ Tab ខ្វះមួយ ឬច្រើន ឬវាយច្រើនពេក។"
 
 #: script_checking/error_database.csv
 msgid "The computer uses those leading tab characters on code lines to know which lines of code are part of a code block, like a function."
@@ -347,351 +326,351 @@ msgstr "កុំព្យូទ័រប្រើចំនួន Tab នៅដ�
 
 #: script_checking/error_database.csv
 msgid "If the line of code with the error is right after a line ending with a colon, like a function definition, you need one extra indent level compared to the previous line."
-msgstr "បើបន្ទាត់ line ដែលមាន error ស្ថិតនៅភ្លាមៗ ក្រោយបន្ទាត់ ដែលបញ្ចប់ដោយសញ្ញា៖ (colon) ដូចជាការកំណត់ function អ្នកត្រូវដាក់ Tab បន្ថែមមួយកម្រិត ធៀបនឹងបន្ទាត់ខាងលើ។"
+msgstr "បើបន្ទាត់កូដដែលមានកំហុសស្ថិតនៅភ្លាមៗក្រោយបន្ទាត់ដែលបញ្ចប់ដោយសញ្ញាចុចពីរ (:) ដូចជាការកំណត់ function យើងត្រូវដាក់ Tab បន្ថែមមួយកម្រិតធៀបនឹងបន្ទាត់ខាងលើ។"
 
 #: script_checking/error_database.csv
 msgid "In other words, your line should have one more leading tab character than the function definition."
-msgstr "និយាយឱ្យ​ ងាយយល់ បន្ទាត់របស់អ្នកត្រូវមាន Tab នៅដើមច្រើនជាងបន្ទាត់កំណត់ function ខាងលើចំនួន 1។"
+msgstr "និយាយម្យ៉ាងទៀត បន្ទាត់របស់យើងត្រូវមាន Tab នៅដើមច្រើនជាងបន្ទាត់កំណត់ function ចំនួន 1។"
 
 #: script_checking/error_database.csv
 msgid "You get this error when you wrote something that is syntactically invalid, or you are missing something to complete this line or previous lines of code."
-msgstr "អ្នកជួប error នេះពេលសរសេរកូដ ខុសនឹងវេយ្យាករណ៍ (syntax) ឬ ខ្វះសញ្ញា/ពាក្យ ណាមួយដើម្បីបំពេញបន្ទាត់នេះ ឬបន្ទាត់ខាងលើឱ្យពេញលេញ។"
+msgstr "យើងនឹងជួបកំហុសនេះនៅពេលយើងសរសេរកូដខុសនឹងក្បួនសរសេរកូដ (syntax) ឬខ្វះអ្វីមួយដើម្បីបំពេញបន្ទាត់នេះ ឬបន្ទាត់កូដខាងលើឱ្យពេញលេញ។"
 
 #: script_checking/error_database.csv
 msgid "You need to be extremely precise when you write code for the computer. This kind of error is easy to get as all it takes is one wrong character."
-msgstr "ការសរសេរកូដ ត្រូវតែច្បាស់លាស់ខ្លាំង ។ Error ប្រភេទនេះងាយកើតណាស់ គ្រាន់តែវាយអក្សរខុស 1 ឬសញ្ញាបាត់ 1 ក៏បង្ក error បានដែរ ។"
+msgstr "ពេលសរសេរកូដឱ្យកុំព្យូទ័រ យើងត្រូវសរសេរឱ្យត្រឹមត្រូវបំផុត។ Error ប្រភេទនេះងាយកើតណាស់ ព្រោះគ្រាន់តែវាយខុស ឬបាត់អក្សរតែមួយតួ ក៏បង្កជា error ដែរ។"
 
 #: script_checking/error_database.csv
 msgid "Note that this error can appear [b]after[/b] the line causing it due to how the computer reads and analyzes your code."
-msgstr "ចំណាំ៖ Error នេះអាចលោតមក បង្ហាញនៅ [b]បន្ទាប់[/b] ពីបន្ទាត់ដែល ខូច ដោយសារ របៀបដែលកុំព្យូទ័រអានកូដ។"
+msgstr "ចំណាំ៖ Error នេះអាចលោតចេញនៅ[b]បន្ទាប់[/b]ពីបន្ទាត់ដែលខុស ដោយសាររបៀបដែលកុំព្យូទ័រអាន និងពិនិត្យកូដរបស់យើង។"
 
 #: script_checking/error_database.csv
 msgid "The way to solve this kind of error is highly contextual. The error message should tell you which character or element it's missing."
-msgstr "វិធីកែ error នេះអាស្រ័យ លើស្ថានការណ៍ជាក់លាក់។ សូមអាន error message ឱ្យច្បាស់ វានឹងប្រាប់ថា ខ្វះសញ្ញា ឬពាក្យណា។"
+msgstr "វិធីកែ error នេះគឺអាស្រ័យលើស្ថានភាពកូដជាក់ស្តែង។ សារ error នឹងប្រាប់យើងថា តើវាខ្វះអក្សរ ឬផ្នែកណាមួយ។"
 
 #: script_checking/error_database.csv
 msgid "If the error says \"expected,\" then you're likely missing something in one of the [b]previous[/b] code lines. It could be a punctuation mark, a parenthesis, or something else."
-msgstr "បើ error បង្ហាញពាក្យ \"expected\" អ្នកប្រហែលជាខ្វះសញ្ញា ឬពាក្យណាមួយនៅ ក្នុងបន្ទាត់កូដ [b]ខាងលើ[/b]។ វាអាចជាសញ្ញាចុច, វង់ក្រចក, ឬអ្វីផ្សេង។"
+msgstr "បើ error ប្រាប់ថា \"expected\" យើងប្រហែលជាខ្វះអ្វីមួយនៅបន្ទាត់កូដ[b]ខាងលើ[/b]។ វាអាចជាសញ្ញាផ្សេងៗ (ដូចជា . ឬ ,) វង់ក្រចក ឬអ្វីផ្សេងទៀត។"
 
 #: script_checking/error_database.csv
 msgid "If it says \"unterminated,\" you are missing some character at the end of an expression, like a closing bracket. In this case, it most likely comes from the line with the error."
-msgstr "បើវាបង្ហាញ \"unterminated\" មានន័យថា អ្នកខ្វះសញ្ញាបិទ នៅចុងបន្ទាត់ ដូចជា ] ឬ )។ ករណីនេះ ច្រើនតែខុសនៅត្រង់បន្ទាត់ដែលមាន error នោះតែម្តង។"
+msgstr "បើវាប្រាប់ថា \"unterminated\" មានន័យថាយើងភ្លេចបិទសញ្ញានៅចុងឃ្លាកូដ (expression) ដូចជាវង់ក្រចកបិទជាដើម។ ករណីនេះ ច្រើនតែខុសនៅត្រង់បន្ទាត់ដែលមាន error នោះតែម្តង។"
 
 #: script_checking/error_database.csv
 msgid "You get this error when you use a special character that GDScript doesn't recognize."
-msgstr "អ្នកជួប error នេះពេលប្រើអក្សរ ឬសញ្ញាពិសេសដែល GDScript មិនស្គាល់។"
+msgstr "យើងជួប error នេះពេលប្រើអក្សរពិសេសដែល GDScript មិនស្គាល់។"
 
 #: script_checking/error_database.csv
 msgid "This includes accented letters (like é, à, ñ), special symbols, or characters from non-Latin alphabets in your code instructions (not in strings)."
-msgstr "រួមមានអក្សរមានសញ្ញា (ដូច é, à, ñ), សញ្ញាពិសេស ឬអក្សរខ្មែរ/មិនមែនអក្សរឡាតាំង នៅក្នុងឈ្មោះ variable ឬ function (មិនមែននៅក្នុង text ដែលដាក់ក្នុង \" \")។"
+msgstr "វារួមមានអក្សរមានសញ្ញា (ដូចជា é, à, ñ) សញ្ញាពិសេស ឬអក្សរដែលមិនមែនជាអក្សរឡាតាំង (ដូចជាអក្សរខ្មែរ) នៅក្នុងកូដបញ្ជារបស់យើង (មិនមែននៅក្នុង string ទេ)។"
 
 #: script_checking/error_database.csv
 msgid "[b]Note:[/b] Godot 4 supports special and non-Latin characters in code (Unicode characters), but this app is built with Godot 3, which does not."
-msgstr "[b]ចំណាំ៖[/b] Godot 4 អាចប្រើអក្សរពិសេស/អក្សរខ្មែរក្នុងកូដបាន ប៉ុន្តែកម្មវិធីនេះបង្កើតដោយ Godot 3 ដែលមិនទាន់គាំទ្រ។"
+msgstr "[b]ចំណាំ៖[/b] Godot 4 អាចប្រើអក្សរពិសេស និងអក្សរមិនមែនឡាតាំងក្នុងកូដ (Unicode) បាន ប៉ុន្តែកម្មវិធីនេះបង្កើតដោយ Godot 3 ដែលមិនទាន់គាំទ្រទេ។"
 
 #: script_checking/error_database.csv
 msgid "To fix this error, remove any accented letters or special characters from your variable names, function names, and other code elements."
-msgstr "ដើម្បីកែ error នេះ សូមដកអក្សរមានសញ្ញា ឬសញ្ញាពិសេសចេញពីឈ្មោះ variable, function និងឈ្មោះផ្សេងៗក្នុងកូដ។"
+msgstr "ដើម្បីកែ error នេះ យើងត្រូវដកអក្សរមានសញ្ញា ឬអក្សរពិសេសចេញពីឈ្មោះ variable ឈ្មោះ function និងផ្នែកផ្សេងៗក្នុងកូដ។"
 
 #: script_checking/error_database.csv
 msgid "You can use accented characters inside text strings (between quotes), but not in the code itself."
-msgstr "អ្នកអាចប្រើ អក្សរពិសេស/អក្សរខ្មែរបាន​ នៅក្នុង text (ដាក់ក្នុង \" \") ប៉ុន្តែមិនអាចប្រើជាឈ្មោះកូដបានទេ។"
+msgstr "យើងអាចប្រើអក្សរមានសញ្ញានៅក្នុង text string (ក្នុងសញ្ញាធ្មេញកណ្ដុរ) បាន ប៉ុន្តែមិនអាចប្រើក្នុងកូដផ្ទាល់បានទេ។"
 
 #: script_checking/error_database.csv
 msgid "You can replace accented letters with their non-accented equivalents. For example, change [code]café[/code] to [code]cafe[/code]."
-msgstr "អ្នកអាចប្តូរ អក្សរមានសញ្ញា ទៅជាអក្សរធម្មតា។ ឧទាហរណ៍ ប្តូរ [code]café[/code] ទៅជា [code]cafe[/code]។"
+msgstr "យើងអាចប្តូរអក្សរមានសញ្ញាទៅជាអក្សរធម្មតាដែលគ្មានសញ្ញាបាន។ ឧទាហរណ៍ ប្តូរ [code]café[/code] ទៅជា [code]cafe[/code]។"
 
 #: script_checking/error_database.csv
 msgid "This error tells you that you are missing a parenthesis (or sometimes a comma or a path)."
-msgstr "Error នេះប្រាប់ថា អ្នកខ្វះវង់ក្រចក (parenthesis) ឬជួនកាល ខ្វះសញ្ញាក្បៀស (,) ឬផ្លូវ (path)។"
+msgstr "Error នេះប្រាប់ថាយើងខ្វះវង់ក្រចក (ឬជួនកាលខ្វះសញ្ញាក្បៀស ឬ path)។"
 
 #: script_checking/error_database.csv
 msgid "Three keywords in GDScript work like function calls and require parentheses: [code]yield()[/code], [code]preload()[/code], and [code]assert()[/code]."
-msgstr "ពាក្យ​ keywords ចំនួន 3 ក្នុង GDScript ដំណើរការដូច function ហើយត្រូវមានវង់ក្រចក៖ [code]yield()[/code], [code]preload()[/code], និង [code]assert()[/code]។"
+msgstr "ពាក្យគន្លឹះ (keywords) ចំនួន 3 ក្នុង GDScript ដំណើរការដូចការហៅ function ហើយត្រូវតែមានវង់ក្រចក៖ [code]yield()[/code], [code]preload()[/code], និង [code]assert()[/code]។"
 
 #: script_checking/error_database.csv
 msgid "To address the error, you want to add the missing opening parenthesis, the closing parenthesis, or the comma."
-msgstr "ដើម្បីកែ error នេះ សូមបន្ថែម វង់ក្រចកបើក ( ឬបិទ ) ឬសញ្ញាក្បៀស (,) ដែលខ្វះ។"
+msgstr "ដើម្បីកែ error នេះ យើងត្រូវបន្ថែមវង់ក្រចកបើក វង់ក្រចកបិទ ឬសញ្ញាក្បៀសដែលខ្វះ។"
 
 #: script_checking/error_database.csv
 msgid "This error happens in several cases:"
-msgstr "Error នេះកើតឡើង ក្នុងករណីដូចខាងក្រោម៖"
+msgstr "Error នេះកើតឡើងក្នុងករណីខ្លះៗដូចខាងក្រោម៖"
 
 #: script_checking/error_database.csv
 msgid "1. You wrote an identifier (variable or function name) in the wrong place."
-msgstr "1. អ្នកបានសរសេរអត្តសញ្ញាណកម្ម (ឈ្មោះអថេរ variable ឬឈ្មោះ function) នៅកន្លែងខុស។"
+msgstr "1. យើងបានសរសេរឈ្មោះ (identifier) ដូចជាឈ្មោះ variable ឬ function នៅខុសកន្លែង។"
 
 #: script_checking/error_database.csv
 msgid "2. You wrote a keyword like [code]var[/code], [code]func[/code], [code]for[/code], or [code]signal[/code], and you did not follow it by a name."
-msgstr "2. អ្នកបានសរសេរពាក្យគន្លឹះដូចជា [code]var[/code], [code]func[/code], [code]for[/code] ឬ [code]signal[/code] ប៉ុន្តែអ្នកមិនបានដាក់ឈ្មោះតាមក្រោយវាទេ។"
+msgstr "2. យើងបានសរសេរពាក្យគន្លឹះដូចជា [code]var[/code], [code]func[/code], [code]for[/code], ឬ [code]signal[/code] ប៉ុន្តែភ្លេចដាក់ឈ្មោះតាមពីក្រោយ។"
 
 #: script_checking/error_database.csv
 msgid "3. You wrote a function definition but forgot the parentheses before the colon."
-msgstr "3. អ្នកបានសរសេរនិយមន័យ function ប៉ុន្តែភ្លេចដាក់វង់ក្រចកមុនសញ្ញាចុចពីរ។"
+msgstr "3. យើងបានសរសេរបង្កើត function ប៉ុន្តែភ្លេចដាក់វង់ក្រចកនៅមុនសញ្ញាចុចពីរ (:)។"
 
 #: script_checking/error_database.csv
 msgid "If the error tells you it expected something, you likely forgot to write a name after a keyword like [code]var[/code], [code]func[/code], [code]for[/code], or [code]signal[/code], making your code invalid. Or you forgot parentheses in a function definition. You can address the error by adding the missing name or parentheses."
-msgstr "បើ error ប្រាប់ថា \"expected...\" អ្នកប្រហែលជាភ្លេចដាក់ឈ្មោះ បន្ទាប់ពី [code]var[/code], [code]func[/code] ជាដើម ឬភ្លេចវង់ក្រចកក្នុង function។ គ្រាន់តែបន្ថែមឈ្មោះ ឬវង់ក្រចកដែលខ្វះ គឺរួចរាល់។"
+msgstr "បើ error ប្រាប់ថា \"expected\" យើងប្រហែលជាភ្លេចដាក់ឈ្មោះបន្ទាប់ពីពាក្យគន្លឹះដូចជា [code]var[/code], [code]func[/code], [code]for[/code], ឬ [code]signal[/code] ដែលធ្វើឱ្យកូដខុស ឬភ្លេចវង់ក្រចកពេលបង្កើត function។ យើងអាចកែ error នេះដោយបន្ថែមឈ្មោះ ឬវង់ក្រចកដែលខ្វះ។"
 
 #: script_checking/error_database.csv
 msgid "If the error says you have something unexpected, you are likely missing a keyword like [code]var[/code], [code]func[/code], [code]for[/code], etc."
-msgstr "បើ error ប្រាប់ថា \"unexpected...\" មានន័យថា អ្នកប្រហែលជាខ្វះ keywords ដូចជា [code]var[/code], [code]func[/code], [code]for[/code] នៅខាងមុខ។"
+msgstr "បើ error ប្រាប់ថា \"unexpected\" យើងប្រហែលជាខ្វះពាក្យគន្លឹះដូចជា [code]var[/code], [code]func[/code], [code]for[/code] ជាដើម។"
 
 #: script_checking/error_database.csv
 msgid "Another possibility is that you need to write a colon at the end of a function definition, [code]for[/code] loop, or a line starting with [code]if[/code], [code]elif[/code], or [code]else[/code]."
-msgstr "ករណីមួយទៀត អ្នកអាចភ្លេចដាក់សញ្ញា៖ (colon) នៅចុងបន្ទាត់កំណត់ function, [code]for[/code] loop, ឬបន្ទាត់ដែលចាប់ផ្តើមដោយ [code]if[/code], [code]elif[/code], [code]else[/code]។"
+msgstr "ករណីមួយទៀត គឺយើងត្រូវដាក់សញ្ញាចុចពីរ (:) នៅចុងបន្ទាត់បង្កើត function, [code]for[/code] loop, ឬបន្ទាត់ដែលផ្តើមដោយ [code]if[/code], [code]elif[/code], ឬ [code]else[/code]។"
 
 #: script_checking/error_database.csv
 msgid "This error tells you that you are missing a type somewhere. A type can be [code]int[/code], [code]float[/code], [code]String[/code], [code]Array[/code], [code]Vector2[/code], and many identifiers representing a data structure."
-msgstr "Error នេះប្រាប់ថាអ្នកខ្វះការកំណត់ប្រភេទទិន្នន័យ (type)។ Type អាចជា [code]int[/code], [code]float[/code], [code]String[/code], [code]Array[/code], [code]Vector2[/code] ឬប្រភេទដទៃទៀត។"
+msgstr "Error នេះប្រាប់ថាយើងខ្វះប្រភេទទិន្នន័យ (type) នៅកន្លែងណាមួយ។ Type អាចជា [code]int[/code], [code]float[/code], [code]String[/code], [code]Array[/code], [code]Vector2[/code] និងឈ្មោះ (identifier) ជាច្រើនទៀតដែលតំណាងឱ្យទម្រង់ទិន្នន័យ។"
 
 #: script_checking/error_database.csv
 msgid "Most of the time, this error occurs when you wrote a colon after a variable name but did not follow it with a type name."
-msgstr "ភាគច្រើន error នេះកើតពេលអ្នកដាក់សញ្ញា៖ បន្ទាប់ពីឈ្មោះ variable ប៉ុន្តែភ្លេចដាក់ប្រភេទទិន្នន័យ (type) តាមពីក្រោយ។"
+msgstr "ភាគច្រើន error នេះកើតឡើងពេលយើងដាក់សញ្ញាចុចពីរ (:) បន្ទាប់ពីឈ្មោះ variable ប៉ុន្តែភ្លេចដាក់ឈ្មោះ type តាមពីក្រោយ។"
 
 #: script_checking/error_database.csv
 msgid "It also occurs when you write an arrow ([code]->[/code]) after the parentheses of a function definition but do not follow it with a type name."
-msgstr "វាក៏កើតឡើងដែរ ពេលអ្នកដាក់សញ្ញា [code]->[/code] បន្ទាប់ពីវង់ក្រចកនៃ function ប៉ុន្តែភ្លេចដាក់ប្រភេទទិន្នន័យ (type) តាមពីក្រោយ។"
+msgstr "វាក៏កើតឡើងដែរ ពេលយើងដាក់សញ្ញាព្រួញ ([code]->[/code]) បន្ទាប់ពីវង់ក្រចកនៃ function ប៉ុន្តែភ្លេចដាក់ឈ្មោះ type តាមពីក្រោយ។"
 
 #: script_checking/error_database.csv
 msgid "To solve this, you need to write the name of the type after the colon, arrow (in the case of function return types), inside parentheses (for export types), or after the [code]as[/code] keyword."
-msgstr "ដើម្បីកែ សូមដាក់ឈ្មោះ type នៅបន្ទាប់ពីសញ្ញា៖, សញ្ញា [code]->[/code] (សម្រាប់ function), នៅក្នុងវង់ក្រចក (សម្រាប់ export) ឬបន្ទាប់ពីពាក្យ [code]as[/code]។"
+msgstr "ដើម្បីកែបញ្ហានេះ យើងត្រូវដាក់ឈ្មោះ type បន្ទាប់ពីសញ្ញាចុចពីរ (:) សញ្ញាព្រួញ (សម្រាប់តម្លៃដែល function បញ្ជូនត្រឡប់) ក្នុងវង់ក្រចក (សម្រាប់ export) ឬបន្ទាប់ពីពាក្យ [code]as[/code]។"
 
 #: script_checking/error_database.csv
 msgid "The variable, function name, or class name you are trying to use does not exist."
-msgstr "ឈ្មោះ variable, function, ឬ class ដែលអ្នកកំពុងហៅ មិនមាននៅក្នុងកូដទេ។"
+msgstr "Variable ឈ្មោះ function ឬឈ្មោះ class ដែលយើងកំពុងហៅប្រើ គឺមិនមានទេ។"
 
 #: script_checking/error_database.csv
 msgid "You most often get this error when you make typos. Maybe you swapped two letters, forgot a letter... sometimes, it's hard to spot."
-msgstr "Error នេះកើតញឹកញាប់បំផុតពីការវាយអក្សរខុស (typo)។ ប្រហែលជាប្តូរអក្សរផ្ទុយ, ភ្លេចអក្សរមួយ... ជួនកាលវាពិបាករកណាស់។"
+msgstr "យើងជួប error នេះញឹកញាប់បំផុតពេលវាយអក្សរខុស (typo)។ ប្រហែលជាច្រឡំឆ្លាស់អក្សរ ឬភ្លេចអក្សរមួយតួ... ជួនកាលពិបាករកណាស់។"
 
 #: script_checking/error_database.csv
 msgid "The other cause for this error is that you didn't define the variable, function, or class you're trying to access."
-msgstr "មូលហេតុមួយទៀតដែលបង្កឱ្យមាន error នេះ គឺអ្នកមិនទាន់បានបង្កើត (define) variable, function, ឬ class ដែលអ្នកកំពុងហៅប្រើនោះទេ។"
+msgstr "មូលហេតុមួយទៀត គឺយើងមិនទាន់បានបង្កើត (define) variable, function, ឬ class ដែលយើងកំពុងហៅប្រើនោះទេ។"
 
 #: script_checking/error_database.csv
 msgid "To solve this error, triple-check that there is no typo in the line."
-msgstr "ដើម្បីកែ error នេះ សូមពិនិត្យមើលឱ្យបានច្បាស់ 3 ដង ថាតើមានការវាយអក្សរខុស (typo) នៅក្នុងបន្ទាត់នោះដែរឬទេ។"
+msgstr "ដើម្បីកែ error នេះ យើងត្រូវពិនិត្យមើលឱ្យច្បាស់ 3 ដង ថាតើមានវាយអក្សរខុស (typo) នៅបន្ទាត់នោះឬអត់។"
 
 #: script_checking/error_database.csv
 msgid "If you can, try to go to the variable or function definition, double-click the name, copy it, and paste it where you see the error."
-msgstr "បើអាច សូមចុចទៅកន្លែងបង្កើត variable ឬ function នោះ ចុចពីរដងលើឈ្មោះវា ចម្លង (Copy) រួចយកទៅបិទភ្ជាប់ (Paste) ជំនួសឈ្មោះដែលមាន error។"
+msgstr "បើអាច យើងគួរចុចទៅកន្លែងបង្កើត variable ឬ function នោះ ចុចពីរដងលើឈ្មោះវា ដើម្បីចម្លង (Copy) រួចបិទភ្ជាប់ (Paste) នៅកន្លែងមាន error។"
 
 #: script_checking/error_database.csv
 msgid "If you don't see any typo, then you need to ensure that you defined the variable, function, or class you are referring to."
-msgstr "បើពិនិត្យហើយ មិនឃើញមានអក្សរខុសទេ នោះអ្នកត្រូវប្រាកដថា អ្នកបានសរសេរកូដបង្កើត variable, function, ឬ class នោះពិតប្រាកដនៅក្នុងកូដរបស់អ្នក។"
+msgstr "បើគ្មានអក្សរខុសទេ យើងត្រូវប្រាកដថាយើងបានបង្កើត variable, function, ឬ class ដែលយើងកំពុងហៅប្រើនោះរួចហើយ។"
 
 #: script_checking/error_database.csv
 msgid "You can only use keywords like [code]break[/code] or [code]continue[/code] in a loop. Outside a loop, they are invalid."
-msgstr "ពាក្យបញ្ជា keywords ដូចជា [code]break[/code] ឬ [code]continue[/code] អាចប្រើបានតែនៅក្នុង loop ប៉ុណ្ណោះ។ បើដាក់ខាងក្រៅ loop កុំព្យូទ័រនឹងចាត់ទុកថាខុស។"
+msgstr "យើងអាចប្រើពាក្យគន្លឹះ (keywords) ដូចជា [code]break[/code] ឬ [code]continue[/code] បានតែក្នុង loop ប៉ុណ្ណោះ។ បើដាក់ក្រៅ loop គឺខុសហើយ។"
 
 #: script_checking/error_database.csv
 msgid "The [code]continue[/code] keyword means \"jump to the next iteration of the loop.\" And the [code]break[/code] keyword means \"end the loop right now and jump to the first line of code after the loop block."
-msgstr "[code]continue[/code] មានន័យថា \"រំលងដំណើរការបច្ចុប្បន្ន ហើយចាប់ផ្តើមដំណើរការដំបូងនៃជំហានបន្ទាប់ក្នុង loop\"។ រីឯ [code]break[/code] មានន័យថា \"បញ្ចប់ loop ភ្លាមៗ ហើយលោតទៅដំណើរការ បន្ទាត់កូដដែលនៅខាងក្រោយ loop\"។"
+msgstr "ពាក្យ [code]continue[/code] មានន័យថា \"លោតទៅជុំបន្ទាប់នៃ loop\"។ ឯពាក្យ [code]break[/code] មានន័យថា \"បញ្ចប់ loop ភ្លាមៗ ហើយលោតទៅបន្ទាត់កូដដំបូងបន្ទាប់ពី loop\"។"
 
 #: script_checking/error_database.csv
 msgid "If you wrote one of these keywords outside a loop, you need to remove it."
-msgstr "បើអ្នកដាក់ ពាក្យបញ្ជា keywords ទាំងនេះខាងក្រៅ loop សូមលុបវាចេញ។"
+msgstr "បើយើងដាក់ពាក្យគន្លឹះទាំងនេះនៅក្រៅ loop យើងត្រូវលុបវាចេញ។"
 
 #: script_checking/error_database.csv
 msgid "If you are trying to use it inside a loop, your indentation is most likely at fault. You may need to insert one or more leading tab characters to the keyword."
-msgstr "បើអ្នកចង់ប្រើវា នៅក្នុង loop ប៉ុន្តែនៅ តែមាន error នោះបញ្ហា ភាគច្រើនមកពីការដាក់ចន្លោះ (indentation)។ សូមពិនិត្យថាតើអ្នក បានចុច Tab នៅដើមបន្ទាត់ ឱ្យត្រូវតាមកម្រិតរបស់ loop ឬនៅ។"
+msgstr "បើយើងចង់ប្រើវាក្នុង loop បញ្ហាភាគច្រើនមកពីការដកឃ្លាដើមបន្ទាត់ (Tab) មិនត្រូវ។ យើងប្រហែលជាត្រូវចុច Tab មួយ ឬច្រើនដងនៅមុខពាក្យគន្លឹះនោះ។"
 
 #: script_checking/error_database.csv
 msgid "When the computer talks about a constant expression, it expects a fixed value, a fixed calculation, or the name of an existing constant."
-msgstr "ពេលកុំព្យូទ័រនិយាយថា \"constant expression\" មានន័យថាវា ចង់បានតម្លៃដែលមិនប្រែប្រួល ដូចជា លេខថេរ, ការគណនាដែលចេញលទ្ធផលថេរ, ឬឈ្មោះនៃ constant ដែលអ្នកបានកំណត់រួចហើយ។"
+msgstr "ពេលកុំព្យូទ័រនិយាយពី constant expression វាត្រូវការតម្លៃថេរ ការគណនាថេរ ឬឈ្មោះ constant ដែលមានស្រាប់។"
 
 #: script_checking/error_database.csv
 msgid "In other words, it wants something that can never change. This is why the computer will reject function calls and variables where it needs a constant expression."
-msgstr "និយាយឱ្យងាយយល់ វាចង់បានតម្លៃដែល \"មិនអាចប្តូរបាន\"។ ហេតុនេះហើយ ទើបកុំព្យូទ័រមិនយល់ព្រមឱ្យអ្នកដាក់ function ឬ variable ទៅក្នុងកន្លែងដែលត្រូវការ constant ទេ។"
+msgstr "និយាយឱ្យស្រួលស្តាប់ វាចង់បានអ្វីដែលមិនអាចប្តូរតម្លៃបាន។ ហេតុនេះទើបកុំព្យូទ័រមិនព្រមទទួលយកការហៅ function ឬ variable នៅកន្លែងដែលត្រូវការ constant expression ទេ។"
 
 #: script_checking/error_database.csv
 msgid "You need to replace function calls or variables with a constant value like a whole number, decimal number, string, vector, a predefined array, etc."
-msgstr "សូមដក function ឬ variable ចេញ រួចដាក់តម្លៃថេរ ជំនួសវិញ ដូចជា ចំនួនគត់, ចំនួនទសភាគ, អក្សរ (string), វ៉ិចទ័រ (vector), ឬ array ដែលកំណត់រួចជាស្រេច។"
+msgstr "យើងត្រូវប្តូរការហៅ function ឬ variable ទៅជាតម្លៃថេរ ដូចជា ចំនួនគត់ ចំនួនទសភាគ string, vector ឬ array ដែលកំណត់ទុកជាមុន ជាដើម។"
 
 #: script_checking/error_database.csv
 msgid "You can also use arithmetic operators like multiplications (*), additions (+), and so on."
-msgstr "អ្នកក៏អាចប្រើសញ្ញាគណិតវិទ្យាដូចជា គុណ (*), បូក (+), ឬសញ្ញាផ្សេងៗទៀតបានដែរ។"
+msgstr "យើងក៏អាចប្រើសញ្ញាគណិតវិទ្យាដូចជា គុណ (*) បូក (+) និងសញ្ញាផ្សេងទៀតបានដែរ។"
 
 #: script_checking/error_database.csv
 msgid "When defining a new class, you need to follow a specific pattern. You must write the name in plain text, starting with a letter."
-msgstr "ពេលបង្កើត class ថ្មី អ្នកត្រូវដាក់ឈ្មោះ តាមគោលការណ៍ ដែលបានកំណត់៖ ឈ្មោះត្រូវតែជា អក្សរឡាតាំងធម្មតា ហើយត្រូវចាប់ផ្តើមដោយអក្សរ (មិនមែនលេខ ឬសញ្ញាផ្សេង)។"
+msgstr "ពេលបង្កើត class ថ្មី យើងត្រូវសរសេរឈ្មោះតាមទម្រង់ជាក់លាក់ គឺសរសេរជាអក្សរធម្មតា ហើយផ្តើមដោយអក្សរ (មិនមែនលេខទេ)។"
 
 #: script_checking/error_database.csv
 msgid "We typically write class names in PascalCase: with a capital letter at the start of every word that composes the class name."
-msgstr "ជាទូទៅ គេតែងសរសេរឈ្មោះ class ជាទម្រង់ PascalCase គឺចាប់ផ្តើមពាក្យនីមួយៗដោយអក្សរធំ ដូចជា 'MyPlayerClass'។"
+msgstr "ជាទូទៅ យើងសរសេរឈ្មោះ class ជាទម្រង់ PascalCase គឺដាក់អក្សរធំនៅដើមពាក្យនីមួយៗនៃឈ្មោះ class។"
 
 #: script_checking/error_database.csv
 msgid "To fix this error, replace whatever you put after the 'extends' or 'class_name' keyword by a name without spaces and starting with a capital letter."
-msgstr "ដើម្បីកែ error នេះ សូមដកឈ្មោះចាស់ចេញពីក្រោយពាក្យ 'extends' ឬ 'class_name' រួចដាក់ឈ្មោះថ្មីដែលគ្មានចន្លោះទទេ (spaces) និងចាប់ផ្តើមដោយអក្សរធំ។"
+msgstr "ដើម្បីកែ error នេះ យើងត្រូវប្តូរឈ្មោះក្រោយពាក្យ 'extends' ឬ 'class_name' ទៅជាឈ្មោះថ្មីដែលគ្មានដកឃ្លា (spaces) និងផ្តើមដោយអក្សរធំ។"
 
 #: script_checking/error_database.csv
 msgid "You can optionally use numbers in the name, but not in the first position."
-msgstr "អ្នកអាចដាក់លេខចូលក្នុងឈ្មោះបាន ប៉ុន្តែមិនអាចដាក់លេខ នៅពេលចាប់ផ្តើមឈ្មោះទេ។"
+msgstr "យើងអាចដាក់លេខក្នុងឈ្មោះបាន ប៉ុន្តែហាមដាក់នៅខាងមុខគេ។"
 
 #: script_checking/error_database.csv
 msgid "You are trying to define a function or variable that already exists; You can't do that."
-msgstr "អ្នកកំពុងព្យាយាមបង្កើត function ឬ variable ដែលមានឈ្មោះដដែលនឹង អ្វីដែលមានស្រាប់រួចហើយ។ ការធ្វើបែបនេះមិនអាចទៅរួចទេ។"
+msgstr "យើងកំពុងបង្កើត function ឬ variable ដែលមានឈ្មោះរួចហើយ។ យើងមិនអាចធ្វើបែបនេះបានទេ។"
 
 #: script_checking/error_database.csv
 msgid "Perhaps the function or variable already exists in the current code file, but it may also be in a parent class that this GDScript code extends."
-msgstr "ប្រហែលជា ឈ្មោះនោះមានស្រាប់នៅក្នុង file កូដរបស់អ្នក ឬក៏មាននៅក្នុង parent class ដែលកូដនេះបាន 'extends' មក។"
+msgstr "ប្រហែលជា function ឬ variable នោះមានស្រាប់ក្នុង file កូដនេះ ឬមានក្នុង parent class ដែលកូដ GDScript នេះបាន extends មក។"
 
 #: script_checking/error_database.csv
 msgid "In the app, your code extends some built-in Godot code that's not visible to you."
-msgstr "នៅក្នុង កម្មវិធីនេះ កូដរបស់អ្នកកំពុង 'extends' ទៅកាន់កូដស្តង់ដាររបស់ Godot ដែលអ្នកមិនអាចមើលឃើញផ្ទាល់។"
+msgstr "ក្នុងកម្មវិធីនេះ កូដរបស់យើងបាន extends ពីកូដស្រាប់របស់ Godot ដែលយើងមើលមិនឃើញ។"
 
 #: script_checking/error_database.csv
 msgid "When that happens, you need to either rename your function or variable to one that will not collide with an existing one or remove this line of code."
-msgstr "ករណីនេះ អ្នកត្រូវប្តូរឈ្មោះ function ឬ variable របស់អ្នកទៅជា ឈ្មោះផ្សេងដែលមិនជាន់គ្នា ឬលុបបន្ទាត់កូដនេះចោល។"
+msgstr "បើជួបបញ្ហានេះ យើងត្រូវប្តូរឈ្មោះ function ឬ variable ទៅឈ្មោះថ្មីកុំឱ្យជាន់គេ ឬលុបបន្ទាត់កូដនេះចោល។"
 
 #: script_checking/error_database.csv
 msgid "You are trying to define a signal that already exists; You can't do that."
-msgstr "អ្នកកំពុងព្យាយាមបង្កើត signal ដែលមានឈ្មោះ ដដែលនឹងអ្វីដែលមានស្រាប់រួចហើយ។ ការធ្វើបែបនេះមិនអាចទៅរួចទេ។"
+msgstr "យើងកំពុងបង្កើត signal ដែលមានឈ្មោះរួចហើយ។ យើងមិនអាចធ្វើបែបនេះបានទេ។"
 
 #: script_checking/error_database.csv
 msgid "Perhaps the signal already exists in the current code file, but it may also be in a parent class that this GDScript code extends."
-msgstr "signal នោះប្រហែលជា មានស្រាប់នៅក្នុង file កូដរបស់អ្នក ឬក៏នៅក្នុង parent class ដែលកូដនេះបាន 'extends' មក។"
+msgstr "ប្រហែលជា signal នោះមានស្រាប់ក្នុង file កូដនេះ ឬមានក្នុង parent class ដែលកូដ GDScript នេះបាន extends មក។"
 
 #: script_checking/error_database.csv
 msgid "When that happens, you need to either rename your signal to one that will not collide with an existing one or remove this line of code."
-msgstr "ដើម្បីកែ អ្នកត្រូវប្តូរឈ្មោះ signal ទៅជាឈ្មោះថ្មី ដែលមិនជាន់គ្នា ឬលុបបន្ទាត់កូដនេះចេញ។"
+msgstr "បើជួបបញ្ហានេះ យើងត្រូវប្តូរឈ្មោះ signal ទៅឈ្មោះថ្មីកុំឱ្យជាន់គេ ឬលុបបន្ទាត់កូដនេះចោល។"
 
 #: script_checking/error_database.csv
 msgid "The function you're trying to define exists in a parent class, so your definition overrides the parent class's function."
-msgstr "function ដែលអ្នកកំពុងសរសេរ មានស្រាប់នៅក្នុង parent class រួចហើយ ដូច្នេះកូដ របស់អ្នកនឹងទៅជំនួស (override) function របស់ parent class។"
+msgstr "function ដែលយើងកំពុងបង្កើតមានស្រាប់ក្នុង parent class ហើយ ដូច្នេះកូដយើងនឹងទៅសរសេរជាន់ពីលើ (override) function របស់ parent class។"
 
 #: script_checking/error_database.csv
 msgid "When you override a parent class's function, the new function must match the parent. The new function should have the same number and type of parameters as the parent class."
-msgstr "ពេល override function របស់ parent class, function ថ្មីរបស់អ្នកត្រូវតែមាន រចនាសម្ព័ន្ធដូចគ្នាបេះបិទ គឺត្រូវមានចំនួន និងប្រភេទ parameter ដូច function ដើម។"
+msgstr "ពេលយើង override function របស់ parent class នោះ function ថ្មីត្រូវតែដូច parent ដែរ គឺត្រូវមានចំនួន និងប្រភេទ parameter ដូចគ្នាបេះបិទ។"
 
 #: script_checking/error_database.csv
 msgid "For example, if the parent has two arguments, you need your new function also to have two arguments. If you use type hints in your function definitions, the argument types must match the parent class."
-msgstr "ឧទាហរណ៍៖ បើ parent ទទួល argument 2 កូដថ្មីរបស់អ្នកក៏ត្រូវទទួល argument 2 ដែរ។ បើអ្នកដាក់ type hint (ដូចជា 'int', 'String') ប្រភេទទិន្នន័យក៏ត្រូវដូចគ្នាដែរ។"
+msgstr "ឧទាហរណ៍៖ បើ parent មាន argument 2 នោះ function ថ្មីរបស់យើងក៏ត្រូវមាន 2 ដែរ។ បើយើងប្រើ type hints ក្នុង function ប្រភេទ argument ក៏ត្រូវដូច parent class ដែរ។"
 
 #: script_checking/error_database.csv
 msgid "You need to check the parent class's function and its definition in the code reference. Then, you need to edit your function definition to have the same number and type of parameters as the parent class."
-msgstr "សូមចូលទៅមើលឯកសារ Code Reference របស់ Godot ដើម្បីពិនិត្យ function ដើមរបស់ parent class រួចកែ function របស់អ្នកឱ្យមានចំនួន និងប្រភេទ parameter ដូចគ្នា។"
+msgstr "យើងត្រូវឆែកមើល function ដើមរបស់ parent class ក្នុង code reference។ បន្ទាប់មក កែ function របស់យើងឱ្យមានចំនួន និងប្រភេទ parameter ដូចគ្នា។"
 
 #: script_checking/error_database.csv
 msgid "This whole class of errors has to do with calling functions with either the wrong number of arguments or the wrong kind of argument. You will need to use the error message to see what is going wrong."
-msgstr "ក្រុម error នេះកើតឡើង ដោយសារការហៅ function ដោយដាក់ argument ខុសចំនួន ឬខុសប្រភេទ។ សូមអាន error message ឱ្យច្បាស់ ដើម្បីដឹងថា ត្រង់ណាខុស។"
+msgstr "Error ក្រុមនេះកើតពេលយើងហៅ function ដោយដាក់ចំនួន argument ខុស ឬខុសប្រភេទ។ យើងត្រូវអានសារ error ដើម្បីដឹងថាខុសត្រង់ណា។"
 
 #: script_checking/error_database.csv
 msgid "You need to either remove, add, or change the values you're trying to pass to the function to solve this issue. To know exactly how many arguments you need, you need to check the code reference. It will show you the function definition and the mandatory arguments."
-msgstr "ដើម្បីកែ អ្នកត្រូវលុប, បន្ថែម, ឬប្តូរតម្លៃដែលអ្នកដាក់ចូល function។ បើមិនដឹងថា ត្រូវដាក់ប៉ុន្មានទេ សូមមើលក្នុង Code Reference វានឹងប្រាប់អ្នកពីចំនួន និងប្រភេទ argument ដែល function នោះត្រូវការ។"
+msgstr "ដើម្បីកែបញ្ហានេះ យើងត្រូវលុប បន្ថែម ឬប្តូរតម្លៃដែលបញ្ជូនចូល function។ បើចង់ដឹងច្បាស់ថាត្រូវការ argument ប៉ុន្មាន យើងត្រូវឆែកក្នុង code reference ដែលបង្ហាញពីទម្រង់ function និង arguments ចាំបាច់។"
 
 #: script_checking/error_database.csv
 msgid "All the values in your code have a specific type. That type can be a whole number (int), a decimal number (float), text (String), and so on. There are tons of possible types, and you can even define your own!"
-msgstr "តម្លៃគ្រប់យ៉ាង ក្នុងកូដសុទ្ធតែមាន ប្រភេទទិន្នន័យ (type) ជាក់លាក់។ វាអាចជាចំនួនគត់ (int), ចំនួនទសភាគ (float), អក្សរ (String), ឬប្រភេទផ្សេងៗទៀត។ អ្នកក៏អាចបង្កើត type ផ្ទាល់ខ្លួនបានដែរ!"
+msgstr "តម្លៃទាំងអស់ក្នុងកូដសុទ្ធតែមានប្រភេទ (type) ជាក់លាក់ ដូចជាចំនួនគត់ (int) ចំនួនទសភាគ (float) អក្សរ (String) និងប្រភេទផ្សេងទៀត។ មានប្រភេទច្រើនណាស់ ហើយយើងក៏អាចបង្កើត type ខ្លួនឯងបានដែរ!"
 
 #: script_checking/error_database.csv
 msgid "When you make any operation, the computer compares the types you are using."
-msgstr "រាល់ពេលអ្នក ធ្វើការគណនា ឬប្រៀបធៀប កុំព្យូទ័រនឹង ត្រួតពិនិត្យមើល ថាតើប្រភេទទិន្នន័យដែលអ្នកប្រើអាចដំណើរការជាមួយគ្នា បានឬអត់។"
+msgstr "ពេលយើងធ្វើការគណនា ឬដំណើរការអ្វីមួយ កុំព្យូទ័រនឹងផ្ទៀងផ្ទាត់ប្រភេទទិន្នន័យ (types) ដែលយើងកំពុងប្រើ។"
 
 #: script_checking/error_database.csv
 msgid "Some types are compatible, and some are not. For example, you cannot directly add a whole number to a text string. You first need to convert the number into text."
-msgstr "ប្រភេទទិន្នន័យមួយចំនួន អាចប្រើជាមួយគ្នាបាន ខ្លះទៀតមិនអាច។ ឧទាហរណ៍៖ អ្នកមិនអាចយកលេខទៅបូក ជាមួយអក្សរ (string) ដោយផ្ទាល់បានទេ។ អ្នកត្រូវបម្លែងលេខឱ្យទៅជាអក្សរជាមុនសិន។"
+msgstr "ប្រភេទទិន្នន័យខ្លះប្រើជាមួយគ្នាបាន ខ្លះទៀតមិនបានទេ។ ឧទាហរណ៍ យើងមិនអាចយកលេខគត់ទៅបូកនឹងអក្សរ (string) ផ្ទាល់បានទេ ត្រូវបម្លែងលេខនោះទៅជាអក្សរជាមុនសិន។"
 
 #: script_checking/error_database.csv
 msgid "You'll need to read the error message to see what is not matching because there are many possible cases."
-msgstr "ដោយសារ ករណីដែលអាចកើតមានមានច្រើន សូមអាន error message ឱ្យច្បាស់ ដើម្បីដឹងថាត្រង់ណាមិនត្រូវគ្នា។"
+msgstr "យើងត្រូវអានសារ error ដើម្បីដឹងថាអ្វីមិនត្រូវគ្នា ព្រោះវាមានករណីច្រើនយ៉ាង។"
 
 #: script_checking/error_database.csv
 msgid "If the error mentions the assigned value type not matching the variable, the problem is on the right side of the equal sign (=)."
-msgstr "បើ error ប្រាប់ថា \"type មិនត្រូវគ្នានឹង variable\" មានន័យថា បញ្ហាស្ថិតនៅត្រង់ តម្លៃដែលអ្នកដាក់ខាងស្តាំ សញ្ញាស្មើ (=)។"
+msgstr "បើ error ប្រាប់ថាប្រភេទតម្លៃដែលផ្តល់ឱ្យមិនត្រូវគ្នានឹង variable បញ្ហាគឺនៅខាងស្តាំសញ្ញាស្មើ (=)។"
 
 #: script_checking/error_database.csv
 msgid "If the error talks about the return type not matching the function, then it is the value after the return keyword that is problematic."
-msgstr "បើ error ប្រាប់ថា \"return type មិនត្រូវគ្នា\" នោះបញ្ហា ស្ថិតនៅត្រង់តម្លៃដែលអ្នកដាក់បន្ទាប់ពី ពាក្យ 'return'។"
+msgstr "បើ error ប្រាប់ថា return type មិនត្រូវគ្នានឹង function បញ្ហាគឺនៅត្រង់តម្លៃបន្ទាប់ពីពាក្យ 'return'។"
 
 #: script_checking/error_database.csv
 msgid "If the computer talks about an invalid operand, then the issue is that the operation does not exist for the type you're trying to use. For example, while you can add two 2D vectors, you can't add a whole number or text to a 2D vector."
-msgstr "បើ error ប្រាប់ថា \"invalid operand\" មានន័យថា ការគណនា ដែលអ្នកធ្វើមិនអាចប្រើបាន ជាមួយប្រភេទទិន្នន័យ នោះទេ។ ឧទាហរណ៍៖ អ្នកអាចបូក Vector2 ពីរបាន ប៉ុន្តែមិនអាចយកលេខ ឬអក្សរទៅបូកជាមួយ Vector2 បានទេ។"
+msgstr "បើកុំព្យូទ័រប្រាប់ថា invalid operand បញ្ហាគឺការគណនា ឬដំណើរការនោះមិនអាចប្រើជាមួយ type ដែលយើងដាក់បានទេ។ ឧទាហរណ៍ យើងអាចបូក 2D vector ពីរចូលគ្នាបាន ប៉ុន្តែមិនអាចយកលេខគត់ ឬអក្សរទៅបូកនឹង 2D vector បានទេ។"
 
 #: script_checking/error_database.csv
 msgid "GDScript supports type inference. The computer will automatically recognize the type of value you are working with. In some cases, though, it can't figure it out."
-msgstr "GDScript អាចទាយប្រភេទទិន្នន័យ (type inference) ដោយស្វ័យប្រវត្តិបាន។ ប៉ុន្តែក្នុងករណីខ្លះ កុំព្យូទ័រអាចនឹងមិនដឹងថា វាជាប្រភេទអ្វីទេ។"
+msgstr "GDScript អាចទាយប្រភេទទិន្នន័យ (type inference) ដោយស្វ័យប្រវត្តិ។ ប៉ុន្តែក្នុងករណីខ្លះ កុំព្យូទ័រមិនអាចទាយដឹងថាជាប្រភេទអ្វីទេ។"
 
 #: script_checking/error_database.csv
 msgid "When that happens, you need to specify the type yourself or remove type inference altogether for this variable."
-msgstr "ពេលកើតករណីនេះ អ្នកត្រូវសរសេរ បញ្ជាក់ប្រភេទទិន្នន័យ ដោយខ្លួនឯង ឬលុបការកំណត់ type ចោលសម្រាប់ variable នោះ។"
+msgstr "បើជួបបញ្ហានេះ យើងត្រូវសរសេរបញ្ជាក់ type ដោយខ្លួនឯង ឬលុបការទាយ type ស្វ័យប្រវត្តិចេញពី variable នេះតែម្តង។"
 
 #: script_checking/error_database.csv
 msgid "The simplest way to solve this error is to remove types for this variable or this function's arguments. Otherwise, you can manually specify the value type after the colon."
-msgstr "វិធីងាយស្រួល បំផុតគឺលុបការកំណត់ type ចេញពី variable ឬ argument នោះ។ បើចង់រក្សាទុក សូមសរសេរបញ្ជាក់ ប្រភេទទិន្នន័យឱ្យច្បាស់បន្ទាប់ពីសញ្ញា៖ (':')។"
+msgstr "វិធីងាយបំផុតដើម្បីកែ error នេះ គឺលុប type ចេញពី variable ឬ argument របស់ function នេះ។ បើមិនចង់លុបទេ យើងអាចសរសេរបញ្ជាក់ type ដោយផ្ទាល់នៅក្រោយសញ្ញាចុចពីរ (:)។"
 
 #: script_checking/error_database.csv
 msgid "We recommend specifying the type whenever possible to reap the typing system's benefits."
-msgstr "យើងណែនាំឱ្យ សរសេរបញ្ជាក់ type ជានិច្ច (បើអាច) ដើម្បីឱ្យកូដមានសុវត្ថិភាព ងាយស្រួលអាន និងកុំឱ្យមាន error លាក់កំបាំង។"
+msgstr "យើងណែនាំឱ្យបញ្ជាក់ type នៅពេលណាដែលអាចធ្វើបាន ដើម្បីទទួលបានប្រយោជន៍ពីប្រព័ន្ធ typing system។"
 
 #: script_checking/error_database.csv
 msgid "There is an issue with the return value of your function. There are two main cases here:"
-msgstr "មានបញ្ហាជាមួយ តម្លៃដែល function របស់អ្នកត្រឡប់ មកវិញ (return value)។ បញ្ហានេះកើតឡើងក្នុងករណី 2 យ៉ាង៖"
+msgstr "មានបញ្ហាជាមួយតម្លៃដែល function របស់យើងបញ្ជូនត្រឡប់ (return value)។ មានករណីសំខាន់ 2 នៅទីនេះ៖"
 
 #: script_checking/error_database.csv
 msgid "1. Your function is a void function, thus it should not return a value. This includes functions with the '-> void' syntax and class constructors ('_init()')."
-msgstr "1. function របស់អ្នកជា void function ដូច្នេះវាមិនគួរត្រឡប់តម្លៃទេ។ នេះរួមបញ្ចូលទាំង function ដែលមានវាក្យសម្ពន្ធ '-> void' និង class constructor ('_init()')។"
+msgstr "1. Function របស់យើងជា void function ដូច្នេះវាមិនត្រូវបញ្ជូនតម្លៃត្រឡប់ទេ។ នេះរាប់បញ្ចូលទាំង function ដែលមានក្បួនសរសេរកូដ (syntax) '-> void' និង class constructor ('_init()')។"
 
 #: script_checking/error_database.csv
 msgid "2. You specified a return type for your function, but you are not returning a value in all possible branches (if, elif, and else blocks) or at the end."
-msgstr "2. អ្នកបានកំណត់ប្រភេទត្រឡប់សម្រាប់ function របស់អ្នក ប៉ុន្តែអ្នកមិនបានត្រឡប់តម្លៃក្នុងគ្រប់សាខាដែលអាចកើតមាន (ប្លុក if, elif និង else) ឬនៅចុងបញ្ចប់ទេ។"
+msgstr "2. យើងបានកំណត់ return type សម្រាប់ function ប៉ុន្តែមិនបាន return តម្លៃនៅគ្រប់ផ្លូវលក្ខខណ្ឌ (ប្លុក if, elif និង else) ឬនៅចុងបញ្ចប់ទេ។"
 
 #: script_checking/error_database.csv
 msgid "When your function is 'void', you should never return a value. You can use the 'return' keyword to end the function early, but you should never write anything after that."
-msgstr "បើ function របស់អ្នកជា 'void' អ្នកមិនត្រូវដាក់តម្លៃបន្ទាប់ពី 'return' ឡើយ។ អ្នកអាចប្រើ 'return' ដើម្បីបញ្ចប់ function មុនកាលកំណត់បាន ប៉ុន្តែត្រូវទុកទទេ ឬមិនដាក់អ្វីបន្ទាប់ពីវា។"
+msgstr "ពេល function របស់យើងជា 'void' យើងមិនត្រូវ return តម្លៃអ្វីទេ។ យើងអាចប្រើពាក្យ 'return' ដើម្បីបញ្ចប់ function មុនកំណត់បាន ប៉ុន្តែកុំសរសេរអ្វីតាមក្រោយវាឱ្យសោះ។"
 
 #: script_checking/error_database.csv
 msgid "When you use a return type, you must always return something at the end of the function or in every branch (if, elif, and else block) of the function."
-msgstr "បើអ្នកកំណត់ថា function ត្រូវត្រឡប់តម្លៃមកវិញ អ្នកត្រូវប្រាកដថា 'return' តម្លៃណាមួយជានិច្ច មិនថាវាដំណើរការចូលក្នុង 'if', 'elif', 'else' ឬចេញពីចុង function ឡើយ។"
+msgstr "ពេលយើងប្រើ return type យើងត្រូវតែ return តម្លៃអ្វីមួយជានិច្ចនៅចុង function ឬនៅគ្រប់ផ្លូវលក្ខខណ្ឌ (ប្លុក if, elif និង else) របស់ function នោះ។"
 
 #: script_checking/error_database.csv
 msgid "Godot was unable to load your script, yet the language checker found nothing wrong."
-msgstr "Godot មិនអាចបើក script របស់អ្នកបានទេ ប៉ុន្តែកម្មវិធីពិនិត្យកូដ (checker) មិនឃើញមានកំហុសអ្វីទេ។"
+msgstr "Godot មិនអាចបើក script របស់យើងបានទេ តែកម្មវិធីពិនិត្យកូដ (language checker) រកមិនឃើញកំហុសអ្វីឡើយ។"
 
 #: script_checking/error_database.csv
 msgid "Please click on the \"report\" button at the top and please let us know."
-msgstr "សូមចុចប៊ូតុង \"report\" នៅខាងលើ រួចផ្ញើរបាយការណ៍មកកាន់ពួកយើងឲដឺងផង។"
+msgstr "សូមចុចលើប៊ូតុង \"report\" នៅខាងលើ ហើយប្រាប់ឱ្យពួកយើងដឹងផង។"
 
 #: script_checking/error_database.csv
 msgid "You called a function inside itself. This will loop forever."
-msgstr "អ្នកកំពុងហៅ function មួយនៅខាងក្នុងខ្លួនវាផ្ទាល់។ ការធ្វើបែបនេះនឹងធ្វើឱ្យវាដំណើរការជា​ វិលជុំ​ មិនចេះចប់។"
+msgstr "យើងបានហៅ function មួយនៅក្នុងខ្លួនវាផ្ទាល់។ ធ្វើបែបនេះនឹងធ្វើឱ្យវាវិលជុំ (loop) មិនចេះចប់។"
 
 #: script_checking/error_database.csv
 msgid "There are valid reasons for using recursive functions, but none of them are part of this course, so this cannot be a valid solution."
-msgstr "ទោះបីជាការហៅខ្លួនឯង (recursive) មានការប្រើប្រាស់ជាក់ស្តែងក៏ដោយ ក៏វាមិនមែនជាផ្នែក នៃមេរៀននេះដែរ ដូច្នេះវាមិនមែនជាដំណោះស្រាយ ដែលត្រឹមត្រូវសម្រាប់​ លំហាត់នេះទេ។"
+msgstr "ការប្រើ recursive functions មានប្រយោជន៍របស់វា តែមិនមានក្នុងមេរៀននេះទេ ដូច្នេះវិធីនេះមិនមែនជាចម្លើយត្រឹមត្រូវឡើយ។"
 
 #: script_checking/error_database.csv
 msgid "You wrote a while loop with a condition that is always true (like [code]while true:[/code] or [code]while(true):[/code]) without a [code]break[/code] statement inside it. This creates an infinite loop that will freeze your game."
-msgstr "អ្នកបានសរសេរ 'while' loop ដោយដាក់លក្ខខណ្ឌដែលពិតជានិច្ច (ដូចជា '[code]while true:[/code]') ប៉ុន្តែមិនមាន '[code]break[/code]' នៅខាងក្នុងទេ។ ការធ្វើបែបនេះនឹងបង្កើតជា infinite loop ដែលធ្វើឱ្យហ្គេមរបស់អ្នកគាំង (freeze)។"
+msgstr "យើងបានសរសេរ while loop ដែលមានលក្ខខណ្ឌពិតរហូត (ដូចជា [code]while true:[/code] ឬ [code]while(true):[/code]) ដោយគ្មានកូដបញ្ជា [code]break[/code] នៅខាងក្នុង។ ធ្វើបែបនេះនឹងបង្កើត infinite loop ដែលធ្វើឱ្យហ្គេមរបស់យើងគាំង (freeze)។"
 
 #: script_checking/error_database.csv
 msgid "To fix this, you need to either add a [code]break[/code] statement inside the loop so it can exit when a certain condition is met, or change the while loop condition to something that will become false. For example: [code]while position.x < 100: position.x -= 10[/code]."
-msgstr "ដើម្បីកែ អ្នកត្រូវបន្ថែម '[code]break[/code]' នៅខាងក្នុង loop ដើម្បីឱ្យ​ វាឈប់ដំណើរការ ពេលលក្ខខណ្ឌមួយ ត្រូវបានបំពេញ ឬកែលក្ខខណ្ឌ 'while' ឱ្យអាចក្លាយជា 'false' បាន។ ឧទាហរណ៍៖ '[code]while position.x < 100: position.x -= 10[/code]'។"
+msgstr "ដើម្បីកែបញ្ហានេះ យើងត្រូវថែមកូដបញ្ជា [code]break[/code] ក្នុង loop ដើម្បីឱ្យវាឈប់ពេលដល់លក្ខខណ្ឌណាមួយ ឬប្តូរលក្ខខណ្ឌ while loop ឱ្យអាចក្លាយជា false បាន។ ឧទាហរណ៍៖ [code]while position.x < 100: position.x -= 10[/code]។"
 
 #: script_checking/error_database.csv
 msgid "The computer reached the end of the line of code, but the line had a syntax error."
-msgstr "កុំព្យូទ័របានឈានដល់ចុងបន្ទាត់កូដ ប៉ុន្តែបន្ទាត់នោះមានកំហុសវាក្យសម្ពន្ធ។"
+msgstr "កុំព្យូទ័របានអានដល់ចុងបន្ទាត់កូដហើយ ប៉ុន្តែបន្ទាត់នោះមានកំហុសក្បួនសរសេរកូដ (syntax)។"
 
 #: script_checking/error_database.csv
 msgid "The most common case is when you forget to close a string: you have opening quotes, but you forget to add a matching closing quote."
-msgstr "ករណីដែលកើតឡើងញឹកញាប់បំផុតគឺនៅពេលអ្នកភ្លេចបិទ string៖ អ្នកមានសញ្ញាសម្រង់បើក ប៉ុន្តែអ្នកភ្លេចបន្ថែមសញ្ញាសម្រង់បិទដែលត្រូវគ្នា។"
+msgstr "ករណីដែលជួបញឹកញាប់បំផុត គឺនៅពេលយើងភ្លេចបិទ string៖ យើងដាក់សញ្ញាធ្មេញកណ្ដុរបើក ប៉ុន្តែភ្លេចដាក់សញ្ញាធ្មេញកណ្ដុរបិទវិញ។"
 
 #: script_checking/error_database.csv
 msgid "Double-check that you are not missing a quote character or that the quote character you used to start the string is the same as the one you used to close the string."
-msgstr "សូមពិនិត្យមើលឱ្យបានច្បាស់ ថាតើអ្នកមិនភ្លេចដាក់សញ្ញា ធ្មេញកណ្ដុរ (quote) ឬសញ្ញាដែលអ្ន កប្រើបើក និងបិទ string គឺជាប្រភេទដូចគ្នា (ឧ. '\"...\"' ឬ ''...'')។"
+msgstr "សូមពិនិត្យមើលឱ្យច្បាស់ថា យើងមិនបានភ្លេចដាក់សញ្ញាធ្មេញកណ្ដុរ (quote) ហើយសញ្ញាដែលយើងប្រើបើក និងបិទ string គឺជាប្រភេទដូចគ្នា (ឧ. \"...\" ឬ '...')។"
 
 #: script_checking/error_database.csv
 msgid "The sub-variable you are trying to access does not exist."
-msgstr "អថេររង (sub-variable/property/index) ដែលអ្នកកំពុងព្យាយាមហៅប្រើ មិនមាននៅក្នុងវត្ថុនោះទេ។"
+msgstr "អថេររង (sub-variable) ដែលយើងកំពុងហៅប្រើ មិនមានទេ។"
 
 #: script_checking/error_database.csv
 msgid "You probably have a typo in the name of the sub-variable that you are trying to access."
-msgstr "អ្នកប្រហែលជាវាយឈ្មោះខុស (typo) នៅត្រង់កន្លែងដែលអ្នកហៅប្រើវា។"
+msgstr "យើងប្រហែលជាវាយឈ្មោះ sub-variable ដែលយើងកំពុងហៅប្រើនោះខុស (typo) ហើយ។"
 
 #: script_checking/error_database.csv
 msgid "Ensure that you don't have a capital letter where you should have a lowercase letter and vice versa."
-msgstr "សូមត្រួតពិនិត្យថា អក្សរធំ/តូច ត្រូវគ្នាជាមួយឈ្មោះដើម (កុំព្យូទ័រយកចិត្តទុកដាក់ខ្លាំងលើអក្សរធំ-តូច)។"
+msgstr "សូមពិនិត្យមើលកុំឱ្យច្រឡំអក្សរធំ (capital) ទៅជាអក្សរតូច ឬអក្សរតូចទៅជាអក្សរធំ (កុំព្យូទ័រប្រកាន់អក្សរធំ-តូចណាស់)។"
 
 #: course/glossary.csv course/documentation.csv
 msgid "explanation"
@@ -699,7 +678,7 @@ msgstr "ការពន្យល់"
 
 #: course/glossary.csv
 msgid "Member functions are functions attached to a specific value type, like arrays, strings, or dictionaries. We also call them methods."
-msgstr "Member functions គឺជា functions ដែលភ្ជាប់ទៅនឹង value type ជាក់លាក់មួយ ដូចជា arrays, strings ឬ dictionaries។ ពួកវាក៏ត្រូវបានគេហៅថា methods ផងដែរ។"
+msgstr "Member functions គឺជា functions ដែលភ្ជាប់មកជាមួយ value type ជាក់លាក់មួយ ដូចជា arrays, strings ឬ dictionaries។ យើងក៏ហៅពួកវាថា methods ដែរ។"
 
 #: course/glossary.csv
 msgid "For example, arrays have member functions like [code]array.append()[/code]."
@@ -707,31 +686,31 @@ msgstr "ឧទាហរណ៍ arrays មាន member functions ដូចជា 
 
 #: course/glossary.csv
 msgid "You can only call the function on an array, using the access operator ([code].[/code]) to access it, as shown above."
-msgstr "អ្នកអាច call function នេះបានតែនៅលើ array ប៉ុណ្ណោះ ដោយប្រើប្រាស់ access operator ([code].[/code]) ដើម្បីចូលទៅប្រើប្រាស់វា ដូចដែលបានបង្ហាញខាងលើ។"
+msgstr "យើងអាច call function នេះបានតែលើ array ប៉ុណ្ណោះ ដោយប្រើសញ្ញាចុច access operator ([code].[/code]) ដើម្បីហៅវា ដូចបង្ហាញខាងលើ។"
 
 #: course/glossary.csv
 msgid "Member variables are variables attached to a specific value type, like a vector's [code]x[/code] and [code]y[/code] sub-variables. We also call them [i]properties[/i] or [i]fields[/i] of the vector."
-msgstr "Member variables គឺជា variables ដែលភ្ជាប់ទៅនឹង value type ជាក់លាក់មួយ ដូចជា sub-variables [code]x[/code] និង [code]y[/code] របស់ vector។ ពួកវាក៏ត្រូវបានគេហៅថា [i]properties[/i] ឬ [i]fields[/i] របស់ vector ផងដែរ។"
+msgstr "Member variables គឺជា variables ដែលភ្ជាប់មកជាមួយ value type ជាក់លាក់មួយ ដូចជា sub-variables [code]x[/code] និង [code]y[/code] របស់ vector។ យើងក៏ហៅពួកវាថា [i]properties[/i] ឬ [i]fields[/i] របស់ vector ដែរ។"
 
 #: course/glossary.csv
 msgid "To access a member variable, you must first write the value's name followed by the access operator ([code].[/code]). For example, [code]position.x[/code]."
-msgstr "ដើម្បីចូលទៅប្រើប្រាស់ member variable ដំបូងអ្នកត្រូវសរសេរឈ្មោះរបស់តម្លៃនោះ រួចបន្ទាប់មកសរសេរ access operator ([code].[/code])។ ឧទាហរណ៍ [code]position.x[/code]។"
+msgstr "ដើម្បីហៅប្រើ member variable ដំបូងយើងត្រូវសរសេរឈ្មោះតម្លៃនោះ ហើយដាក់ access operator ([code].[/code]) ពីក្រោយ។ ឧទាហរណ៍ [code]position.x[/code]។"
 
 #: course/glossary.csv
 msgid "A parameter is a variable you create as part of a function definition."
-msgstr "parameter គឺជា variable ដែលអ្នកបង្កើតជាផ្នែកមួយនៃការកំណត់បង្កើត function ។"
+msgstr "parameter គឺជា variable ដែលយើងបង្កើតឡើងជាផ្នែកមួយក្នុងការបង្កើត function។"
 
 #: course/glossary.csv
 msgid "It allows you to reuse the function more by having values that vary in the function's body."
-msgstr "វាអនុញ្ញាតឱ្យអ្នកអាចយក function ទៅប្រើប្រាស់ឡើងវិញបានកាន់តែច្រើន ដោយសារមានតម្លៃប្រែប្រួលនៅក្នុងតួរបស់ body function។"
+msgstr "វាជួយឱ្យយើងយក function ទៅប្រើម្តងទៀតបានច្រើនដង ដោយសារយើងអាចដូរតម្លៃនៅក្នុង body របស់ function បាន។"
 
 #: course/glossary.csv
 msgid "A radian is a unit of measurement of angles based on the circle's circumference."
-msgstr "រ៉ាដ្យង់ គឺជាខ្នាតវាស់មុំមួយប្រភេទដោយផ្អែកលើបរិមាត្រនៃរង្វង់។"
+msgstr "រ៉ាដ្យង់ (radian) គឺជាខ្នាតវាស់មុំមួយប្រភេទ ដែលគិតតាមបរិមាត្ររបស់រង្វង់។"
 
 #: course/glossary.csv
 msgid "We tend to use degrees more in our daily lives, but in computer programming, and especially in games, radians are common."
-msgstr "ជាទូទៅ មនុស្សយើងនិយមប្រើប្រាស់ដឺក្រេច្រើនជាងនៅក្នុងជីវភាពរស់នៅប្រចាំថ្ងៃ ប៉ុន្តែក្នុងការសរសេរកម្មវិធីកុំព្យូទ័រ និងជាពិសេសនៅក្នុងហ្គេម រ៉ាដ្យង់គឺមានភាពពេញនិយមខ្លាំង។"
+msgstr "ក្នុងជីវភាពប្រចាំថ្ងៃ យើងច្រើនប្រើដឺក្រេ ប៉ុន្តែក្នុងការសរសេរកូដ និងជាពិសេសក្នុងការធ្វើហ្គេម គេនិយមប្រើរ៉ាដ្យង់ (radians) ជាង។"
 
 #: course/glossary.csv
 msgid "An angle of [code]2 * PI[/code] radians corresponds to 360 degrees. And an angle of [code]PI[/code] radians corresponds to 180 degrees."
@@ -739,51 +718,51 @@ msgstr "មុំ [code]2 * PI[/code] រ៉ាដ្យង់ គឺស្ម�
 
 #: course/glossary.csv
 msgid "In computer programming, a type is the class of a value. For example, whole numbers like [code]3[/code], [code]11[/code], and [code]255462[/code] are all of type [code]int[/code] (short for integer)."
-msgstr "ក្នុងការសរសេរកម្មវិធីកុំព្យូទ័រ type គឺជាថ្នាក់នៃតម្លៃ (class of a value)។ ឧទាហរណ៍ ចំនួនគត់ដូចជា [code]3[/code], [code]11[/code], និង [code]255462[/code] គឺសុទ្ធតែជាតម្លៃនៃ type [code]int[/code]។"
+msgstr "ក្នុងការសរសេរកូដ type គឺជាប្រភេទ ឬក្រុមរបស់តម្លៃមួយ។ ឧទាហរណ៍ លេខគត់ដូចជា [code]3[/code], [code]11[/code] និង [code]255462[/code] គឺសុទ្ធតែស្ថិតក្នុង type [code]int[/code] (មកពីពាក្យ integer)។"
 
 #: course/glossary.csv
 msgid "The computer uses types to determine which operations are valid between two values and when they're undefined."
-msgstr "កុំព្យូទ័រប្រើប្រាស់ types ដើម្បីកំណត់ថា តើប្រតិបត្តិការណាខ្លះដែលអាចប្រើប្រាស់បានរវាងតម្លៃពីរ និងពេលណាដែលពួកវាមិនទាន់ត្រូវបានកំណត់បង្កើត (undefined)។"
+msgstr "កុំព្យូទ័រប្រើ types ដើម្បីដឹងថា តើការងារ ឬការគណនាណាខ្លះដែលអាចធ្វើបានរវាងតម្លៃពីរ និងពេលណាដែលវាមិនអាចធ្វើបាន (undefined)។"
 
 #: course/glossary.csv
 msgid "In computer code, an iteration is one repetition of some process or code. We typically use the term with loops, where one iteration is one run of the loop's code."
-msgstr "នៅក្នុងកូដកុំព្យូទ័រ iteration គឺជាការធ្វើឡើងវិញម្តងនៃដំណើរការ ឬកូដណាមួយ។ ជាទូទៅ ពាក្យនេះត្រូវបានប្រើប្រាស់ជាមួយ loops ដែល iteration មួយមានន័យថាជាការដំណើរការម្តងនៃកូដរបស់ loop។"
+msgstr "នៅក្នុងកូដ iteration គឺជាការធ្វើម្តងនៃដំណើរការ ឬកូដណាមួយ។ ជាទូទៅ យើងប្រើពាក្យនេះជាមួយ loops ដែល iteration មួយមានន័យថា ការរត់កូដរបស់ loop បានមួយជុំ។"
 
 #: course/glossary.csv
 msgid "When talking of algorithms, an iteration can mean a full pass of the algorithm on a data set."
-msgstr "នៅពេលនិយាយអំពី algorithms, iteration អាចមានន័យថាជាការឆ្លងកាត់ពេញលេញមួយជុំនៃ algorithm នៅលើសំណុំទិន្នន័យ (data set)។"
+msgstr "នៅពេលនិយាយពី algorithms ពាក្យ iteration អាចមានន័យថា ការដំណើរការ algorithm មួយជុំពេញទៅលើសំណុំទិន្នន័យ (data set)។"
 
 #: course/glossary.csv
 msgid "In math, a vector is a list of numbers. In games, we often use 2D and 3D vectors: respectively, lists of two and three numbers."
-msgstr "ក្នុងគណិតវិទ្យា vector គឺជាបញ្ជីនៃលេខ។ នៅក្នុងហ្គេម 2D និង 3D vectors ត្រូវបានប្រើប្រាស់ជាញឹកញាប់ ដែលពួកវាជាបញ្ជីនៃលេខពីរ និងបីរៀងៗគ្នា។"
+msgstr "ក្នុងគណិតវិទ្យា vector គឺជាបញ្ជីលេខ។ នៅក្នុងហ្គេម យើងច្រើនប្រើ 2D និង 3D vectors ដែលជាបញ្ជីមានលេខពីរ និងលេខបីរៀងគ្នា។"
 
 #: course/glossary.csv
 msgid "We use that to represent a direction and magnitude or intensity in space. For example, you can use a vector to represent the direction and speed at which a character or a vehicle moves."
-msgstr "វាត្រូវបានប្រើប្រាស់ដើម្បីតំណាងឱ្យទិសដៅ និងទំហំ (magnitude) ឬកម្រិតអាំងតង់ស៊ីតេនៅក្នុងលំហ។ ឧទាហរណ៍ អ្នកអាចប្រើប្រាស់ vector ដើម្បីតំណាងឱ្យទិសដៅ និងល្បឿនដែលតួអង្គ ឬយានជំនិះផ្លាស់ទី។"
+msgstr "យើងប្រើវាដើម្បីបង្ហាញពីទិសដៅ និងទំហំ (magnitude) ឬកម្លាំងនៅក្នុងលំហ។ ឧទាហរណ៍ យើងអាចប្រើ vector ដើម្បីបង្ហាញពីទិសដៅ និងល្បឿនដែលតួអង្គ ឬយានជំនិះផ្លាស់ទី។"
 
 #: course/glossary.csv
 msgid "Vectors can seem daunting at first because they are pretty abstract, but as you will see, they'll simplify code tremendously."
-msgstr "Vectors អាចមើលទៅហាក់ដូចជាគួរឱ្យខ្លាចនៅពេលដំបូង ពីព្រោះពួកវាមានលក្ខណៈអរូបី (abstract) ខ្លាំង ប៉ុន្តែដូចដែលអ្នកនឹងបានឃើញស្រាប់ ពួកវានឹងជួយសម្រួលដល់កូដរបស់អ្នកយ៉ាងច្រើនសម្បើម។"
+msgstr "ដំបូង Vectors អាចមើលទៅរៀងពិបាកយល់បន្តិច ព្រោះវាពិបាកស្រមៃ (abstract) ប៉ុន្តែបន្តិចទៀតយើងនឹងឃើញថា វាជួយឱ្យកូដរបស់យើងខ្លី និងងាយស្រួលជាងមុនច្រើនណាស់។"
 
 #: course/glossary.csv
 msgid "An argument is a value you pass to a function when you call it. For example, in the function call [code]rotate(0.5)[/code], the value [code]0.5[/code] inside the parentheses is an argument."
-msgstr "argument គឺជាតម្លៃដែលអ្នកបញ្ជូនទៅឱ្យ function មួយនៅពេល call វា។ ឧទាហរណ៍ នៅក្នុងការ call function [code]rotate(0.5)[/code] តម្លៃ [code]0.5[/code] នៅខាងក្នុងវង់ក្រចកគឺជា argument។"
+msgstr "argument គឺជាតម្លៃដែលយើងបញ្ជូនទៅឱ្យ function មួយនៅពេលយើង call វា។ ឧទាហរណ៍ នៅក្នុងការ call function [code]rotate(0.5)[/code] តម្លៃ [code]0.5[/code] នៅខាងក្នុងវង់ក្រចកគឺជា argument។"
 
 #: course/glossary.csv
 msgid "A function can take no arguments, one argument, or multiple arguments. Arguments can be required or optional."
-msgstr "function មួយអាចគ្មាន argument, មាន argument មួយ ឬច្រើន។ Arguments អាចជាប្រភេទតម្រូវឱ្យមានជាដាច់ខាត ឬជាជម្រើសមិនបង្ខំ។"
+msgstr "function មួយអាចគ្មាន argument, មាន argument មួយ ឬច្រើន។ Arguments អាចជាតម្លៃដែលដាច់ខាតត្រូវតែដាក់ ឬដាក់ក៏បានមិនដាក់ក៏បាន (optional)។"
 
 #: course/glossary.csv
 msgid "When a function requires multiple arguments, you separate them with commas. Here's an example: [code]jump(50, 100)[/code]"
-msgstr "នៅពេលដែល function មួយត្រូវការ arguments ច្រើន អ្នកត្រូវបំបែកពួកវាដោយប្រើសញ្ញាក្បៀស។ នេះជាឧទាហរណ៍៖ [code]jump(50, 100)[/code]"
+msgstr "នៅពេលដែល function មួយត្រូវការ arguments ច្រើន យើងត្រូវបំបែកពួកវាដោយប្រើសញ្ញាក្បៀស។ នេះជាឧទាហរណ៍៖ [code]jump(50, 100)[/code]"
 
 #: course/glossary.csv
 msgid "When you [i]call[/i] a function, we call the values in parentheses [i]arguments[/i]."
-msgstr "នៅពេលអ្នក [i]call[/i] function តម្លៃនៅក្នុងវង់ក្រចកត្រូវបានគេហៅថា [i]arguments[/i]។"
+msgstr "នៅពេលយើង [i]call[/i] function តម្លៃនៅក្នុងវង់ក្រចក យើងហៅថា [i]arguments[/i]។"
 
 #: course/glossary.csv
 msgid "But when you [i]write[/i] a function definition, we call them [i]parameters[/i] instead. Here's an example:"
-msgstr "ប៉ុន្តែនៅពេលអ្នក [i]write[/i] function definition តម្លៃទាំងនោះត្រូវបានគេហៅថា [i]parameters[/i] វិញ។ នេះជាឧទាហរណ៍៖"
+msgstr "ប៉ុន្តែនៅពេលយើង [i]write[/i] function definition យើងហៅវាថា [i]parameters[/i] វិញ។ នេះជាឧទាហរណ៍៖"
 
 #: course/glossary.csv
 msgid "[code]func move_to_position(x, y):[/code]"
@@ -795,75 +774,75 @@ msgstr "នៅក្នុង function definition នេះ [code]x[/code] ន�
 
 #: course/glossary.csv
 msgid "An array is a list of values. In GDScript, arrays can contain [i]any[/i] types of value."
-msgstr "array គឺជាបញ្ជីនៃតម្លៃ។ នៅក្នុង GDScript arrays អាចផ្ទុកតម្លៃនៃ types [i]ណាមួយក៏បាន[/i]។"
+msgstr "array គឺជាបញ្ជីផ្ទុកតម្លៃ។ នៅក្នុង GDScript, arrays អាចផ្ទុកតម្លៃប្រភេទ [i]ណាមួយក៏បាន[/i]។"
 
 #: course/glossary.csv
 msgid "To create an array, you write comma-separated values in square brackets: [code]var three_numbers = [1, 2, 3][/code]"
-msgstr "ដើម្បីបង្កើត array មួយ អ្នកត្រូវសរសេរតម្លៃដែលបំបែកគ្នាដោយសញ្ញាក្បៀសនៅក្នុងវង់ក្រចកការ៉េ (square brackets)៖ [code]var three_numbers = [1, 2, 3][/code]"
+msgstr "ដើម្បីបង្កើត array មួយ យើងត្រូវសរសេរតម្លៃដែលបំបែកគ្នាដោយសញ្ញាក្បៀសនៅក្នុងវង់ក្រចកការ៉េ (square brackets)៖ [code]var three_numbers = [1, 2, 3][/code]"
 
 #: course/glossary.csv
 msgid "In games, we use arrays all the time to store lists of characters in a party, lists of items in inventory, lists of spells the player unlocked, and so on. They're everywhere."
-msgstr "នៅក្នុងហ្គេម arrays ត្រូវបានប្រើប្រាស់ជាញឹកញាប់ដើម្បីរក្សាទុកបញ្ជីតួអង្គនៅក្នុងក្រុម បញ្ជីសម្ភារៈនៅក្នុងកាបូប បញ្ជីមន្តអាគម (spells) ដែលអ្នកលេងបានដោះសោ និងអ្វីៗជាច្រើនទៀត។ ពួកវាមាននៅគ្រប់ទីកន្លែង។"
+msgstr "នៅក្នុងហ្គេម យើងប្រើ arrays រហូតដើម្បីទុកបញ្ជីតួអង្គក្នុងក្រុម បញ្ជីរបស់របរក្នុងកាបូប បញ្ជីស្គីល (spells) ដែលអ្នកលេងបានដោះសោ និងអ្វីៗជាច្រើនទៀត។ វាមានប្រើនៅគ្រប់កន្លែង។"
 
 #: course/glossary.csv
 msgid "Arrays are a fundamental value type in computer programming. You'll find arrays in pretty much any programming language."
-msgstr "Arrays គឺជាប្រភេទ value type ដ៏សំខាន់ និងជាមូលដ្ឋានគ្រឹះក្នុងការសរសេរកម្មវិធីកុំព្យូទ័រ។ អ្នកនឹងរកឃើញ arrays នៅក្នុងភាសាសរសេរកម្មវិធីស្ទើរតែទាំងអស់។"
+msgstr "Arrays គឺជា value type មូលដ្ឋានដ៏សំខាន់ក្នុងការសរសេរកូដ។ យើងនឹងឃើញមាន arrays នៅក្នុងភាសាសរសេរកូដស្ទើរតែទាំងអស់។"
 
 #: course/glossary.csv
 msgid "Assigning a value to a variable means that you store a value inside the variable. You do this with the equal sign ([code]=[/code])."
-msgstr "ការ assign តម្លៃទៅឱ្យ variable មួយមានន័យថា អ្នករក្សាទុកតម្លៃនោះនៅក្នុង variable។ អ្នកអាចធ្វើបែបនេះបានដោយប្រើប្រាស់សញ្ញាស្មើ ([code]=[/code])។"
+msgstr "ការ assign តម្លៃទៅឱ្យ variable មានន័យថា យើងដាក់តម្លៃនោះចូលទៅក្នុង variable។ យើងធ្វើបែបនេះដោយប្រើសញ្ញាស្មើ ([code]=[/code])។"
 
 #: course/glossary.csv
 msgid "A dictionary is a data structure that maps values with key-value pairs. When you give the dictionary a key, it finds and gives you back the corresponding value."
-msgstr "dictionary គឺជាទម្រង់រចនាសម្ព័ន្ធទិន្នន័យ (data structure) ដែលភ្ជាប់តម្លៃជាមួយគ្នាជាគូគន្លឹះ និងតម្លៃ (key-value pairs)។ នៅពេលអ្នកផ្តល់ key ទៅឱ្យ dictionary វានឹងស្វែងរក និងបញ្ជូនតម្លៃដែលត្រូវគ្នាមកឱ្យអ្នកវិញ។"
+msgstr "dictionary គឺជាទម្រង់ផ្ទុកទិន្នន័យ (data structure) ដែលផ្គូផ្គងទិន្នន័យជាគូ key និង value។ ពេលយើងឱ្យ key ទៅ dictionary វានឹងរកហើយបញ្ជូនតម្លៃដែលត្រូវគ្នាមកឱ្យយើងវិញ។"
 
 #: course/glossary.csv
 msgid "In GDScript, keys can be many things. We often use text strings or numbers, but you're not limited to that. A [code]Vector2[/code] can also be a valid key, which is handy to map a grid cell to a unit or an item in a grid-based game."
-msgstr "នៅក្នុង GDScript គឺមានរបស់ជាច្រើនដែលអាចធ្វើជា keys បាន។ ជាទូទៅ គេច្រើនប្រើប្រាស់ text strings ឬលេខ ប៉ុន្តែអ្នកមិនត្រូវបានកម្រិតត្រឹមតែប៉ុណ្ណឹងឡើយ។ [code]Vector2[/code] ក៏អាចធ្វើជា key ត្រឹមត្រូវមួយផងដែរ ដែលវាមានភាពងាយស្រួលក្នុងការភ្ជាប់ cell នៃ grid ទៅកាន់ unit ឬសម្ភារៈណាមួយនៅក្នុងហ្គេមបែប grid។"
+msgstr "នៅក្នុង GDScript មានរបស់ច្រើនយ៉ាងអាចធ្វើជា keys បាន។ ជាទូទៅ យើងច្រើនប្រើ text strings ឬលេខ ប៉ុន្តែមិនកំណត់ត្រឹមប៉ុណ្ណឹងទេ។ [code]Vector2[/code] ក៏អាចប្រើជា key បានដែរ ដែលស្រួលសម្រាប់ភ្ជាប់ក្រឡា grid ទៅនឹងតួអង្គ (unit) ឬរបស់របរក្នុងហ្គេមបែប grid។"
 
 #: course/glossary.csv
 msgid "You will often use dictionaries to associate bits of data in your games. For example, we could use them to associate an equipment's name with its weapon stats in a database."
-msgstr "អ្នកនឹងប្រើប្រាស់ dictionaries ជារឿយៗដើម្បីភ្ជាប់បំណែកទិន្នន័យផ្សេងៗនៅក្នុងហ្គេមរបស់អ្នក។ ឧទាហរណ៍ ពួកវាអាចត្រូវបានប្រើប្រាស់ដើម្បីភ្ជាប់ឈ្មោះឧបករណ៍ការពារ (equipment) ទៅនឹងកម្រិតស្ថិតិអាវុធ (weapon stats) នៅក្នុង database។"
+msgstr "យើងនឹងប្រើ dictionaries ញឹកញាប់ដើម្បីភ្ជាប់ទិន្នន័យផ្សេងៗក្នុងហ្គេមរបស់យើង។ ឧទាហរណ៍ យើងអាចប្រើវាដើម្បីភ្ជាប់ឈ្មោះសម្ភារៈ (equipment) ទៅនឹងកម្លាំងអាវុធ (weapon stats) នៅក្នុង database។"
 
 #: course/glossary.csv
 msgid "Like arrays, they are a fundamental data type that you will see in many programming languages and use a lot."
-msgstr "ដូចគ្នានឹង arrays ដែរ ពួកវាគឺជាប្រភេទ data type មូលដ្ឋានគ្រឹះដែលអ្នកនឹងបានឃើញនៅក្នុងភាសាសរសេរកម្មវិធីជាច្រើន និងត្រូវបានប្រើប្រាស់យ៉ាងច្រើន។"
+msgstr "ដូច arrays ដែរ វាជា data type មូលដ្ឋានដែលយើងនឹងឃើញក្នុងភាសាសរសេរកូដជាច្រើន ហើយប្រើវាញឹកញាប់ទៀតផង។"
 
 #: course/glossary.csv
 msgid "A for loop instructs the computer to repeat a set of instructions once for each value in an array."
-msgstr "for loop បញ្ជាឱ្យកុំព្យូទ័រធ្វើតាមសំណុំណែនាំម្តងសម្រាប់តម្លៃនីមួយៗដែលមាននៅក្នុង array។"
+msgstr "for loop បញ្ជាឱ្យកុំព្យូទ័ររត់បណ្តុំកូដបញ្ជាម្តង សម្រាប់តម្លៃនីមួយៗនៅក្នុង array។"
 
 #: course/glossary.csv
 msgid "In each loop iteration, the compiler extracts one value from the array and gives you access to it in the loop's body."
-msgstr "នៅក្នុង loop ឡើងវីញ នីមួយៗ compiler នឹងទាញយកតម្លៃមួយចេញពី array ហើយផ្តល់សិទ្ធិឱ្យអ្នកចូលទៅប្រើប្រាស់វាបាននៅក្នុងតួរបស់ ​body loop ។"
+msgstr "នៅក្នុងជុំនីមួយៗនៃ loop, compiler នឹងទាញយកតម្លៃមួយចេញពី array ហើយឱ្យយើងយកវាទៅប្រើបាននៅក្នុង body របស់ loop។"
 
 #: course/glossary.csv
 msgid "For loops run code a limited amount of times: one per value in the array. It is different from while loops that keep repeating code until a condition is met."
-msgstr "For loops ដំណើរការកូដក្នុងចំនួនកំណត់មួយ៖ គឺម្តងសម្រាប់តម្លៃនីមួយៗនៅក្នុង array។ វាខុសប្លែកពី while loops ដែលបន្តដំណើរការកូដដដែលៗរហូតទាល់តែលក្ខខណ្ឌមួយត្រូវបានបំពេញ។"
+msgstr "For loops រត់កូដតាមចំនួនកំណត់មួយ៖ គឺម្តងសម្រាប់តម្លៃនីមួយៗក្នុង array។ វាខុសពី while loops ដែលរត់កូដដដែលៗរហូតទាល់តែលក្ខខណ្ឌមួយត្រូវ។"
 
 #: course/glossary.csv
 msgid "We recommend favoring for loops when you can. They're safer and easier to use than while loops."
-msgstr "ការប្រើប្រាស់ for loops គឺត្រូវបានណែនាំឱ្យប្រើប្រាស់ច្រើនជាងនៅពេលណាដែលអាចធ្វើទៅបាន។ ពួកវាមានសុវត្ថិភាព និងងាយស្រួលប្រើប្រាស់ជាង while loops។"
+msgstr "យើងណែនាំឱ្យប្រើ for loops ជាងនៅពេលណាដែលអាចប្រើបាន។ វាមានសុវត្ថិភាព និងងាយស្រួលប្រើជាង while loops។"
 
 #: course/glossary.csv
 msgid "A function is a group of code instructions you give a name. When you define a function, you can call it any time to run all the instructions it contains."
-msgstr "function គឺជាក្រុមនៃសំណុំកូដណែនាំដែលអ្នកផ្តល់ឈ្មោះឱ្យវា។ នៅពេលអ្នកកំណត់បង្កើត function មួយ អ្នកអាច call វាបានគ្រប់ពេលដើម្បីដំណើរការរាល់កូដណែនាំទាំងអស់ដែលមាននៅក្នុងនោះ។"
+msgstr "function គឺជាបណ្តុំកូដបញ្ជាដែលយើងដាក់ឈ្មោះឱ្យវា។ ពេលយើងបង្កើត function មួយ យើងអាច call វាបានគ្រប់ពេលដើម្បីរត់កូដបញ្ជាទាំងអស់ដែលនៅក្នុងនោះ។"
 
 #: course/glossary.csv
 msgid "You can modify a function's behavior with parameters. Parameters are variable names that you write in the function definition. You can then use them in the function's body to make your code adapt to different cases."
-msgstr "អ្នកអាចកែប្រែដំណើរការរបស់ function មួយបានដោយប្រើប្រាស់ parameters។ Parameters គឺជាឈ្មោះ variables ដែលអ្នកសរសេរនៅក្នុង function definition។ បន្ទាប់មក អ្នកអាចយកពួកវាទៅប្រើប្រាស់នៅក្នុង function's body ដើម្បីធ្វើឱ្យកូដរបស់អ្នកអាចបត់បែនទៅតាមករណីផ្សេងៗគ្នាបាន។"
+msgstr "យើងអាចកែប្រែរបៀបធ្វើការរបស់ function បានដោយប្រើ parameters។ Parameters គឺជាឈ្មោះ variables ដែលយើងសរសេរពេលបង្កើត function។ បន្ទាប់មក យើងអាចយកវាទៅប្រើក្នុង body របស់ function ដើម្បីឱ្យកូដបត់បែនតាមករណីផ្សេងៗ។"
 
 #: course/glossary.csv
 msgid "Also, functions can optionally return a value to the code calling it."
-msgstr "លើសពីនេះទៅទៀត functions ក៏អាចបញ្ជូនតម្លៃ (return value) ត្រឡប់ទៅឱ្យកូដដែល call វាវិញផងដែរ ប្រសិនបើចង់។"
+msgstr "ម្យ៉ាងទៀត functions ក៏អាចបញ្ជូនតម្លៃ (return) ត្រឡប់ទៅឱ្យកូដដែល call វាវិញបានដែរ ប្រសិនបើយើងចង់។"
 
 #: course/glossary.csv
 msgid "An increment is the amount by which a value changes in your code."
-msgstr "increment គឺជាទំហំ ឬចំនួនដែលតម្លៃមួយផ្លាស់ប្តូរនៅក្នុងកូដរបស់អ្នក។"
+msgstr "increment គឺជាទំហំ ឬចំនួនដែលតម្លៃមួយផ្លាស់ប្តូរនៅក្នុងកូដរបស់យើង។"
 
 #: course/glossary.csv
 msgid "In computer programming, instructions are a single operation the computer recognizes and can execute."
-msgstr "instructions គឺជាប្រតិបត្តិការតែមួយគត់ដែលកុំព្យូទ័រស្គាល់ និងអាចដំណើរការបាន។"
+msgstr "ក្នុងការសរសេរកូដ, instructions គឺជាការងារ ឬការគណនាមួយៗដែលកុំព្យូទ័រស្គាល់ និងអាចធ្វើតាមបាន។"
 
 #: course/glossary.csv
 msgid "For example, a function call, an addition, or assigning a value to a variable."
@@ -871,39 +850,39 @@ msgstr "ឧទាហរណ៍ ការ call function, ការបូកលេ�
 
 #: course/glossary.csv
 msgid "Variables are a tool to give a name to values you want to store in your code and change over time."
-msgstr "Variables គឺជាឧបករណ៍មួយសម្រាប់ផ្តល់ឈ្មោះទៅឱ្យតម្លៃផ្សេងៗដែលអ្នកចង់រក្សាទុកនៅក្នុងកូដ និងផ្លាស់ប្តូរតាមពេលវេលា។"
+msgstr "Variables គឺជាឧបករណ៍សម្រាប់ដាក់ឈ្មោះឱ្យតម្លៃដែលយើងចង់ទុកក្នុងកូដ ហើយអាចកែប្រែបានតាមពេលវេលា។"
 
 #: course/glossary.csv
 msgid "For example, a character's health: when the character takes a hit, you want it to go down. When healing, you want the health to go back up."
-msgstr "ឧទាហរណ៍ ឈាមរបស់តួអង្គ៖ នៅពេលតួអង្គរងការវាយប្រហារ អ្នកចង់ឱ្យឈាមចុះថយ។ នៅពេលព្យាបាលរបួស អ្នកចង់ឱ្យឈាមឡើងមកវិញ។"
+msgstr "ឧទាហរណ៍ ឈាមរបស់តួអង្គ៖ នៅពេលតួអង្គរងការវាយប្រហារ យើងចង់ឱ្យឈាមចុះថយ។ នៅពេលព្យាបាលរបួស យើងចង់ឱ្យឈាមឡើងមកវិញ។"
 
 #: course/glossary.csv
 msgid "You can create a variable named [code]health[/code] to represent the health."
-msgstr "អ្នកអាចបង្កើត variable មួយឈ្មោះថា [code]health[/code] ដើម្បីតំណាងឱ្យឈាម។"
+msgstr "យើងអាចបង្កើត variable មួយឈ្មោះថា [code]health[/code] ដើម្បីតំណាងឱ្យឈាម។"
 
 #: course/glossary.csv
 msgid "Then, every time you write the keyword [code]health[/code] in your code, the computer will fetch the corresponding value in its memory for you."
-msgstr "បន្ទាប់មក រាល់ពេលដែលអ្នកសរសេរពាក្យគន្លឹះ [code]health[/code] នៅក្នុងកូដរបស់អ្នក កុំព្យូទ័រនឹងទាញយកតម្លៃដែលត្រូវគ្នានៅក្នុង memory របស់វាសម្រាប់អ្នក។"
+msgstr "បន្ទាប់មក រាល់ពេលយើងសរសេរពាក្យ [code]health[/code] ក្នុងកូដ កុំព្យូទ័រនឹងទាញយកតម្លៃដែលត្រូវគ្នាពី memory របស់វាមកឱ្យយើង។"
 
 #: course/glossary.csv
 msgid "Variables work a bit like product labels in a supermarket. They are names that you attach to some value. Any time, you can take the label and stick it onto a new product or, in that case, a new value."
-msgstr "Variables ដំណើរការប្រហាក់ប្រហែលនឹងស្លាកសញ្ញាផលិតផលនៅក្នុងផ្សារទំនើបដែរ។ ពួកវាគឺជាឈ្មោះដែលអ្នកភ្ជាប់ទៅនឹងតម្លៃណាមួយ។ អ្នកអាចដកស្លាកសញ្ញានោះទៅបិទលើផលិតផលថ្មី ឬក្នុងករណីនេះ គឺតម្លៃថ្មីមួយទៀតបានគ្រប់ពេល។"
+msgstr "Variables ដំណើរការប្រហាក់ប្រហែលនឹងស្លាកសញ្ញាផលិតផលនៅក្នុងផ្សារទំនើបដែរ។ ពួកវាគឺជាឈ្មោះដែលយើងភ្ជាប់ទៅនឹងតម្លៃណាមួយ។ យើងអាចដកស្លាកសញ្ញានោះទៅបិទលើផលិតផលថ្មី ឬក្នុងករណីនេះ គឺតម្លៃថ្មីមួយទៀតបានគ្រប់ពេល។"
 
 #: course/glossary.csv
 msgid "A while loop instructs the computer to keep running code based on a condition. While the condition is true, the loop keeps running."
-msgstr "while loop បញ្ជាឱ្យកុំព្យូទ័របន្តដំណើរការកូដផ្អែកលើលក្ខខណ្ឌមួយ។ ដរាបណាលក្ខខណ្ឌនោះនៅតែត្រឹមត្រូវ (true) loop នឹងបន្តដំណើរការជានិច្ច។"
+msgstr "while loop បញ្ជាឱ្យកុំព្យូទ័របន្តរត់កូដតាមលក្ខខណ្ឌមួយ។ ឱ្យតែលក្ខខណ្ឌនោះនៅតែពិត (true) loop នឹងបន្តរត់រហូត។"
 
 #: course/glossary.csv
 msgid "When coding while loops, you must be careful: they will keep running infinitely and freeze your game if you get the condition wrong."
-msgstr "នៅពេលសរសេរកូដជាមួយ while loops អ្នកត្រូវតែមានការប្រុងប្រយ័ត្នខ្ពស់៖ ពួកវានឹងបន្តដំណើរការមិនចេះចប់ (infinitely) ហើយធ្វើឱ្យហ្គេមរបស់អ្នកគាំង (freeze) ប្រសិនបើអ្នកកំណត់លក្ខខណ្ឌខុស។"
+msgstr "ពេលសរសេរ while loops យើងត្រូវប្រយ័ត្ន៖ វានឹងរត់មិនចេះចប់ (infinitely) ហើយធ្វើឱ្យហ្គេមរបស់យើងគាំង (freeze) បើយើងដាក់លក្ខខណ្ឌខុស។"
 
 #: course/glossary.csv
 msgid "That's why we recommend using the safer for loop whenever you can."
-msgstr "នោះហើយជាមូលហេតុដែលការប្រើប្រាស់ for loop ដែលមានសុវត្ថិភាពជាងត្រូវបានណែនាំឱ្យប្រើប្រាស់នៅពេលណាដែលអាចធ្វើទៅបាន។"
+msgstr "នោះហើយជាមូលហេតុដែលយើងណែនាំឱ្យប្រើ for loop ដែលមានសុវត្ថិភាពជាង ពេលណាដែលអាចប្រើបាន។"
 
 #: course/glossary.csv
 msgid "However, there are still essential cases in which we use while loops, like processing files, processing computer code, or for powerful algorithms."
-msgstr "ទោះជាយ៉ាងណាក៏ដោយ វានៅតែមានករណីសំខាន់ៗដែលត្រូវប្រើប្រាស់ while loops ដូចជាការដំណើរការឯកសារ ការដំណើរការកូដកុំព្យូទ័រ ឬសម្រាប់ algorithms ខ្លាំងៗជាដើម។"
+msgstr "ទោះជាយ៉ាងណា ក៏នៅតែមានករណីសំខាន់ៗដែលយើងត្រូវប្រើ while loops ដែរ ដូចជាការអានឯកសារ ការដំណើរការកូដ ឬសម្រាប់ algorithms ខ្លាំងៗជាដើម។"
 
 #: course/glossary.csv
 msgid "We talk about a loop or a function's body to refer to the lines of code that are part of the loop or function."
@@ -911,19 +890,19 @@ msgstr "ពាក្យថា body របស់ loop ឬ function គឺសំ�
 
 #: course/glossary.csv
 msgid "Returning a value is the process of sending a value to the place where you call a function."
-msgstr "ការ return តម្លៃ (returning a value) គឺជាដំណើរការនៃការបញ្ជូនតម្លៃត្រឡប់ទៅកាន់កន្លែងដែលអ្នក call function។"
+msgstr "ការ return តម្លៃ គឺជាការបញ្ជូនតម្លៃត្រឡប់ទៅកន្លែងដែលយើង call function នោះ។"
 
 #: course/glossary.csv
 msgid "It happens when a function uses the [code]return[/code] keyword followed by a value, for example: [code]return -1[/code]."
-msgstr "វាអាចកើតឡើងនៅពេលដែល function មួយប្រើប្រាស់ពាក្យគន្លឹះ [code]return[/code] អមដោយតម្លៃណាមួយ ឧទាហរណ៍៖ [code]return -1[/code]។"
+msgstr "វាកើតឡើងនៅពេល function មួយប្រើពាក្យគន្លឹះ [code]return[/code] ហើយដាក់តម្លៃតាមពីក្រោយ ឧទាហរណ៍៖ [code]return -1[/code]។"
 
 #: course/glossary.csv
 msgid "A collection of valuable and reusable code bundled together by other programmers to save you time. All programmers use code libraries."
-msgstr "បណ្តុំនៃកូដដែលមានតម្លៃ និងអាចយកទៅប្រើប្រាស់ឡើងវិញបាន ដែលត្រូវបានចងក្រងចូលគ្នាដោយ programmer ផ្សេងទៀតដើម្បីជួយសន្សំសំចៃពេលវេលា។ រាល់ programmer ទាំងអស់សុទ្ធតែប្រើប្រាស់ code libraries។"
+msgstr "បណ្តុំកូដមានប្រយោជន៍ និងអាចយកមកប្រើម្តងទៀតបាន ដែលអ្នកសរសេរកម្មវិធីផ្សេងទៀតចងក្រងទុកឱ្យដើម្បីជួយសន្សំពេលវេលា។ អ្នកសរសេរកម្មវិធីគ្រប់គ្នាសុទ្ធតែប្រើ code libraries។"
 
 #: course/glossary.csv
 msgid "In computer graphics, a sprite is an image you display on the screen. We generally use this word to talk about moving images, like a character, a monster, or an item falling on the ground."
-msgstr "នៅក្នុងប្រព័ន្ធក្រាហ្វិកកុំព្យូទ័រ sprite គឺជាគំនូរ ឬរូបភាពដែលបង្ហាញនៅលើអេក្រង់។ ជាទូទៅ ពាក្យនេះត្រូវបានប្រើប្រាស់ដើម្បីនិយាយអំពី រូបភាពដែលមានចលនា ដូចជាតួអង្គ បិសាច ឬសម្ភារៈដែលធ្លាក់នៅលើដី។"
+msgstr "នៅក្នុងក្រាហ្វិកកុំព្យូទ័រ sprite គឺជារូបភាពដែលយើងបង្ហាញលើអេក្រង់។ ជាទូទៅ យើងប្រើពាក្យនេះសម្រាប់រូបភាពដែលមានចលនា ដូចជាតួអង្គ បិសាច ឬរបស់របរធ្លាក់លើដី។"
 
 #: course/documentation.csv
 msgid "shows the current scene"
@@ -935,11 +914,11 @@ msgstr "លាក់ scene បច្ចុប្បន្ន"
 
 #: course/documentation.csv
 msgid "Applies a rotation to the node, in radians, starting from its current rotation."
-msgstr "rotation (បង្វិល) Node នោះ (គិតជារ៉ាដ្យង់) ដោយបន្តពីទីតាំង rotation បច្ចុប្បន្ន។"
+msgstr "បង្វិល (rotate) Node នោះ គិតជារ៉ាដ្យង់ ដោយចាប់ផ្តើមពីមុំបង្វិល (rotation) បច្ចុប្បន្នរបស់វា។"
 
 #: course/documentation.csv
 msgid "Moves the turtle in the direction it's facing by some pixels."
-msgstr "រំកិល turtle ទៅតាមទិសដៅដែល កំពុងបែរមុខទៅ ចំនួនប៉ុន្មាន ភិចសែល (pixels)។"
+msgstr "រំកិល turtle ទៅតាមទិសដៅដែលវាកំពុងបែរមុខទៅ ចំនួនប៉ុន្មានភិចសែល (pixels)។"
 
 #: course/documentation.csv
 msgid "Rotates the turtle to the right by some degrees."
@@ -951,15 +930,15 @@ msgstr "បង្វិល turtle ទៅឆ្វេង ចំនួនប៉ុ
 
 #: course/documentation.csv
 msgid "Offsets the turtle's position by the given x and y amounts of pixels."
-msgstr "ប្តូរទីតាំង turtle តាមចំនួន ភិចសែល(pixels) x និង y ដែលបានផ្តល់ឱ្យ។"
+msgstr "ប្តូរទីតាំង turtle តាមចំនួនភិចសែល (pixels) x និង y ដែលបានផ្តល់ឱ្យ។"
 
 #: course/documentation.csv
 msgid "Makes the turtle draw a rectangle starting at its current position."
-msgstr "ធ្វើឱ្យ turtle គូររូប ចតុកោណកែង ដោយចាប់ផ្តើមពីទីតាំង បច្ចុប្បន្នរបស់វា។"
+msgstr "ធ្វើឱ្យ turtle គូររូបចតុកោណកែង ដោយចាប់ផ្តើមពីទីតាំងបច្ចុប្បន្នរបស់វា។"
 
 #: course/documentation.csv
 msgid "The position of the entity on the horizontal axis."
-msgstr "ទីតាំងរបស់ entity នៅលើ អ័ក្សដេក (horizontal axis)។"
+msgstr "ទីតាំងរបស់ entity នៅលើអ័ក្សដេក (horizontal axis)។"
 
 #: course/documentation.csv
 msgid "The position of the entity on the vertical axis."
@@ -967,11 +946,11 @@ msgstr "ទីតាំងរបស់ entity នៅលើអ័ក្សឈរ 
 
 #: course/documentation.csv
 msgid " Applies a local translation on the node's X axis based on the [code]Node._process[/code]'s [code]delta[/code]. If [code]scaled[/code] is false, normalizes the movement."
-msgstr " ធ្វើការផ្លាស់ទីវត្ថុ (Node) នៅតាមអ័ក្ស X ផ្ទាល់របស់វា ដោយផ្អែកលើពេលវេលា [code]delta[/code] នៃ [code]Node._process[/code]។ ប្រសិនបើ [code]scaled[/code] មានតម្លៃ false នោះវានឹងធ្វើឱ្យការផ្លាស់ទីនោះមានចម្ងាយថេរជានិច្ច (Normalize)។"
+msgstr " រំកិល node តាមអ័ក្ស X ផ្ទាល់របស់វា ដោយផ្អែកលើ [code]delta[/code] នៃ [code]Node._process[/code]។ ប្រសិនបើ [code]scaled[/code] ជា false វានឹងសម្រួលចលនានោះឱ្យមានល្បឿនថេរ (normalize)។"
 
 #: course/documentation.csv
 msgid "Stores how many cells make up the width ([code]board_size.x[/code]) and height ([code]board_size.y[/code]) of the board."
-msgstr "ប្រើសម្រាប់រក្សាទុក ចំនួន ក្រឡា Cells ដែលបង្កើតជាទទឹង​ width ([code]board_size.x[/code]) និង កម្ពស់ height ​ ([code]board_size.y[/code]) នៃក្តារហ្គេម។"
+msgstr "ផ្ទុកចំនួនក្រឡា (cells) សម្រាប់ទទឹង ([code]board_size.x[/code]) និងកម្ពស់ ([code]board_size.y[/code]) របស់ក្តារហ្គេម។"
 
 #: course/documentation.csv
 msgid "any"
