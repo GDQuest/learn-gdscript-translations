@@ -2917,7 +2917,7 @@ msgstr "Умножение на дельту"
 
 #: course/lesson-11-time-delta/lesson.bbcode:73
 msgid "The [code]delta[/code] you get in [code]_process()[/code] is a time difference in seconds. It will generally be a tiny decimal number."
-msgstr "[code]Delta[/code], которую вы получаете в функции [code]_process()[/code] — это разница во времени в секундах. Обычно она представлена очень маленькой десятичной дробью."
+msgstr "[code]delta[/code], которую вы получаете в функции [code]_process()[/code] — это разница во времени в секундах. Обычно она представлена очень маленькой десятичной дробью."
 
 #: course/lesson-11-time-delta/lesson.bbcode:74
 msgid "To apply [code]delta[/code], you need to [i]multiply[/i] your speed values by it."
@@ -2939,9 +2939,8 @@ msgstr "Почему мы используем число 3.0 в этом при
 #. TRANSLATORS: Note content
 #. The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-11-time-delta/lesson.bbcode:80
-#, fuzzy
 msgid "At the top of the lesson, we made the robot rotate a fixed amount every frame: [code]0.05[/code] [glossary term=\"radians\"]radians[/glossary]."
-msgstr "В начале урока мы сделали так, чтобы робот вращался на фиксированное значение каждый кадр: [code]0.05[/code] [glossary term='radians']."
+msgstr "В начале урока мы сделали так, чтобы робот вращался на фиксированное значение каждый кадр: [code]0.05[/code] [glossary term=\"radians\"]радиана[/glossary]."
 
 #. TRANSLATORS: Note content
 #: course/lesson-11-time-delta/lesson.bbcode:81
@@ -2961,7 +2960,7 @@ msgstr "Чтобы компенсировать это и сделать вра�
 #. TRANSLATORS: Note content
 #: course/lesson-11-time-delta/lesson.bbcode:84
 msgid "Those numbers have two different [i]units[/i]: [code]0.05[/code] is an [i]angle[/i] in radians, while [code]3.0[/code] is an [i]angular speed[/i] in radians per second."
-msgstr "Эти числа имеют две разные [i]единицы измерения[/i]: [code]0,05[/code] — это [i]угол[/i] в радианах, а [code]3.0[/code] — это [i]угловая скорость[/i] в радианах в секунду."
+msgstr "Эти числа имеют две разные [i]единицы измерения[/i]: [code]0.05[/code] — это [i]угол[/i] в радианах, а [code]3.0[/code] — это [i]угловая скорость[/i] в радианах в секунду."
 
 #. TRANSLATORS: Note content
 #: course/lesson-11-time-delta/lesson.bbcode:85
@@ -3066,7 +3065,6 @@ msgstr "Робот должен вращаться на [code]2[/code] ради�
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-11-time-delta/lesson.bbcode:126
-#, fuzzy
 msgid "Multiply the radians by [code]delta[/code]"
 msgstr "Умножьте радианы на [code]delta[/code]"
 
@@ -3092,7 +3090,6 @@ msgstr "[b]Примечание:[/b] Пожалуйста, при вызове �
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-11-time-delta/lesson.bbcode:146
-#, fuzzy
 msgid "Make sure to multiply each parameter by [code]delta[/code]"
 msgstr "Убедитесь, что каждый параметр умножается на [code]delta[/code]"
 

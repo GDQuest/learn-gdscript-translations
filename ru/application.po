@@ -1244,89 +1244,72 @@ msgid "Moving In A Circle"
 msgstr "Движение по кругу"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:21
-#, fuzzy
 msgid "Movement Is Time Dependent"
 msgstr "Движение зависит от времени"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:22
-#, fuzzy
 msgid "Movement Speed Is Correct"
 msgstr "Скорость движения верна"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:47
-#, fuzzy
 msgid "You need to use delta in your code. Multiplying by delta makes the movement time-dependent."
 msgstr "В коде необходимо использовать величину delta. Умножение на delta делает движение зависимым от времени."
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:48
-#, fuzzy
 msgid "Both rotate() and move_local_x() need to multiply their value by delta, like this: rotate(2 * delta) and move_local_x(100 * delta)."
 msgstr "Как rotate(), так и move_local_x() должны умножать свои значения на delta, например: rotate(2 * delta) и move_local_x(100 * delta)."
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:55
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:24
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:41
-#, fuzzy
 msgid "The _process function is missing; did you remove it?"
 msgstr "Отсутствует функция _process; вы её удалили?"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:69
-#, fuzzy
 msgid "It looks like you stored values in variables before passing them to the functions."
 msgstr "Похоже, вы сохранили значения в переменных перед тем, как передать их в функции."
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:70
-#, fuzzy
 msgid "That works in GDScript, but we cannot check the values automatically here."
 msgstr "Это работает в GDScript, но здесь мы не можем автоматически проверять значения."
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:71
-#, fuzzy
 msgid "Please write the values directly inside the function calls, like this: rotate(2 * delta) and move_local_x(100 * delta)."
 msgstr "Пожалуйста, указывайте значения непосредственно внутри вызовов функций, например: rotate(2 * delta) и move_local_x(100 * delta)."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:7
-#, fuzzy
 msgid "Rotating Character Is Time Dependent"
 msgstr "Вращение персонажа зависит от времени"
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:14
-#, fuzzy
 msgid "Rotation Speed Is 2 Radians Per Second"
 msgstr "Скорость вращения составляет 2 радиана в секунду"
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:33
-#, fuzzy
 msgid "You need to use delta in the rotate() call. Delta is what makes the rotation time-dependent. Try rotate(2 * delta)."
 msgstr "В вызове rotate() необходимо использовать параметр delta. Параметр delta определяет зависимость вращения от времени. Попробуйте rotate(2 * delta)."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:44
-#, fuzzy
 msgid "It looks like you stored the value in a variable before using it."
 msgstr "Похоже, вы сохранили значение в переменной до того, как начали его использовать."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:45
-#, fuzzy
 msgid "That's valid, but we can't check the value automatically."
 msgstr "Это допустимо, но мы не можем автоматически проверить значение."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:46
-#, fuzzy
 msgid "Please write it directly in the function call: rotate(2 * delta)."
-msgstr "Пожалуйста, введите её непосредственно в вызове функции: rotate(2 * delta)."
+msgstr "Пожалуйста, укажите значение непосредственно в вызове функции: rotate(2 * delta)."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:49
-#, fuzzy
 msgid "It looks like delta is not being multiplied."
 msgstr "Похоже, что delta не умножается."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:50
-#, fuzzy
 msgid "You need to use the * sign to multiply the speed by delta inside the parentheses, like this: rotate(2 * delta)."
 msgstr "Вам нужно использовать знак * для умножения скорости на delta внутри скобок, например: rotate(2 * delta)."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:60
-#, fuzzy
 msgid "The rotation speed is not right. The robot should rotate 2 radians per second. Make sure the call looks like this: rotate(2 * delta)."
 msgstr "Скорость вращения указана неверно. Робот должен вращаться со скоростью 2 радиана в секунду. Убедитесь, что вызов выглядит следующим образом: rotate(2 * delta)."
 
