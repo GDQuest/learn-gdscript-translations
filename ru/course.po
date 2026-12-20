@@ -4646,9 +4646,8 @@ msgstr "Функция [code]range()[/code], которую мы рассмат�
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-19-creating-arrays/lesson.bbcode:7
-#, fuzzy
 msgid "A list of values, numbers or otherwise, has a precise name in code: we call it an [i][glossary term=\"array\"]array[/glossary][/i]. So we can say calling the [code]range()[/code] function produces an [i]array[/i] of numbers."
-msgstr "Списки значений, чисел и т.п., имеют точное название в коде: мы называем их [i][glossary term='array']массивами[/glossary][/i]. Соответственно, мы можем сказать, что вызов функции [code]range()[/code] создаёт [i]массив[/i] чисел."
+msgstr "Списки значений, чисел и т.п., имеют точное название в коде: мы называем их [i][glossary term=\"array\"]массивами[/glossary][/i]. Соответственно, мы можем сказать, что вызов функции [code]range()[/code] создаёт [i]массив[/i] чисел."
 
 #: course/lesson-19-creating-arrays/lesson.bbcode:8
 msgid "We could directly write and use that array inside our [code]for[/code] loop instead of the [code]range()[/code] function. You can run the next function step-by-step to see how it works."
@@ -4663,7 +4662,6 @@ msgid "But we could name it anything we'd like!"
 msgstr "Но мы можем назвать её как угодно!"
 
 #: course/lesson-19-creating-arrays/lesson.bbcode:21
-#, fuzzy
 msgid "If we \"unroll\" the [code]for[/code] loop above, we'd get the following code with the exact same behaviour:"
 msgstr "Если мы «развернем» приведённый выше цикл [code]for[/code], мы получим следующий код с точно таким же поведением:"
 
@@ -4806,13 +4804,11 @@ msgstr "Помогите черепахе найти путь к роботу! �
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-19-creating-arrays/lesson.bbcode:88
-#, fuzzy
 msgid "Any path that doesn't touch rocks is valid. The turtle could first move down or to the right. So the first value could either be [code]Vector2(1, 0)[/code] or [code]Vector2(0, 1)[/code]."
 msgstr "Любой путь, не задевающий камни, является допустимым. Черепаха может сначала двигаться вниз или вправо. Таким образом, первое значение может быть либо [code]Vector2(1, 0)[/code], либо [code]Vector2(0, 1)[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-19-creating-arrays/lesson.bbcode:88
-#, fuzzy
 msgid "Every [code]Vector2[/code] in the array should be one unit away from the previous one. That means there should only be a difference of 1 on the X-axis or the Y-axis between two [code]Vector2[/code] in the array."
 msgstr "Каждый [code]Vector2[/code] в массиве должен отличаться от предыдущего на одну единицу. Это означает, что разница между двумя [code]Vector2[/code] в массиве по оси X или оси Y должна составлять ровно 1."
 
@@ -4848,7 +4844,6 @@ msgstr "Напишите массив, чтобы выбрать всех юни
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-19-creating-arrays/lesson.bbcode:109
-#, fuzzy
 msgid "You can write [code]Vector2[/code] values inside the brackets in the function call: [code]select_units([Vector2(1, 1), Vector2(3, 2), Vector2(3, 5)])[/code]."
 msgstr "В скобках при вызове функции можно указывать значения типа «[code]Vector2[/code]»: [code]select_units([Vector2(1, 1), Vector2(3, 2), Vector2(3, 5)])[/code]."
 
