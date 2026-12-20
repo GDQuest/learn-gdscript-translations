@@ -1314,90 +1314,74 @@ msgid "The rotation speed is not right. The robot should rotate 2 radians per se
 msgstr "Скорость вращения указана неверно. Робот должен вращаться со скоростью 2 радиана в секунду. Убедитесь, что вызов выглядит следующим образом: rotate(2 * delta)."
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:17
-#, fuzzy
 msgid "Angular Speed Variable Is Script Wide"
-msgstr "Переменная «angular_speed» действует в рамках всего скрипта"
+msgstr "Переменная angular_speed доступна во всём скрипте"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:18
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:18
-#, fuzzy
 msgid "Angular Speed Has Value Of 4"
-msgstr "Угловая скорость имеет значение 4"
+msgstr "Переменная angular_speed равна 4"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:19
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:19
-#, fuzzy
 msgid "Angular Speed Is Used In Process Function"
 msgstr "Переменная angular_speed используется в функции _process"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:24
-#, fuzzy
 msgid "The angular_speed isn't script-wide. Did you define it outside of the function?"
 msgstr "Переменная angular_speed не действует в масштабе всего скрипта. Вы определили её вне функции?"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:30
-#, fuzzy
 msgid "The angular speed variable doesn't exist or isn't script-wide. Make it script-wide first."
-msgstr "Переменная angular_speed не существует или не является глобальной для всего скрипта. Сначала сделайте её глобальной для всего скрипта."
+msgstr "Переменная angular_speed не существует или недоступна во всём скрипте. Сначала сделайте её доступной во всём скрипте."
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:34
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:36
-#, fuzzy
 msgid "Angular speed variable's value is %s; It should be 4."
-msgstr "Значение переменной угловой скорости равно %s; оно должно быть равно 4."
+msgstr "Значение переменной angular_speed равно %s. Оно должно быть равно 4."
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:40
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:42
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:59
-#, fuzzy
 msgid "The '_process(delta)' function is missing; did you remove it?"
 msgstr "Отсутствует функция '_process(delta)'; вы её удалили?"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:51
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:51
-#, fuzzy
 msgid "The rotate() call must multiply angular_speed by delta (e.g. rotate(angular_speed * delta))."
 msgstr "В вызове rotate() необходимо умножить angular_speed на delta (например, rotate(angular_speed * delta))."
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:17
-#, fuzzy
 msgid "Has Angular Speed Variable"
-msgstr "Имеется переменная угловой скорости"
+msgstr "Имеется переменная angular_speed"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:20
-#, fuzzy
 msgid "Each Function Uses The Same Variable"
 msgstr "Каждая функция использует одну и ту же переменную"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:21
-#, fuzzy
 msgid "Angular Speed Is Used In Setter Function"
 msgstr "Переменная angular_speed используется в функции-сеттере"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:26
-#, fuzzy
 msgid "The angular_speed variable doesn't exist. Did you define it with the var keyword?"
 msgstr "Переменная angular_speed не существует. Вы определили её с помощью ключевого слова var?"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:32
-#, fuzzy
 msgid "The angular speed variable doesn't exist, can't test if it has a value of 4."
 msgstr "Переменная angular_speed отсутствует, невозможно проверить, имеет ли она значение 4."
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:63
-#, fuzzy
 msgid "It looks like you declared angular_speed more than once. It should only be defined once."
-msgstr "Похоже, вы объявили `angular_speed` более одного раза. Её следует объявить только один раз."
+msgstr "Похоже, вы объявили angular_speed более одного раза. Её следует объявить только один раз."
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:70
-#, fuzzy
 msgid "The 'set_angular_speed(new_angular_speed)' function is missing; did you remove it?"
 msgstr "Отсутствует функция «set_angular_speed(new_angular_speed)»; вы её удалили?"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:78
-#, fuzzy
 msgid "The set_angular_speed() function doesn't seem to use the angular_speed variable."
-msgstr "Похоже, что функция `set_angular_speed()` не использует переменную `angular_speed`."
+msgstr "Похоже, что функция set_angular_speed() не использует переменную angular_speed."
 
 #: course/lesson-12-using-variables/visuals/ErrorAccess.gd:10
 msgid "The identifier \"angular_speed\" isn't declared in the current scope (at line 6)."
