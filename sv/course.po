@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: Learn GDScript From Zero\n"
 "Report-Msgid-Bugs-To: https://github.com/GDQuest/learn-gdscript\n"
 "POT-Creation-Date: 2026-01-21 11:55+0100\n"
-"PO-Revision-Date: 2026-10-22 06:51+0000\n"
-"Last-Translator: Matias Särs <m7s@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-11-29 16:51+0000\n"
+"Last-Translator: bittin1ddc447d824349b2 <bittin1ddc447d824349b2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/learn-gdscript-from-zero/course/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Generated-By: Babel 2.10.3\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-1-what-code-is-like/lesson.bbcode:1
@@ -1237,7 +1237,7 @@ msgstr "Det går dock bra att ha nummer någon annanstans i ett funktionsnamn. D
 #. TRANSLATORS: Quiz answer
 #: course/lesson-5-your-first-function/lesson.bbcode:80
 msgid "move forward"
-msgstr "gå framåt"
+msgstr "move forward"
 
 #. TRANSLATORS: Quiz answer
 #: course/lesson-5-your-first-function/lesson.bbcode:80
@@ -1803,7 +1803,7 @@ msgstr "Din funktion måste förflytta sig [code]lenght[/code] framåt, svänga 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
 msgid "Remember that the turtle only knows a few functions: [code]move_forward()[/code] to draw a straight line and [code]turn_right()[/code] to the right. Call these functions with the correct arguments to draw the square."
-msgstr ""
+msgstr "Kom ihåg att sköldpaddan bara känner till några få funktioner: [code]move_forward()[/code] för att dra ett rakt streck och [code]turn_right()[/code] till höger. Anropa dessa funktioner med rätt argument för att rita kvadraten."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
@@ -2487,14 +2487,8 @@ msgstr "Om vi antar att ”amount” är ett positivt tal, vilket eller vilka av
 
 #. TRANSLATORS: Quiz explanation
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:36
-#, fuzzy
 msgid "Both of these lines increase the [code]health[/code] of the robot by [code]amount[/code]."
-msgstr ""
-"Båda dessa rader ökar robotens [code]hälsa[/code] med [code]belopp[/code].\n"
-"[code]\n"
-"health += amount\n"
-"health = health + amount\n"
-"[/code]"
+msgstr "Båda dessa rader ökar robotens [code]health[/code] med [code]amount[/code]."
 
 #. TRANSLATORS: Quiz answer
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:36
@@ -4945,19 +4939,18 @@ msgstr "Samma princip gäller när man väljer enheter."
 
 #. TRANSLATORS: Note title
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:55
-#, fuzzy
 msgid "How do you know to name the variable cell?"
-msgstr "Hur kommer du åt undervariabler?"
+msgstr "Hur vet du att du ska namnge variabelcellen?"
 
 #. TRANSLATORS: Note content
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:56
 msgid "The variable [code]cell[/code] defined right after the [code]for[/code] keyword is the name of the loop's [b]cursor[/b] variable. In each loop iteration, Godot assigns a value from the path to this variable."
-msgstr ""
+msgstr "Variabeln [code]cell[/code], som definieras direkt efter nyckelordet [code]for[/code], är namnet på loopens [b]markörvariabel[/b]. Vid varje iteration i loopen tilldelar Godot ett värde från sökvägen till denna variabel."
 
 #. TRANSLATORS: Note content
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:57
 msgid "The variable name [code]cell[/code] is arbitrary; you could call it [code]coordinate[/code] or [code]point[/code] if you wanted. This code does the same thing as the code above, but with a different variable name:"
-msgstr ""
+msgstr "Variabelnamnet [code]cell[/code] är godtyckligt; du skulle kunna kalla det [code]coordinate[/code] eller [code]point[/code] om du vill. Denna kod gör samma sak som koden ovan, men med ett annat variabelnamn:"
 
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:69
 msgid "For each coordinate in an array named [code]selected_units[/code], we check if there is a unit in that cell. If so, we select it."
@@ -5819,9 +5812,8 @@ msgstr "Spelaren vet att hen har ett svärd och ett sköld någonstans i sin inv
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
-#, fuzzy
 msgid "Your task is to find the sword and the shield in the array using their index, then call [code]use_item()[/code] on each of them so the player can equip those items."
-msgstr "Din uppgift är att hitta ett svärd och en sköld i arrayen med hjälp av deras index och sedan anropa [code]use_item()[/code] för var och en av dem så att spelaren kan utrusta sig med dessa föremål."
+msgstr "Din uppgift är att hitta ett svärd och en sköld i arrayen med hjälp av deras index, och anropa sedan [code]use_item()[/code] på var och en av dem så att spelaren kan utrusta dessa föremål."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
@@ -5831,7 +5823,7 @@ msgstr "Till vänster ser du inventoryn, tillsammans med indexet för varje obje
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
 msgid "The [code]inventory[/code] array in the code contains the same items in the same order as on the right."
-msgstr ""
+msgstr "[code]inventory[/code] arrayen i koden innehåller samma föremål i samma ordning som till höger."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67

@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: Learn GDScript From Zero\n"
 "Report-Msgid-Bugs-To: https://github.com/GDQuest/learn-gdscript\n"
 "POT-Creation-Date: 2026-01-21 11:55+0100\n"
-"PO-Revision-Date: 2026-09-29 14:53+0000\n"
-"Last-Translator: maxxxlirum <meganeko2005@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 10:39+0000\n"
+"Last-Translator: Безрукавый максим Денисович <max6722867@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/learn-gdscript-from-zero/course/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.10.3\n"
-"X-Generator: Weblate 2026.10.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-1-what-code-is-like/lesson.bbcode:1
@@ -40,9 +40,8 @@ msgstr "Объясняем компьютеру, что мы от него хо�
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-1-what-code-is-like/lesson.bbcode:9
-#, fuzzy
 msgid "Programming is the process of writing precise [glossary term=\"instructions\"]instructions[/glossary] that tell a computer how to perform a task."
-msgstr "Программирование — это процесс написания точных [glossary term='instructions']инструкций[/glossary], которые объясняют компьютеру, как выполнить поставленную задачу."
+msgstr "Программирование — это процесс написания точных [glossary term=\"instructions\"]инструкций[/glossary], которые говорят компьютеру, как выполнить задачу."
 
 #: course/lesson-1-what-code-is-like/lesson.bbcode:10
 msgid "A game's instructions are, for example: moving a character, drawing a life bar, or playing a sound."
@@ -1837,7 +1836,7 @@ msgstr "Ваша функция должна переместиться впер
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
 msgid "Remember that the turtle only knows a few functions: [code]move_forward()[/code] to draw a straight line and [code]turn_right()[/code] to the right. Call these functions with the correct arguments to draw the square."
-msgstr ""
+msgstr "Помните, что черепаха знает только несколько функций: [код]move forward()[/code], чтобы нарисовать прямую линию и [код]turn right()[/code] направо. Назовите эти функции правильными аргументами, чтобы нарисовать квадрат."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
@@ -2248,7 +2247,7 @@ msgstr "Вам нужно изменить положение X у черепа�
 #. TRANSLATORS: Practice hint
 #: course/lesson-7-member-variables/lesson.bbcode:133
 msgid "To change the turtle's position to 100 pixels on the X axis, write [code]position.x = 100[/code]. You can write [code]position.y = 100[/code] to move the turtle to 100 pixels on the Y axis."
-msgstr ""
+msgstr "Чтобы переместить черепашку на 100 пикселей по оси X, напишите [code]position.x = 100[/code]. Чтобы переместить черепашку на 100 пикселей по оси Y, напишите [code]position.y = 100[/code]."
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-8-defining-variables/lesson.bbcode:1
@@ -2455,7 +2454,7 @@ msgstr "Чтобы определить переменную, напишите �
 #. TRANSLATORS: Practice hint
 #: course/lesson-8-defining-variables/lesson.bbcode:100
 msgid "You can assign a value to a variable by writing = followed by the value"
-msgstr ""
+msgstr "Присвоить значение переменной можно, написав знак «=», за которым следует значение"
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:1
@@ -2631,7 +2630,7 @@ msgstr "Определите функцию [code]heal()[/code] с помощь�
 #. TRANSLATORS: Practice hint
 #: course/lesson-9-adding-and-subtracting/lesson.bbcode:74
 msgid "The first line is [code]func heal(amount):[/code]"
-msgstr ""
+msgstr "Первая строка: [code]func heal(amount):[/code]"
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-10-the-game-loop/lesson.bbcode:1
@@ -3354,7 +3353,7 @@ msgstr "Не забудьте использовать её в функции [c
 #. TRANSLATORS: Practice hint
 #: course/lesson-12-using-variables/lesson.bbcode:85
 msgid "To define the variable, use [code]var angular_speed = 4[/code]"
-msgstr ""
+msgstr "Чтобы объявить переменную, используйте [code]var angular_speed = 4[/code]"
 
 #. TRANSLATORS: Practice title
 #: course/lesson-12-using-variables/lesson.bbcode:107
@@ -3384,12 +3383,12 @@ msgstr "Ой-ёй! Здесь что-то не так. Можете это ис�
 #. TRANSLATORS: Practice hint
 #: course/lesson-12-using-variables/lesson.bbcode:107
 msgid "You need to make [code]angular_speed[/code] script-wide so it's available to all functions"
-msgstr ""
+msgstr "Вам нужно сделать [code]angular_speed[/code] общедоступным, чтобы он был доступен для всех функций"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-12-using-variables/lesson.bbcode:107
 msgid "Define [code]angular_speed[/code] at the top of the script instead"
-msgstr ""
+msgstr "Вместо этого определите [code]angular_speed[/code] в верхней части скрипта"
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-13-conditions/lesson.bbcode:1
@@ -3613,17 +3612,17 @@ msgstr "Использование условий"
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "Each [code]if[/code] statement below has a wrong comparison sign. Fix the comparison signs so every condition is [code]true[/code] and every [code]print()[/code] message runs."
-msgstr ""
+msgstr "В каждом приведенном ниже операторе [code]if[/code] использован неправильный знак сравнения. Исправьте знаки сравнения так, чтобы каждое условие было [code]true[/code] и выполнялось каждое сообщение [code]print()[/code]."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "Only change the comparison signs ([code]>[/code], [code]<[/code], [code]==[/code], [code]!=[/code]). Do not change the values or the messages."
-msgstr ""
+msgstr "Изменяйте только знаки сравнения ([code]>[/code], [code]<[/code], [code]==[/code], [code]!=[/code]). Не изменяйте значения или сообщения."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "Here are the four comparison signs and what they mean:"
-msgstr ""
+msgstr "Вот четыре знака сравнения и их значение:"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:107
@@ -3640,7 +3639,7 @@ msgstr "[ul] [code]>[/code] Больше [code]<[/code] Меньше [code]==[/c
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "For example, if [code]health[/code] is equal to [code]100[/code] and the message says \"health is greater than five,\" the correct comparison is [code]health > 5[/code], because 100 is greater than 5. That makes the condition evaluate to [code]true[/code] and print the message."
-msgstr ""
+msgstr "Например, если [code]health[/code] равно [code]100[/code], а в сообщении сказано «health больше пяти», то правильное сравнение будет [code]health > 5[/code], поскольку 100 больше 5. В результате условие оценивается как [code]true[/code], и сообщение выводится на экран."
 
 #. TRANSLATORS: Practice description
 #: course/lesson-13-conditions/lesson.bbcode:107
@@ -3651,17 +3650,17 @@ msgstr "Сравнение значений позволяет нам прини
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "Read each [code]print()[/code] message carefully. The message tells you what the comparison should mean. Then pick the sign that matches best."
-msgstr ""
+msgstr "Внимательно прочтите каждое сообщение [code]print()[/code]. В сообщении объясняется, что должно означать данное сравнение. Затем выберите знак, который лучше всего подходит."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "Remember: you only need to change the [code]>[/code], [code]<[/code], [code]==[/code], or [code]!=[/code] symbols. Do not change numbers or the [code]print()[/code] calls!"
-msgstr ""
+msgstr "Помните: вам нужно изменить только символы [code]>[/code], [code]<[/code], [code]==[/code] или [code]!=[/code]. Не изменяйте числа и сообщения [code]print()[/code]!"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:107
 msgid "For the last line, \"not equal to seven\" means you need the [code]!=[/code] sign: [code]health != 7[/code]."
-msgstr ""
+msgstr "В последней строке выражение «не равно семи» означает, что вам нужен знак [code]!=[/code]: [code]health != 7[/code]."
 
 #. TRANSLATORS: Practice title
 #: course/lesson-13-conditions/lesson.bbcode:149
@@ -3671,12 +3670,12 @@ msgstr "Ограничиваем исцеление"
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:149
 msgid "The [code]heal()[/code] function adds [code]amount[/code] to [code]health[/code]. But right now, health can increase forever, without limit! We want to stop it at [code]80[/code]."
-msgstr ""
+msgstr "Функция [code]heal()[/code] добавляет [code]amount[/code] к [code]health[/code]. Но сейчас здоровье может расти бесконечно, без ограничений! Мы хотим ограничить его значением [code]80[/code]."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:149
 msgid "I've defined a [code]health[/code] variable for you with a starting value of [code]20[/code]. Your task is to add a condition inside [code]heal()[/code] so that health is never greater than [code]80[/code]."
-msgstr ""
+msgstr "Функция [code]heal()[/code] добавляет [code]amount[/code] к [code]health[/code]. Но сейчас здоровье может расти бесконечно, без ограничений! Мы хотим ограничить его значением [code]80[/code]."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:149
@@ -3686,11 +3685,12 @@ msgstr "Чтобы проверить твой код, я вызову функ�
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:149
-#, fuzzy
 msgid ""
 "[code]heal(40)[/code]\n"
 "[code]heal(40)[/code]"
-msgstr "[code]heal(40)[/code] [code]heal(40)[/code]"
+msgstr ""
+"[code]heal(40)[/code]\n"
+"[code]heal(40)[/code]"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:149
@@ -3706,7 +3706,7 @@ msgstr "Как бы нам ни хотелось, наш робот не дол�
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:149
 msgid "The starting code already adds the amount to the [code]health[/code] variable: [code]health += amount[/code] is already there. You need to add a check [b]after[/b] it, otherwise the health will overshoot your limit."
-msgstr ""
+msgstr "В исходном коде сумма уже добавляется к переменной [code]health[/code]: строка [code]health += amount[/code] уже присутствует. Вам нужно добавить проверку [b]после[/b] неё, иначе значение health превысит установленный лимит."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:149
@@ -3717,7 +3717,7 @@ msgstr "Используйте [code]if health > 80:[/code], чтобы опре
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:149
 msgid "Inside that [code]if[/code] block, set health back to the limit: [code]health = 80[/code]. That's how you limit the value."
-msgstr ""
+msgstr "Внутри блока [code]if[/code] верните значение здоровья к максимальному значению: [code]health = 80[/code]. Так вы ограничиваете значение."
 
 #. TRANSLATORS: Practice title
 #: course/lesson-13-conditions/lesson.bbcode:178
@@ -3727,7 +3727,7 @@ msgstr "Запрещаем здоровью опускаться ниже нул
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:178
 msgid "We want to display the health number on screen, like in many RPGs. But currently, the health can go below 0, which does not make sense. We want to stop at [code]0[/code]."
-msgstr ""
+msgstr "Мы хотим отображать на экране количество здоровья, как во многих ролевых играх. Но сейчас здоровье может опускаться ниже нуля, что не имеет смысла. Мы хотим, чтобы оно останавливалось на [code]0[/code]."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:178
@@ -3737,11 +3737,12 @@ msgstr "Дополните функцию [code]take_damage()[/code] так, ч�
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:178
-#, fuzzy
 msgid ""
 "1. Subtract [code]amount[/code] from [code]health[/code].\n"
 "2. If [code]health[/code] is below [code]0[/code] after that, set it back to [code]0[/code]."
-msgstr "1. Вычтите [code]amount[/code] из [code]health[/code].n2. Если после этого [code]health[/code] станет меньше [code]0[/code], установите его обратно в [code]0[/code]."
+msgstr ""
+"1. Вычтите [code]amount[/code] из [code]health[/code].\n"
+"2. Если после этого [code]health[/code] станет меньше [code]0[/code], установите его обратно на [code]0[/code]."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:178
@@ -3756,6 +3757,9 @@ msgid ""
 "[code]take_damage(10)[/code]\n"
 "[code]take_damage(10)[/code]"
 msgstr ""
+"[code]take_damage(10)[/code]\n"
+"[code]take_damage(10)[/code]\n"
+"[code]take_damage(10)[/code]"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-13-conditions/lesson.bbcode:178
@@ -3771,17 +3775,18 @@ msgstr "Наличие отрицательного значения здоро�
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:178
 msgid "Start by subtracting the damage: [code]health -= amount[/code]. This is how you apply damage."
-msgstr ""
+msgstr "Начнем с вычитания урона: [code]health -= amount[/code]. Именно так наносится урон."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:178
 msgid "To limit the health, after subtracting the amount, you need to add a condition and reset the health."
-msgstr ""
+msgstr "Чтобы ограничить запас здоровья, после вычитания суммы нужно добавить условие и обнулить запас здоровья."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:178
+#, fuzzy
 msgid "Here's how to write a condition to check if health went below zero: [code]if health < 0:[/code]."
-msgstr ""
+msgstr "Вот как можно написать условие, чтобы проверить, не опустилось ли здоровье ниже нуля: [code]if health < 0:[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-13-conditions/lesson.bbcode:178
@@ -3975,12 +3980,13 @@ msgstr "Чтобы уменьшить [code]amount[/code], умножьте ег
 #. TRANSLATORS: Practice hint
 #: course/lesson-14-multiplying/lesson.bbcode:112
 msgid "Reassign [code]amount[/code] on its own line inside the [code]if[/code] block, before the line [code]health -= amount[/code]"
-msgstr ""
+msgstr "Reassign [code]amount[/code] на своей собственной линии внутри [код]if[/code] блок, перед строкой [код]медицина - количество[/code]"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-14-multiplying/lesson.bbcode:112
+#, fuzzy
 msgid "Use [code]amount *= 0.5[/code] inside the [code]if[/code] block to reduce the damage by 50%"
-msgstr ""
+msgstr "Используйте [code]amount *= 0.5[/code] внутри блока [code]if[/code], чтобы уменьшить урон на 50 %."
 
 #. TRANSLATORS: Lesson header
 #: course/lesson-16-2d-vectors/lesson.bbcode:1
@@ -4638,8 +4644,9 @@ msgstr "Размер доски хранится в переменной [code]b
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
+#, fuzzy
 msgid "To move the robot, change [code]cell[/code] one step at a time. If you add [code]Vector2(0, 1)[/code] to [code]cell[/code], the robot will move down one row."
-msgstr ""
+msgstr "Чтобы переместить робота, изменяйте [code]cell[/code] по одному шагу за раз. Если вы добавите [code]Vector2(0, 1)[/code] к [code]cell[/code], робот переместится на одну строку вниз."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
@@ -4649,8 +4656,9 @@ msgstr "Используйте цикл [code]while[/code], чтобы пере�
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
+#, fuzzy
 msgid "To check your code, I will call the [code]move_to_bottom()[/code] function. After calling it, [code]cell.y[/code] should be equal to [code]board_size.y - 1[/code]. This is the bottom row of the board."
-msgstr ""
+msgstr "Чтобы проверить ваш код, я вызову функцию [code]move_to_bottom()[/code]. После ее вызова [code]cell.y[/code] должно быть равно [code]board_size.y - 1[/code]. Это нижняя строка игрового поля."
 
 #. TRANSLATORS: Practice description
 #: course/lesson-18-for-loops/lesson.bbcode:77
@@ -4660,23 +4668,24 @@ msgstr "Используйте цикл for для перемещения наш
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
+#, fuzzy
 msgid "The robot starts on row [code]0[/code] and has to get to the last row. Because rows are counted from [code]0[/code], the last row is [code]board_size.y - 1[/code]."
-msgstr ""
+msgstr "Робот начинает движение в строке [code]0[/code] и должен добраться до последней строки. Поскольку строки нумеруются с [code]0[/code], последняя строка имеет номер [code]board_size.y - 1[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "[code]cell[/code] is a [code]Vector2[/code]. To move the robot down one row, add [code]Vector2(0, 1)[/code] to [code]cell[/code] (or add 1 to [code]cell.y[/code])."
-msgstr ""
+msgstr "[code]cell[/code] — это [code]Vector2[/code]. Чтобы переместить робота на одну строку вниз, прибавьте [code]Vector2(0, 1)[/code] к [code]cell[/code] (или прибавьте 1 к [code]cell.y[/code])."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "The robot starts on row [code]0[/code], so it needs to move [code]board_size.y - 1[/code] steps to reach the last row. Call [code]range(board_size.y - 1)[/code] to create an array with that many numbers to loop over."
-msgstr ""
+msgstr "Робот начинает движение в строке [code]0[/code], поэтому ему нужно пройти [code]board_size.y - 1[/code] шагов, чтобы добраться до последней строки. Вызови [code]range(board_size.y - 1)[/code], чтобы создать массив с таким количеством чисел, по которому можно пройти циклом."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "Use [code]for number in range(board_size.y - 1):[/code] and add [code]Vector2(0, 1)[/code] to [code]cell[/code] inside the loop. The loop variable [code]number[/code] is only a counter here, so we don't need to use it."
-msgstr ""
+msgstr "Используй [code]for number in range(board_size.y - 1):[/code] и добавляй [code]Vector2(0, 1)[/code] к [code]cell[/code] внутри цикла. Переменная цикла [code]number[/code] здесь нужна только как счётчик, поэтому нам не нужно её использовать."
 
 #. TRANSLATORS: Practice title
 #: course/lesson-18-for-loops/lesson.bbcode:111
@@ -5031,12 +5040,12 @@ msgstr "Как получить доступ ко вложенным перем�
 #. TRANSLATORS: Note content
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:56
 msgid "The variable [code]cell[/code] defined right after the [code]for[/code] keyword is the name of the loop's [b]cursor[/b] variable. In each loop iteration, Godot assigns a value from the path to this variable."
-msgstr ""
+msgstr "Переменная [code]cell[/code], указанная сразу после ключевого слова [code]for[/code], — это имя переменной [b]курсорa[/b] цикла. На каждой итерации цикла Godot присваивает этой переменной очередное значение из последовательности."
 
 #. TRANSLATORS: Note content
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:57
 msgid "The variable name [code]cell[/code] is arbitrary; you could call it [code]coordinate[/code] or [code]point[/code] if you wanted. This code does the same thing as the code above, but with a different variable name:"
-msgstr ""
+msgstr "Имя переменной [code]cell[/code] произвольное: при желании ты можешь назвать её [code]coordinate[/code] или [code]point[/code]. Этот код выполняет то же самое, что и код выше, но использует другое имя переменной:"
 
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:69
 #, fuzzy
@@ -5536,7 +5545,7 @@ msgstr "Чтобы конвертировать, умножьте координ
 #. TRANSLATORS: Practice goal
 #: course/lesson-22-functions-return-values/lesson.bbcode:96
 msgid "I will call the [code]convert_to_world_coordinates()[/code] function three times in total with three different cell coordinates to test your code."
-msgstr ""
+msgstr "Я вызову функцию [code]convert_to_world_coordinates()[/code] всего три раза, используя три разные координаты ячеек, чтобы проверить твой код."
 
 #. TRANSLATORS: Practice description
 #: course/lesson-22-functions-return-values/lesson.bbcode:96
@@ -5700,7 +5709,7 @@ msgstr "Ваша задача — перемещать заказы из спи�
 #. TRANSLATORS: Practice goal
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
 msgid "I will call the [code]complete_current_order()[/code] function once for each order. It means the function will run four times in total, once per order."
-msgstr ""
+msgstr "Я вызову функцию [code]convert_to_world_coordinates()[/code] всего три раза, используя три разные координаты ячеек, чтобы проверить твой код."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
@@ -5933,7 +5942,7 @@ msgstr "Справа вы можете увидеть инвентарь, а т�
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
 msgid "The [code]inventory[/code] array in the code contains the same items in the same order as on the right."
-msgstr ""
+msgstr "Массив [code]inventory[/code] в коде содержит те же предметы в том же порядке, что и справа."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
@@ -5990,7 +5999,7 @@ msgstr "Несколько частей железной дороги распо
 #. TRANSLATORS: Practice hint
 #: course/lesson-24-access-array-indices/lesson.bbcode:99
 msgid "The syntax to access an item by index in an array uses square brackets with a number in between right after the array name. For example, write [code]tracks[-1][/code] to access the [i]last[/i] element in the array."
-msgstr ""
+msgstr "Синтаксис обращения к элементу массива по индексу использует квадратные скобки с числом внутри, которые записываются сразу после имени массива. Например, напиши [code]tracks[-1][/code], чтобы получить доступ к [i]последнему[/i] элементу массива."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-24-access-array-indices/lesson.bbcode:99
