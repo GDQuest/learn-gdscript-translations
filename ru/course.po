@@ -4163,7 +4163,7 @@ msgstr "Вы видели, что функции можно использова
 
 #: course/lesson-17-while-loops/lesson.bbcode:14
 msgid "To illustrate how loops work, let's take a game board split into a grid."
-msgstr "Чтобы проиллюстрировать работу циклов, рассмотрим игровую доску, разбитую на сетку."
+msgstr "Чтобы проиллюстрировать работу циклов, рассмотрим игровое поле, разбитое на сетку."
 
 #: course/lesson-17-while-loops/lesson.bbcode:15
 msgid "Our robot can move to neighboring cells by changing a [code]Vector2[/code] variable named [code]cell[/code]. It represents the current cell the robot is in."
@@ -4183,7 +4183,7 @@ msgstr "Мы можем перемещаться по диагонали, при
 
 #: course/lesson-17-while-loops/lesson.bbcode:27
 msgid "The above code works for a pre-defined board with a size of [code]Vector2(3, 3)[/code], but the [code]move_to_end()[/code] function wouldn't work if the size of the board was different."
-msgstr "Приведённый выше код работает исправно для предварительно созданной доски размером [code]Vector2(3, 3)[/code], но функция [code]move_to_end()[/code] не будет работать, если размер доски будет другим."
+msgstr "Приведённый выше код работает исправно для предварительно созданного игрового поля размером [code]Vector2(3, 3)[/code], но функция [code]move_to_end()[/code] не будет работать, если размер игрового поля будет другим."
 
 #: course/lesson-17-while-loops/lesson.bbcode:28
 msgid "The robot would either stop before the end or go too far."
@@ -4232,15 +4232,15 @@ msgstr "Давайте применим это к нашей функции [cod
 
 #: course/lesson-17-while-loops/lesson.bbcode:54
 msgid "This time, we compare the number of loops to the board's width. We go through the loop until we reach the width of the board."
-msgstr "В этот раз мы сравним порядковый номер итерации с шириной доски. Мы будем проходить через цикл до тех пор, пока не достигнем ширины доски."
+msgstr "В этот раз мы сравним порядковый номер итерации с шириной игрового поля. Мы будем проходить через цикл до тех пор, пока не достигнем ширины игрового поля."
 
 #: course/lesson-17-while-loops/lesson.bbcode:55
 msgid "Note that we move the robot until its position is one less than the board's width because we are counting tiles from [code]0[/code]."
-msgstr "Обратите внимание, что мы выполняем на одну итерацию цикла меньше, чем ширина доски, так как робот уже находится в первой ячейке и отсчёт тайлов начинается с [code]0[/code]."
+msgstr "Обратите внимание, что мы выполняем на одну итерацию цикла меньше, чем ширина игрового поля, так как робот уже находится в первой ячейке и отсчёт тайлов начинается с [code]0[/code]."
 
 #: course/lesson-17-while-loops/lesson.bbcode:56
 msgid "A board of [code]3[/code] by [code]3[/code] cells would have cell coordinates going from [code]0[/code] to [code]2[/code] on both the X and Y axes."
-msgstr "Доска, с ячейками [code]3[/code] на [code]3[/code], будет иметь координаты ячеек от [code]0[/code] до [code]2[/code] как по оси X, так и по оси Y."
+msgstr "Игровое поле размером [code]3[/code] на [code]3[/code] ячейки будет иметь координаты ячеек от [code]0[/code] до [code]2[/code] как по оси X, так и по оси Y."
 
 #. TRANSLATORS: Heading
 #: course/lesson-17-while-loops/lesson.bbcode:57
@@ -4347,60 +4347,51 @@ msgstr "В следующем уроке мы перейдём к более б�
 #. TRANSLATORS: Practice title
 #: course/lesson-17-while-loops/lesson.bbcode:103
 msgid "Moving to the end of a board"
-msgstr "Движение до конца доски"
+msgstr "Движение до конца игрового поля"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-17-while-loops/lesson.bbcode:103
-#, fuzzy
 msgid "The robot has decided to stand at the top of the board and your job is to move it down to the bottom row. Complete the [code]move_to_bottom()[/code] function to do this."
-msgstr "Робот решил встать в верхней части игрового поля, и ваша задача — переместить его в нижний ряд. Для этого доработайте функцию [code]move_to_bottom()[/code]."
+msgstr "Робот решил встать в верхней части игрового поля, и ваша задача — переместить его в нижнюю строку. Для этого доработайте функцию [code]move_to_bottom()[/code]."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-17-while-loops/lesson.bbcode:103
-#, fuzzy
 msgid "We store the robot's position in a variable named [code]cell[/code]. The variable starts with the value [code]Vector2(2, 0)[/code], meaning the robot is in column 2, row 0 (row 0 is the top of the board)."
 msgstr "Мы сохраняем положение робота в переменной с именем [code]cell[/code]. Переменная изначально имеет значение [code]Vector2(2, 0)[/code], что означает, что робот находится в столбце 2, строке 0 (строка 0 — это верхняя часть игрового поля)."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-17-while-loops/lesson.bbcode:103
-#, fuzzy
 msgid "The board size is stored in a variable named [code]board_size[/code] that contains a [code]Vector2[/code] value."
-msgstr "Размер доски хранится в переменной [code]board_size[/code], которая содержит значение [code]Vector2[/code]."
+msgstr "Размер игрового поля хранится в переменной [code]board_size[/code], которая содержит значение [code]Vector2[/code]."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-17-while-loops/lesson.bbcode:103
-#, fuzzy
 msgid "Use a [code]while[/code] loop to move the robot one step at a time so the function works for any board size."
-msgstr "Используйте цикл [code]while[/code], чтобы перемещать робота на один шаг за раз, так чтобы функция работала для досок любого размера."
+msgstr "Используйте цикл [code]while[/code], чтобы перемещать робота на один шаг за раз, так чтобы функция работала для игровых полей любого размера."
 
 #. TRANSLATORS: Practice description
 #. The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-17-while-loops/lesson.bbcode:103
-#, fuzzy
 msgid "Use a [glossary term=\"while loop\"]while loop[/glossary] to have the robot move from the top of the board to the bottom."
-msgstr "Используйте [glossary term='while loop']цикл while[/glossary] для перемещения робота из верхней части доски в нижнюю."
+msgstr "Используйте [glossary term=\"while loop\"]цикл while[/glossary] для перемещения робота из верхней части игрового поля в нижнюю."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-17-while-loops/lesson.bbcode:103
-#, fuzzy
 msgid "On this board, rows go from top to bottom. Think about which part of [code]cell[/code] controls the row the robot is on."
-msgstr "На этой доске ряды идут сверху вниз. Подумайте, какая часть [code]cell[/code] управляет тем, в каком ряду находится робот."
+msgstr "На этом игровом поле строки идут сверху вниз. Подумайте, какая часть [code]cell[/code] определяет, в какой строке находится робот."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-17-while-loops/lesson.bbcode:103
-#, fuzzy
 msgid "[code]cell.y[/code] is the robot's current row. To move the robot down one row, increase [code]cell.y[/code] by 1. Your [code]while[/code] loop should do this repeatedly until the robot reaches the last row."
 msgstr "[code]cell.y[/code] — это текущая строка робота. Чтобы переместить робота на одну строку вниз, увеличьте значение [code]cell.y[/code] на 1. Ваш цикл [code]while[/code] должен повторять эту операцию до тех пор, пока робот не достигнет последней строки."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-17-while-loops/lesson.bbcode:103
-#, fuzzy
 msgid "The last row is [code]board_size.y - 1[/code], because rows are counted from 0."
 msgstr "Последняя строка — [code]board_size.y - 1[/code], поскольку строки нумеруются, начиная с 0."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-17-while-loops/lesson.bbcode:103
-#, fuzzy
 msgid "Use [code]while cell.y < board_size.y - 1:[/code] as your loop condition, and increase [code]cell.y[/code] inside the loop."
 msgstr "Используйте [code]while cell.y < board_size.y - 1:[/code] в качестве условия цикла и увеличивайте [code]cell.y[/code] внутри цикла."
 
