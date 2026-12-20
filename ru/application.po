@@ -1587,7 +1587,6 @@ msgstr "Величина урона верна"
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:36
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:29
-#, fuzzy
 msgid "It looks like the take_damage function is missing; did you remove it?"
 msgstr "Похоже, отсутствует функция `take_damage`; вы её удалили?"
 
@@ -2531,52 +2530,44 @@ msgid "Health variable's value is %s; It should be 100."
 msgstr "Значение переменной health равно %s; оно должно быть равно 100."
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:11
-#, fuzzy
 msgid "Robot Heals The Right Amount"
-msgstr "Робот исцеляет на нужное количество"
+msgstr "Робот восстанавливает нужное количество здоровья."
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:12
-#, fuzzy
 msgid "Heal Function Uses Addition"
-msgstr "Функция «Heal» использует сложение"
+msgstr "Функция «heal» использует сложение"
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:17
-#, fuzzy
 msgid "The robot's health decreased instead of increasing. Did you add the amount to health?"
-msgstr "Здоровье робота уменьшилось, а не увеличилось. Вы добавили это значение к здоровью?"
+msgstr "Значение переменной health у робота уменьшилось, а не увеличилось. Вы прибавили amount к health?"
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:20
-#, fuzzy
 msgid "The robot didn't heal as expected. It has %s, but it should have 100 health."
 msgstr "Робот не восстановил здоровье, как ожидалось. У него %s, а должно быть 100 единиц здоровья."
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:29
 msgid "It doesn't look like you're adding anything to health."
-msgstr "Не похоже, что вы что-то добавляете здоровью."
+msgstr "Похоже, вы ничего не прибавляете к health."
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:13
 msgid "Robot Takes The Right Amount Of Damage"
 msgstr "Робот получает нужное количество урона"
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:14
-#, fuzzy
 msgid "Subtract Amount From Health"
-msgstr "Вычесть количество из здоровья"
+msgstr "Вычесть amount из health"
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:19
-#, fuzzy
 msgid "The health goes above 100 when we damage the robot. Did you subract amount from health?"
-msgstr "Здоровье превышает 100, когда мы наносим урон роботу. Вы вычли amount из здоровья?"
+msgstr "Значение health превышает 100, когда мы наносим урон роботу. Вы вычли amount из health?"
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:22
-#, fuzzy
 msgid "The robot didn't take as much damage as expected. It has %s health, but it should have 50 health after taking damage."
 msgstr "Робот получил не столько урона, сколько ожидалось. У него %s единиц здоровья, но после получения урона у него должно быть 50 единиц здоровья."
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:51
-#, fuzzy
 msgid "It doesn't look like you're subtracting amount from health."
-msgstr "Похоже, вы не вычитаете amount из здоровья."
+msgstr "Похоже, вы не вычитаете amount из health."
 
 #: ui/UILesson.gd:306
 msgid "Learn More"
