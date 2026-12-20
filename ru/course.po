@@ -1371,15 +1371,13 @@ msgstr "Эта функция немного ограничена. Было бы
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:9
-#, fuzzy
 msgid "In previous lessons, you used the [code]rotate()[/code] function and gave it an [glossary term=\"argument\"]argument[/glossary]."
-msgstr "В предыдущих уроках при вызове функции [code]rotate()[/code], вы передавали ей [b]аргумент[/b]."
+msgstr "В предыдущих уроках при вызове функции [code]rotate()[/code] вы передавали ей [glossary term=\"argument\"]аргумент[/glossary]."
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:11
-#, fuzzy
 msgid "Just like [code]rotate()[/code], we can also give our functions [glossary term=\"parameters\"]parameters[/glossary]."
-msgstr "Так же, как и у функции [code]rotate()[/code], у наших функций тоже могут быть [b]параметры[/b]."
+msgstr "Так же, как и у функции [code]rotate()[/code], у наших функций тоже могут быть [glossary term=\"parameters\"]параметры[/glossary]."
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:12
 msgid "Parameters act as [i]placeholders[/i] in the function's code. They work like blank spaces that get filled in each time someone calls your function."
@@ -1469,9 +1467,8 @@ msgid "Parameters make your code easier to reuse. You write the function once as
 msgstr "Параметры делают ваш код более удобным для повторного использования. Вы один раз пишете функцию как шаблон, а затем можете вызывать её многократно с разными значениями."
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:59
-#, fuzzy
 msgid "Here's an example with a function to draw any square. The parameter [code]size[/code] is a placeholder. Use the slider to change the value. When you click the button, the app calls [code]draw_square()[/code] and the placeholder gets replaced with your value, drawing squares of different sizes."
-msgstr "Вот пример функции для рисования любого квадрата. Параметр [code]size[/code] — это заполнитель. Используйте ползунок, чтобы изменить значение. Когда вы нажмёте кнопку, приложение вызовет [code]draw_square()[/code], и заполнитель заменится вашим значением, рисуя квадраты разного размера."
+msgstr "Вот пример функции, которая рисует квадрат любого размера. Параметр [code]size[/code] обозначает значение, передаваемое при вызове функции. Используйте ползунок, чтобы изменить значение. Когда вы нажмёте кнопку, приложение вызовет [code]draw_square()[/code] с выбранным значением и нарисует квадрат соответствующего размера."
 
 #. TRANSLATORS: Quiz question
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:60
@@ -1550,7 +1547,6 @@ msgid "The following example shows a function with two parameters. The function 
 msgstr "В следующем примере показана функция с двумя параметрами. Эта функция перемещает объект одновременно по осям X и Y."
 
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:93
-#, fuzzy
 msgid "When you call [code]move_local_xy(50, 100)[/code], every [code]offset_x[/code] in the function gets replaced with [code]50[/code], and every [code]offset_y[/code] gets replaced with [code]100[/code]."
 msgstr "Когда вы вызываете [code]move_local_xy(50, 100)[/code], каждый [code]offset_x[/code] в функции заменяется на [code]50[/code], а каждый [code]offset_y[/code] — на [code]100[/code]."
 
@@ -1807,7 +1803,7 @@ msgstr "Ваша функция должна переместиться впер
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193
 msgid "Remember that the turtle only knows a few functions: [code]move_forward()[/code] to draw a straight line and [code]turn_right()[/code] to the right. Call these functions with the correct arguments to draw the square."
-msgstr ""
+msgstr "Помните, что черепашка знает всего несколько функций: [code]move_forward()[/code] для рисования прямой линии и [code]turn_right()[/code] для поворота направо. Вызовите эти функции с правильными аргументами, чтобы нарисовать квадрат."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-6-multiple-function-parameters/lesson.bbcode:193

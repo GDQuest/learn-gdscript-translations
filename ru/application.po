@@ -2381,7 +2381,6 @@ msgid "The squares should not overlap. Did you move the turtle between drawing e
 msgstr "Квадраты не должны перекрывать друг друга. Передвигали ли вы черепашку между рисованием каждого квадрата?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:14
-#, fuzzy
 msgid "Draw Corners Of Varying Lengths"
 msgstr "Нарисуйте углы разной длины"
 
@@ -2391,7 +2390,6 @@ msgstr "Нарисуйте углы разной длины"
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:21
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:41
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:56
-#, fuzzy
 msgid "The turtle did not draw anything. Make sure your function calls move_forward(length) to move the turtle."
 msgstr "Черепаха ничего не нарисовала. Убедитесь, что ваша функция вызывает move_forward(length) для перемещения черепахи."
 
@@ -2410,92 +2408,75 @@ msgstr "Черепаха нарисовала менее 2 фигур. Убед�
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:25
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:45
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:60
-#, fuzzy
 msgid "The turtle drew more than 2 shapes. Make sure your function only draws one shape."
-msgstr "Черепаха ничего не нарисовала. Убедитесь, что ваша функция вызывает move_forward(length) для перемещения черепахи."
+msgstr "Черепаха нарисовала больше двух фигур. Убедитесь, что ваша функция рисует только одну фигуру."
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:28
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:28
-#, fuzzy
 msgid "The drawn shape has too few points. Did you call move_forward() less than 2 times?"
 msgstr "Нарисованная фигура имеет слишком мало точек. Вы вызвали функцию move_forward() менее 2 раз?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:30
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:30
-#, fuzzy
 msgid "The drawn shape has too many points. Did you call move_forward() more than 2 times?"
 msgstr "Нарисованная фигура имеет слишком много точек. Вы вызвали функцию move_forward() более 2 раз?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:32
-#, fuzzy
 msgid "The drawn shape doesn't have the expected size. Did you use the length parameter?"
 msgstr "Нарисованная фигура не имеет ожидаемого размера. Вы использовали параметр «length»?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:14
-#, fuzzy
 msgid "Draw Corners Of Varying Sizes And Angles"
-msgstr "Нарисуйте углы разного размера и под разными углами"
+msgstr "Нарисуйте углы разной величины с отрезками разной длины."
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:32
-#, fuzzy
 msgid "The drawn corner doesn't match the expected corner. Are you not using the angle parameter in your code?"
-msgstr "Нарисованный угол не совпадает с ожидаемым. Вы не используете параметр угла в своём коде?"
+msgstr "Нарисованный угол не совпадает с ожидаемым. Вы не используете параметр «angle» в своём коде?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:18
-#, fuzzy
 msgid "Draw Rectangles Of Varying Sizes"
 msgstr "Нарисуйте прямоугольники разных размеров"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:32
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:68
-#, fuzzy
 msgid "The drawn shape has too few points. Did you call move_forward() less than 4 times?"
 msgstr "Нарисованная фигура имеет слишком мало точек. Вы вызвали функцию move_forward() менее 4 раз?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:34
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:64
-#, fuzzy
 msgid "The drawn shape has too many points. Did you call move_forward() more than 4 times?"
 msgstr "Нарисованная фигура имеет слишком много точек. Вы вызывали функцию move_forward() более 4 раз?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:37
-#, fuzzy
 msgid "The length and height are inverted. Did you swap the length and height function arguments?"
 msgstr "Длина и высота перепутаны. Вы поменяли местами аргументы длины и высоты?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:39
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:31
-#, fuzzy
 msgid "The drawn shapes don't have the expected length and height. Did you forget to use the length and height parameter?"
 msgstr "Нарисованные фигуры не имеют ожидаемой длины и высоты. Вы забыли использовать параметры длины и высоты?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:14
-#, fuzzy
 msgid "Turtle Ends Facing Towards The Right"
 msgstr "Черепаха заканчивает движение, обратившись вправо"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:15
-#, fuzzy
 msgid "Turtle Starts Each Square Facing Towards The Right"
 msgstr "Черепаха начинает каждый квадрат, обратившись вправо"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:16
-#, fuzzy
 msgid "Draw Squares Of Varying Sizes"
 msgstr "Нарисуйте квадраты разного размера"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:35
-#, fuzzy
 msgid "The turtle should turn four times to draw a square so that it always starts drawing the squares in the same direction. Did you call turn_right() four times?"
 msgstr "Черепаха должна повернуть четыре раза, чтобы нарисовать квадрат, при этом всегда начиная рисовать квадраты в одном и том же направлении. Вы вызвали функцию turn_right() четыре раза?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:48
-#, fuzzy
 msgid "The turtle should be facing towards the right to draw squares in the same direction every time. Did you call turn_right(90) four times in your function?"
 msgstr "Черепаха должна быть повернута вправо, чтобы каждый раз рисовать квадраты в одном и том же направлении. Вы четыре раза вызвали turn_right(90) в своей функции?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:72
-#, fuzzy
 msgid "The shape is not a square or not turned in the expected direction. Did you use 90 degree angles when calling turn_right()?"
 msgstr "Фигура не является квадратом или повернута не в ожидаемом направлении. Вы использовали углы 90 градусов при вызове turn_right()?"
 
