@@ -1202,14 +1202,12 @@ msgid "An open source project by GDQuest.com"
 msgstr "Проект с открытым исходным кодом [url=https://www.gdquest.com/]GDQuest.com[/url]"
 
 #: course/lesson-1-what-code-is-like/first_practice/TestsWhatCodeIsLike.gd:5
-#, fuzzy
 msgid "Run The Code"
 msgstr "Запустить код"
 
 #: course/lesson-1-what-code-is-like/first_practice/TestsWhatCodeIsLike.gd:5
-#, fuzzy
 msgid "Press the Run button to run the code"
-msgstr "Нажмите кнопку «Запустить», чтобы запустить код"
+msgstr "Нажмите кнопку «Выполнить», чтобы запустить код"
 
 #: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:16
 #, fuzzy
@@ -1808,12 +1806,10 @@ msgid "Trying to select a cell that doesn't contain a unit: %s."
 msgstr "Попытка выбрать клетку, в которой нет юнита: %s."
 
 #: course/lesson-2-your-first-error/first-error/TestsFixError.gd:4
-#, fuzzy
 msgid "Remove Errors"
 msgstr "Устраните ошибки"
 
 #: course/lesson-2-your-first-error/first-error/TestsFixError.gd:10
-#, fuzzy
 msgid "There's still a comment in your code. You need to remove the comment sign (#)."
 msgstr "В вашем коде остался комментарий. Необходимо удалить знак комментария (#)."
 
@@ -2274,135 +2270,111 @@ msgid "The value of 'decimal_number' does not match its type hint (float). Chang
 msgstr "Значение «decimal_number» не соответствует указанию типа (float). Замените значение после «=» на десятичное число с точкой, например: 3.14"
 
 #: course/lesson-3-standing-on-shoulders-of-giants/make-upright/TestsMakeRobotUpright.gd:6
-#, fuzzy
 msgid "Character Is Upright"
 msgstr "Персонаж стоит прямо"
 
 #: course/lesson-3-standing-on-shoulders-of-giants/make-upright/TestsMakeRobotUpright.gd:12
-#, fuzzy
 msgid "The robot is turned counter-clockwise! Did you turn it less than 0.5 radians?"
 msgstr "Робот повернут против часовой стрелки! Вы повернули его менее чем на 0,5 радиана?"
 
 #: course/lesson-3-standing-on-shoulders-of-giants/make-upright/TestsMakeRobotUpright.gd:14
-#, fuzzy
 msgid "The robot is turned too far clockwise! Did you turn it more than 0.5 radians?"
 msgstr "Робот повернут слишком сильно по часовой стрелке! Вы повернули его более чем на 0,5 радиана?"
 
 #: course/lesson-3-standing-on-shoulders-of-giants/make-visible/TestsMakeCharacterVisible.gd:5
-#, fuzzy
 msgid "Character Is Visible"
 msgstr "Персонаж виден"
 
 #: course/lesson-3-standing-on-shoulders-of-giants/make-visible/TestsMakeCharacterVisible.gd:11
-#, fuzzy
 msgid "The character is still invisible! Did you call the show() function?"
 msgstr "Персонаж по-прежнему невидим! Вы вызвали функцию show()?"
 
 #: course/lesson-4-drawing-a-rectangle/drawing_bigger_rectangle/TestsDrawingBiggerRectangle.gd:11
-#, fuzzy
 msgid "Draw Rectangle Of 220 By 260"
 msgstr "Нарисуйте прямоугольник размером 220 на 260"
 
 #: course/lesson-4-drawing-a-rectangle/drawing_bigger_rectangle/TestsDrawingBiggerRectangle.gd:16
 #: course/lesson-4-drawing-a-rectangle/drawing_rectangle/TestsDrawingRectangle.gd:16
 #: course/lesson-4-drawing-a-rectangle/turning_right/TestsTurningRight.gd:16
-#, fuzzy
 msgid "Nothing drawn. Did you call move_forward()?"
 msgstr "Ничего не нарисовано. Вы вызвали функцию move_forward()?"
 
 #: course/lesson-4-drawing-a-rectangle/drawing_bigger_rectangle/TestsDrawingBiggerRectangle.gd:19
-#, fuzzy
 msgid "The drawn shape is not a rectangle with a width of 220 and a length of 260."
 msgstr "Нарисованная фигура не является прямоугольником шириной 220 и длиной 260."
 
 #: course/lesson-4-drawing-a-rectangle/drawing_rectangle/TestsDrawingRectangle.gd:11
-#, fuzzy
 msgid "Draw Rectangle Of 200 By 120"
 msgstr "Нарисуйте прямоугольник размером 200 на 120"
 
 #: course/lesson-4-drawing-a-rectangle/drawing_rectangle/TestsDrawingRectangle.gd:19
-#, fuzzy
 msgid "The drawn shape is not a rectangle with a width of 200 and a length of 120."
 msgstr "Нарисованная фигура не является прямоугольником шириной 200 и длиной 120."
 
 #: course/lesson-4-drawing-a-rectangle/turning_right/TestsTurningRight.gd:11
-#, fuzzy
 msgid "Draw Corner Of 200 By 200"
 msgstr "Нарисуйте угол размером 200 на 200"
 
 #: course/lesson-4-drawing-a-rectangle/turning_right/TestsTurningRight.gd:19
-#, fuzzy
 msgid "The drawn shape is not a corner connected by two lines of length 200."
-msgstr "Нарисованная фигура не представляет собой угол, соединенный двумя отрезками длиной 200."
+msgstr "Нарисованная фигура не является углом, образованным двумя отрезками длиной 200."
 
 #: course/lesson-5-your-first-function/TestsDrawingSquare.gd:11
-#, fuzzy
 msgid "Draw Square Of 200 Pixels"
 msgstr "Нарисуйте квадрат размером 200 пикселей"
 
 #: course/lesson-5-your-first-function/TestsDrawingSquare.gd:18
-#, fuzzy
 msgid "Nothing drawn. Did you not call move_forward()?"
 msgstr "Ничего не нарисовано. Вы не вызвали функцию move_forward()?"
 
 #: course/lesson-5-your-first-function/TestsDrawingSquare.gd:28
-#, fuzzy
 msgid "The drawn shape is not a square of length 200 pixels."
 msgstr "Нарисованная фигура не является квадратом со стороной 200 пикселей."
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:19
-#, fuzzy
 msgid "Draw Three Squares Of 200 Pixels"
 msgstr "Нарисуйте три квадрата размером 200 пикселей"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:26
 msgid "Reuse The draw_square() Function"
-msgstr ""
+msgstr "Повторно используйте функцию draw_square()."
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:34
 msgid "You need to use the predefined draw_square() function inside draw_three_squares() in this exercise. This avoids duplicating the turtle instructions by hand."
-msgstr ""
+msgstr "В этом упражнении вам нужно вызвать уже определённую функцию draw_square() внутри функции draw_three_squares(). Так вам не придётся вручную повторять команды черепашки."
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:39
-#, fuzzy
 msgid "You need to define a function named draw_three_squares()."
-msgstr "Вам нужно нарисовать три квадрата."
+msgstr "Вам необходимо определить функцию с именем draw_three_squares()."
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:57
-#, fuzzy
 msgid "Nothing drawn. Did you not call draw_square()?"
 msgstr "Ничего не нарисовано. Вы не вызвали функцию draw_square()?"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:60
-#, fuzzy
 msgid "You only drew one square. You need to draw three."
 msgstr "Вы нарисовали только один квадрат. Нужно нарисовать три."
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:62
-#, fuzzy
 msgid "You need to draw three squares."
 msgstr "Вам нужно нарисовать три квадрата."
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:65
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:67
-#, fuzzy
 msgid "You drew more than three squares. You need to draw only three!"
 msgstr "Вы нарисовали больше трёх квадратов. Нужно нарисовать только три!"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:73
-#, fuzzy
 msgid "Shape3D number %s has too few corners! Did you change the draw_square() function?"
 msgstr "У фигуры Shape3D с номером %s слишком мало углов! Вы изменили функцию draw_square()?"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:80
-#, fuzzy
 msgid "Shape3D number %s has too many corners! Did you change the draw_square() function?"
 msgstr "Фигура Shape3D с номером %s имеет слишком много углов! Вы изменили функцию draw_square()?"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:87
-#, fuzzy
 msgid "Shape3D number %s is not a square of length 200 pixels. Did you change the draw_square() function?"
-msgstr "Фигура3D номер %s не является квадратом со стороной 200 пикселей. Вы изменили функцию draw_square()?"
+msgstr "Фигура Shape3D с номером %s не является квадратом со стороной 200 пикселей. Вы изменили функцию draw_square()?"
 
 #: course/lesson-5-your-first-function/TestsDrawingThreeSquares.gd:99
 msgid "The squares should not overlap. Did you move the turtle between drawing each square?"
@@ -2686,7 +2658,7 @@ msgstr "У вас есть цикл while, который выполняется
 
 #: ui/UIPractice.gd:426
 msgid "You typed \"%s\"; did you mean \"%s\"?"
-msgstr ""
+msgstr "Вы ввели «%s». Возможно, вы имели в виду «%s»?"
 
 #: ui/UIPractice.gd:443
 msgid "Running Your Code..."
