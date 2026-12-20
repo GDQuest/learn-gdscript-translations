@@ -4414,9 +4414,8 @@ msgstr "Существует более безопасный и простой �
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-18-for-loops/lesson.bbcode:12
-#, fuzzy
 msgid "Unlike [code]while[/code] loops, [code]for[/code] loops don't run forever, so you're much less likely to get infinite loop bugs in your game. [b]We recommend using [glossary term=\"for loops\"]for loops[/glossary] instead of while loops because of this[/b]."
-msgstr "В отличие от циклов [code]while[/code], циклы [code]for[/code] не выполняются бесконечно, поэтому вероятность ошибок, связанных с бесконечными циклами, значительно ниже. [b]Мы рекомендуем использовать циклы for вместо while именно по этой причине[/b]."
+msgstr "В отличие от циклов [code]while[/code], циклы [code]for[/code] не выполняются бесконечно, поэтому вероятность ошибок, связанных с бесконечными циклами, значительно ниже. [b]Мы рекомендуем использовать [glossary term=\"for loops\"]циклы for[/glossary] вместо while именно по этой причине[/b]."
 
 #: course/lesson-18-for-loops/lesson.bbcode:13
 msgid "In this example, I changed the code above to use a [code]for[/code] loop instead. The loop below will change the [code]cell[/code] three times."
@@ -4500,9 +4499,8 @@ msgid "In both examples, we print the value of the temporary variable we created
 msgstr "В обоих примерах мы печатаем значение созданной нами временной переменной: [code]number[/code] в первом примере и [code]element[/code] во втором."
 
 #: course/lesson-18-for-loops/lesson.bbcode:56
-#, fuzzy
 msgid "As Godot moves through the loop, it assigns each value of the array to that variable. First, it sets the variable to [code]3[/code], then to [code]5[/code], and finally, to [code]7[/code]."
-msgstr "По мере прохождения цикла Godot присваивает каждое значение массива этой переменной. Сначала он присваивает переменной значение [code]0[/code], затем значение [code]1[/code] и, наконец, значение [code]2[/code]."
+msgstr "По мере прохождения цикла Godot присваивает каждое значение массива этой переменной. Сначала он присваивает переменной значение [code]3[/code], затем значение [code]5[/code] и, наконец, значение [code]7[/code]."
 
 #: course/lesson-18-for-loops/lesson.bbcode:57
 msgid "We can break down the instructions the loop runs. You can see how a loop is a shortcut to code that otherwise gets very long."
@@ -4527,11 +4525,11 @@ msgstr "Если мы используем цикл [code]for[/code] вмест�
 
 #: course/lesson-18-for-loops/lesson.bbcode:73
 msgid "With the [code]for[/code] loop, we check the board's width first. Then we move the robot that many times. This is simpler than checking if the robot reached the end of the board over and over."
-msgstr "С помощью цикла [code]for[/code] мы сначала проверяем ширину доски, а затем перемещаем робота именно столько раз. Это проще, чем многократно проверять, достиг ли робот конца доски."
+msgstr "С помощью цикла [code]for[/code] мы сначала проверяем ширину игрового поля, а затем перемещаем робота именно столько раз. Это проще, чем многократно проверять, достиг ли робот конца игрового поля."
 
 #: course/lesson-18-for-loops/lesson.bbcode:74
 msgid "The function still works the same way, assuming the robot starts at [code]cell.x = 0[/code] each time (the left edge of the board). The [code]while[/code] loop would work no matter where the robot starts. You can run it below."
-msgstr "Функция продолжает работать по-прежнему, предполагая, что робот каждый раз стартует с [code]cell.x = 0[/code] (левый край доски). Цикл [code] while[/code] будет работать независимо от того, где запускается робот. Вы можете запустить его ниже."
+msgstr "Функция продолжает работать по-прежнему, предполагая, что робот каждый раз стартует с [code]cell.x = 0[/code] (левый край игрового поля). Цикл [code]while[/code] будет работать независимо от того, где запускается робот. Вы можете запустить его ниже."
 
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "In the practices, we'll use [code]for[/code] loops in different ways to get you used to using them."
@@ -4540,72 +4538,67 @@ msgstr "В упражнениях мы будем использовать ци�
 #. TRANSLATORS: Practice title
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "Using a for loop to move to the end of the board"
-msgstr "Использование цикла for для перемещения к концу доски"
+msgstr "Использование цикла for для перемещения к концу игрового поля"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "Once again, the robot has decided to stand at the top of the board."
-msgstr "Робот снова решил остановиться в верхней части доски."
+msgstr "Робот снова решил остановиться в верхней части игрового поля."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "[b]Your task is to complete the [code]move_to_bottom()[/code] function to move the robot down to the bottom row.[/b]"
-msgstr "В этот раз используйте цикл [code]for[/code] в функции [code]move_to_bottom()[/code], чтобы переместить робота в нижнюю часть доски."
+msgstr "[b]Ваша задача — доработать функцию [code]move_to_bottom()[/code], чтобы переместить робота в нижнюю строку игрового поля.[/b]"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "We store the robot's position on the board in a variable named [code]cell[/code]."
-msgstr "Обратите внимание, что мы выполняем на одну итерацию цикла меньше, чем ширина доски, так как робот уже находится в первой ячейке и отсчёт тайлов начинается с [code]0[/code]."
+msgstr "Мы храним положение робота на игровом поле в переменной [code]cell[/code]."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "The board size is stored in a variable named [code]board_size[/code], which holds a [code]Vector2[/code] value."
-msgstr "Размер доски хранится в переменной [code]board_size[/code], которая содержит значение [code]Vector2[/code]."
+msgstr "Размер игрового поля хранится в переменной [code]board_size[/code], которая содержит значение [code]Vector2[/code]."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "To move the robot, change [code]cell[/code] one step at a time. If you add [code]Vector2(0, 1)[/code] to [code]cell[/code], the robot will move down one row."
-msgstr ""
+msgstr "Чтобы перемещать робота, изменяйте [code]cell[/code] по одному шагу за раз. Если прибавить [code]Vector2(0, 1)[/code] к [code]cell[/code], робот переместится на одну строку вниз."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "Use a [code]for[/code] loop and the `[code]board_size[/code]` variable to make the function work for any board size."
-msgstr "Используйте цикл [code]while[/code], чтобы перемещать робота на один шаг за раз, так чтобы функция работала для досок любого размера."
+msgstr "Используйте цикл [code]for[/code] и переменную [code]board_size[/code], чтобы функция работала с игровым полем любого размера."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "To check your code, I will call the [code]move_to_bottom()[/code] function. After calling it, [code]cell.y[/code] should be equal to [code]board_size.y - 1[/code]. This is the bottom row of the board."
-msgstr ""
+msgstr "Для проверки вашего кода я вызову функцию [code]move_to_bottom()[/code]. После её вызова [code]cell.y[/code] должно быть равно [code]board_size.y - 1[/code]. Это номер нижней строки игрового поля."
 
 #. TRANSLATORS: Practice description
 #: course/lesson-18-for-loops/lesson.bbcode:77
-#, fuzzy
 msgid "Use a for loop to move the robot from the top of the board to the bottom."
-msgstr "Используйте цикл for для перемещения нашего робота из верхней части доски в нижнюю."
+msgstr "Используйте цикл for для перемещения нашего робота из верхней части игрового поля в нижнюю."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "The robot starts on row [code]0[/code] and has to get to the last row. Because rows are counted from [code]0[/code], the last row is [code]board_size.y - 1[/code]."
-msgstr ""
+msgstr "Робот начинает движение со строки [code]0[/code] и должен добраться до последней строки. Поскольку строки нумеруются с [code]0[/code], номер последней строки — [code]board_size.y - 1[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "[code]cell[/code] is a [code]Vector2[/code]. To move the robot down one row, add [code]Vector2(0, 1)[/code] to [code]cell[/code] (or add 1 to [code]cell.y[/code])."
-msgstr ""
+msgstr "[code]cell[/code] — это значение типа [code]Vector2[/code]. Чтобы переместить робота на одну строку вниз, прибавьте [code]Vector2(0, 1)[/code] к [code]cell[/code] (или прибавьте 1 к [code]cell.y[/code])."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "The robot starts on row [code]0[/code], so it needs to move [code]board_size.y - 1[/code] steps to reach the last row. Call [code]range(board_size.y - 1)[/code] to create an array with that many numbers to loop over."
-msgstr ""
+msgstr "Робот начинает движение со строки [code]0[/code], поэтому до последней строки ему нужно пройти [code]board_size.y - 1[/code] шагов. Вызовите [code]range(board_size.y - 1)[/code], чтобы создать массив с таким количеством чисел для перебора в цикле."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:77
 msgid "Use [code]for number in range(board_size.y - 1):[/code] and add [code]Vector2(0, 1)[/code] to [code]cell[/code] inside the loop. The loop variable [code]number[/code] is only a counter here, so we don't need to use it."
-msgstr ""
+msgstr "Используйте [code]for number in range(board_size.y - 1):[/code] и прибавляйте [code]Vector2(0, 1)[/code] к [code]cell[/code] внутри цикла. Переменная цикла [code]number[/code] здесь служит только счётчиком, поэтому использовать её не нужно."
 
 #. TRANSLATORS: Practice title
 #: course/lesson-18-for-loops/lesson.bbcode:111
@@ -4639,7 +4632,6 @@ msgstr "В прошлом нам пришлось копировать код, �
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-18-for-loops/lesson.bbcode:111
-#, fuzzy
 msgid "Use the line [code]for number in range(3):[/code]"
 msgstr "Используйте строку [code]for number in range(3):[/code]"
 
