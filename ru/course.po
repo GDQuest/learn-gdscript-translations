@@ -4874,9 +4874,8 @@ msgstr "Для каждого элемента в массиве, цикл [code
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:18
-#, fuzzy
 msgid "Inside the loop, you can access the [code]number[/code] variable, which changes on each [i][glossary term=\"iteration\"]iteration[/glossary][/i]."
-msgstr "Внутри цикла вы имеете доступ к переменной [code]number[/code], значение которой меняется на каждой [i][glossary term='итерация'][/i]."
+msgstr "Внутри цикла вы имеете доступ к переменной [code]number[/code], значение которой меняется на каждой [i][glossary term=\"iteration\"]итерации[/glossary][/i]."
 
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:19
 msgid "The code works regardless of the array or where you store it. Often, you will store arrays in variables for easy access."
@@ -4940,22 +4939,20 @@ msgstr "Тот же принцип использовался при выбор�
 
 #. TRANSLATORS: Note title
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:55
-#, fuzzy
 msgid "How do you know to name the variable cell?"
-msgstr "Как получить доступ ко вложенным переменным?"
+msgstr "Почему переменная цикла называется cell?"
 
 #. TRANSLATORS: Note content
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:56
 msgid "The variable [code]cell[/code] defined right after the [code]for[/code] keyword is the name of the loop's [b]cursor[/b] variable. In each loop iteration, Godot assigns a value from the path to this variable."
-msgstr ""
+msgstr "Переменная [code]cell[/code], объявленная сразу после ключевого слова [code]for[/code], — это [b]переменная цикла[/b] (итератор). На каждой итерации Godot присваивает ей очередное значение из пути."
 
 #. TRANSLATORS: Note content
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:57
 msgid "The variable name [code]cell[/code] is arbitrary; you could call it [code]coordinate[/code] or [code]point[/code] if you wanted. This code does the same thing as the code above, but with a different variable name:"
-msgstr ""
+msgstr "Имя переменной [code]cell[/code] произвольно. При желании её можно назвать [code]coordinate[/code] или [code]point[/code]. Этот код выполняет то же самое, что и приведённый выше, но использует другое имя переменной:"
 
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:69
-#, fuzzy
 msgid "For each coordinate in an array named [code]selected_units[/code], we check if there is a unit in that cell. If so, we select it."
 msgstr "Для каждой координаты в массиве с именем [code]selected_units[/code] мы проверяем, есть ли юнит в этой ячейке. Если да, то выбираем его."
 
@@ -4988,7 +4985,6 @@ msgid "We'll revisit those two features again in the following lessons."
 msgstr "Мы ещё встретимся с этими особенностями в последующих уроках."
 
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:92
-#, fuzzy
 msgid "The beauty of loops is that they work regardless of the size of your arrays."
 msgstr "Циклы прекрасны тем, что они работают независимо от размера ваших массивов."
 
@@ -5031,15 +5027,13 @@ msgstr "Алгоритм поиска пути нашего ИИ предост�
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:92
-#, fuzzy
 msgid "You should start with a for loop that iterates over every cell in [code]robot_path[/code]."
 msgstr "Начните с цикла for, который проходит по каждой ячейке массива [code]robot_path[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:92
-#, fuzzy
 msgid "You need to pass the cell position to the robot's [code]move_to()[/code] function in the loop."
-msgstr "Вам нужно передать позицию клетки в функцию [code]move_to()[/code] робота внутри цикла."
+msgstr "Вам нужно передать позицию ячейки в функцию [code]move_to()[/code] робота внутри цикла."
 
 #. TRANSLATORS: Practice title
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:123
@@ -5078,19 +5072,16 @@ msgstr "Рисующая черепаха возвращается. Не бой�
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:123
-#, fuzzy
 msgid "Each value in the [code]rectangle_sizes[/code] array is a [code]Vector2[/code]. You'll need to access its [code]x[/code] and [code]y[/code] sub-components to draw rectangles."
 msgstr "Каждое значение в массиве [code]rectangle_sizes[/code] представляет собой [code]Vector2[/code]. Вам понадобится получить доступ к его подкомпонентам [code]x[/code] и [code]y[/code], чтобы нарисовать прямоугольники."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:123
-#, fuzzy
 msgid "In the loop, you first need to call [code]draw_rectangle()[/code], and then [code]jump()[/code]. Otherwise, at least two rectangles will overlap."
 msgstr "В цикле сначала нужно вызвать [code]draw_rectangle()[/code], а затем [code]jump()[/code]. В противном случае как минимум два прямоугольника будут пересекаться."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-20-looping-over-arrays/lesson.bbcode:123
-#, fuzzy
 msgid "The arguments when calling [code]jump()[/code] can just be large enough to space out the rectangles. For example, [code]jump(300, 0)[/code]"
 msgstr "Аргументы при вызове [code]jump()[/code] могут быть достаточно большими, чтобы распределить прямоугольники по пространству. Например, [code]jump(300, 0)[/code]"
 
