@@ -5752,7 +5752,6 @@ msgstr "При использовании отрицательных индек�
 
 #. TRANSLATORS: Quiz explanation
 #: course/lesson-24-access-array-indices/lesson.bbcode:41
-#, fuzzy
 msgid "It can be a little confusing as it seems to work differently from positive indices. However, it's because there's no difference between index [code]0[/code] and [code]-0[/code]: they both point to the first item in the array."
 msgstr "Это может немного запутать, ведь всё выглядит так, будто отрицательные и положительные индексы работают по-разному. На самом же деле, они работают одинаково, просто между индексами [code]0[/code] и [code]-0[/code] нет разницы: они оба указывают на первый элемент массива."
 
@@ -5785,9 +5784,8 @@ msgstr "[b]Проверка количества элементов в масс�
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-24-access-array-indices/lesson.bbcode:60
-#, fuzzy
 msgid "Arrays come with a [glossary term=\"member function\"]member function[/glossary] named [code]size()[/code]. You can call it on the array anytime to know its [i]current[/i] size."
-msgstr "Массивы имеют [glossary term='member function']внутреннюю функцию[/glossary] [code]size()[/code]. Вы можете вызвать её в любое время, чтобы узнать [i]текущий[/i] размер массива."
+msgstr "У массивов есть [glossary term=\"member function\"]метод[/glossary] [code]size()[/code]. Вы можете вызвать его в любое время, чтобы узнать [i]текущий[/i] размер массива."
 
 #: course/lesson-24-access-array-indices/lesson.bbcode:63
 msgid "The maximum index you can access in an array is [code]array.size() - 1[/code]: it's the last item in the array."
@@ -5814,7 +5812,6 @@ msgstr "Игрок знает, что где-то в его инвентаре �
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
-#, fuzzy
 msgid "Your task is to find the sword and the shield in the array using their index, then call [code]use_item()[/code] on each of them so the player can equip those items."
 msgstr "Ваша задача — найти один меч и один щит в массиве, используя их индекс, а затем вызвать [code]use_item()[/code] для каждого из них, чтобы игрок мог экипировать эти предметы."
 
@@ -5826,7 +5823,7 @@ msgstr "Справа вы можете увидеть инвентарь, а т�
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
 msgid "The [code]inventory[/code] array in the code contains the same items in the same order as on the right."
-msgstr ""
+msgstr "Массив [code]inventory[/code] в коде содержит те же предметы в том же порядке, что и на изображении справа."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
@@ -5840,13 +5837,11 @@ msgstr "Найдите нужные предметы в инвентаре иг�
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
-#, fuzzy
 msgid "Use the function [code]use_item(inventory[index])[/code], where [code]index[/code] is the position of an item in the [code]inventory[/code] array"
 msgstr "Используйте функцию [code]use_item(inventory[index])[/code], где [code]index[/code] — это позиция элемента в массиве [code]inventory[/code]"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
-#, fuzzy
 msgid "Use [code]square brackets[/code] to access specific array indices"
 msgstr "Используйте [code]квадратные скобки[/code] для доступа к конкретным индексам массива"
 
@@ -5883,11 +5878,10 @@ msgstr "Несколько частей железной дороги распо
 #. TRANSLATORS: Practice hint
 #: course/lesson-24-access-array-indices/lesson.bbcode:99
 msgid "The syntax to access an item by index in an array uses square brackets with a number in between right after the array name. For example, write [code]tracks[-1][/code] to access the [i]last[/i] element in the array."
-msgstr ""
+msgstr "Чтобы обратиться к элементу массива по индексу, сразу после имени массива укажите число в квадратных скобках. Например, напишите [code]tracks[-1][/code], чтобы получить [i]последний[/i] элемент массива."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-24-access-array-indices/lesson.bbcode:99
-#, fuzzy
 msgid "To align the second chunk, call [code]align(tracks[-3])[/code]. You need to call the same function another two times with the other chunks."
 msgstr "Чтобы выровнять второй фрагмент, вызовите функцию [code]align(tracks[-3])[/code]. Вам нужно вызвать эту же функцию ещё два раза для остальных фрагментов."
 
