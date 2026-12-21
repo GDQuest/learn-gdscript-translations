@@ -1210,7 +1210,6 @@ msgid "Press the Run button to run the code"
 msgstr "Нажмите кнопку «Выполнить», чтобы запустить код"
 
 #: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:16
-#, fuzzy
 msgid "Character Is Moving In A Circle Clockwise"
 msgstr "Персонаж движется по кругу по часовой стрелке"
 
@@ -1229,7 +1228,6 @@ msgstr "Вы использовали move_local_x(), чтобы объект д
 #: course/lesson-10-the-game-loop/rotating-and-moving/TestsRotatingAndMoving.gd:26
 #: course/lesson-10-the-game-loop/rotating-sprite/TestsRotating.gd:30
 #: course/lesson-10-the-game-loop/rotating-sprite/TestsRotating.gd:33
-#, fuzzy
 msgid "The robot is turning in the wrong direction!"
 msgstr "Робот поворачивает не в ту сторону!"
 
@@ -1238,7 +1236,6 @@ msgid "The character didn't move as expected."
 msgstr "Персонаж двигался не так, как ожидалось."
 
 #: course/lesson-10-the-game-loop/rotating-sprite/TestsRotating.gd:10
-#, fuzzy
 msgid "Character Is Rotating Clockwise"
 msgstr "Персонаж вращается по часовой стрелке"
 
@@ -1247,177 +1244,144 @@ msgid "Moving In A Circle"
 msgstr "Движение по кругу"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:21
-#, fuzzy
 msgid "Movement Is Time Dependent"
 msgstr "Движение зависит от времени"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:22
-#, fuzzy
 msgid "Movement Speed Is Correct"
 msgstr "Скорость движения верна"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:47
-#, fuzzy
 msgid "You need to use delta in your code. Multiplying by delta makes the movement time-dependent."
 msgstr "В коде необходимо использовать величину delta. Умножение на delta делает движение зависимым от времени."
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:48
-#, fuzzy
 msgid "Both rotate() and move_local_x() need to multiply their value by delta, like this: rotate(2 * delta) and move_local_x(100 * delta)."
 msgstr "Как rotate(), так и move_local_x() должны умножать свои значения на delta, например: rotate(2 * delta) и move_local_x(100 * delta)."
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:55
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:24
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:41
-#, fuzzy
 msgid "The _process function is missing; did you remove it?"
 msgstr "Отсутствует функция _process; вы её удалили?"
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:69
-#, fuzzy
 msgid "It looks like you stored values in variables before passing them to the functions."
 msgstr "Похоже, вы сохранили значения в переменных перед тем, как передать их в функции."
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:70
-#, fuzzy
 msgid "That works in GDScript, but we cannot check the values automatically here."
 msgstr "Это работает в GDScript, но здесь мы не можем автоматически проверять значения."
 
 #: course/lesson-11-time-delta/rotating-and-moving-delta/TestsRotatingMovingDelta.gd:71
-#, fuzzy
 msgid "Please write the values directly inside the function calls, like this: rotate(2 * delta) and move_local_x(100 * delta)."
 msgstr "Пожалуйста, указывайте значения непосредственно внутри вызовов функций, например: rotate(2 * delta) и move_local_x(100 * delta)."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:7
-#, fuzzy
 msgid "Rotating Character Is Time Dependent"
 msgstr "Вращение персонажа зависит от времени"
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:14
-#, fuzzy
 msgid "Rotation Speed Is 2 Radians Per Second"
 msgstr "Скорость вращения составляет 2 радиана в секунду"
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:33
-#, fuzzy
 msgid "You need to use delta in the rotate() call. Delta is what makes the rotation time-dependent. Try rotate(2 * delta)."
 msgstr "В вызове rotate() необходимо использовать параметр delta. Параметр delta определяет зависимость вращения от времени. Попробуйте rotate(2 * delta)."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:44
-#, fuzzy
 msgid "It looks like you stored the value in a variable before using it."
 msgstr "Похоже, вы сохранили значение в переменной до того, как начали его использовать."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:45
-#, fuzzy
 msgid "That's valid, but we can't check the value automatically."
 msgstr "Это допустимо, но мы не можем автоматически проверить значение."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:46
-#, fuzzy
 msgid "Please write it directly in the function call: rotate(2 * delta)."
-msgstr "Пожалуйста, введите её непосредственно в вызове функции: rotate(2 * delta)."
+msgstr "Пожалуйста, укажите значение непосредственно в вызове функции: rotate(2 * delta)."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:49
-#, fuzzy
 msgid "It looks like delta is not being multiplied."
 msgstr "Похоже, что delta не умножается."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:50
-#, fuzzy
 msgid "You need to use the * sign to multiply the speed by delta inside the parentheses, like this: rotate(2 * delta)."
 msgstr "Вам нужно использовать знак * для умножения скорости на delta внутри скобок, например: rotate(2 * delta)."
 
 #: course/lesson-11-time-delta/rotating-using-delta/TestsRotatingDelta.gd:60
-#, fuzzy
 msgid "The rotation speed is not right. The robot should rotate 2 radians per second. Make sure the call looks like this: rotate(2 * delta)."
 msgstr "Скорость вращения указана неверно. Робот должен вращаться со скоростью 2 радиана в секунду. Убедитесь, что вызов выглядит следующим образом: rotate(2 * delta)."
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:17
-#, fuzzy
 msgid "Angular Speed Variable Is Script Wide"
-msgstr "Переменная «angular_speed» действует в рамках всего скрипта"
+msgstr "Переменная angular_speed доступна во всём скрипте"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:18
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:18
-#, fuzzy
 msgid "Angular Speed Has Value Of 4"
-msgstr "Угловая скорость имеет значение 4"
+msgstr "Переменная angular_speed равна 4"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:19
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:19
-#, fuzzy
 msgid "Angular Speed Is Used In Process Function"
 msgstr "Переменная angular_speed используется в функции _process"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:24
-#, fuzzy
 msgid "The angular_speed isn't script-wide. Did you define it outside of the function?"
 msgstr "Переменная angular_speed не действует в масштабе всего скрипта. Вы определили её вне функции?"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:30
-#, fuzzy
 msgid "The angular speed variable doesn't exist or isn't script-wide. Make it script-wide first."
-msgstr "Переменная angular_speed не существует или не является глобальной для всего скрипта. Сначала сделайте её глобальной для всего скрипта."
+msgstr "Переменная angular_speed не существует или недоступна во всём скрипте. Сначала сделайте её доступной во всём скрипте."
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:34
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:36
-#, fuzzy
 msgid "Angular speed variable's value is %s; It should be 4."
-msgstr "Значение переменной угловой скорости равно %s; оно должно быть равно 4."
+msgstr "Значение переменной angular_speed равно %s. Оно должно быть равно 4."
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:40
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:42
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:59
-#, fuzzy
 msgid "The '_process(delta)' function is missing; did you remove it?"
 msgstr "Отсутствует функция '_process(delta)'; вы её удалили?"
 
 #: course/lesson-12-using-variables/clarify/TestClarifyCode.gd:51
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:51
-#, fuzzy
 msgid "The rotate() call must multiply angular_speed by delta (e.g. rotate(angular_speed * delta))."
 msgstr "В вызове rotate() необходимо умножить angular_speed на delta (например, rotate(angular_speed * delta))."
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:17
-#, fuzzy
 msgid "Has Angular Speed Variable"
-msgstr "Имеется переменная угловой скорости"
+msgstr "Имеется переменная angular_speed"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:20
-#, fuzzy
 msgid "Each Function Uses The Same Variable"
 msgstr "Каждая функция использует одну и ту же переменную"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:21
-#, fuzzy
 msgid "Angular Speed Is Used In Setter Function"
 msgstr "Переменная angular_speed используется в функции-сеттере"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:26
-#, fuzzy
 msgid "The angular_speed variable doesn't exist. Did you define it with the var keyword?"
 msgstr "Переменная angular_speed не существует. Вы определили её с помощью ключевого слова var?"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:32
-#, fuzzy
 msgid "The angular speed variable doesn't exist, can't test if it has a value of 4."
 msgstr "Переменная angular_speed отсутствует, невозможно проверить, имеет ли она значение 4."
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:63
-#, fuzzy
 msgid "It looks like you declared angular_speed more than once. It should only be defined once."
-msgstr "Похоже, вы объявили `angular_speed` более одного раза. Её следует объявить только один раз."
+msgstr "Похоже, вы объявили angular_speed более одного раза. Её следует объявить только один раз."
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:70
-#, fuzzy
 msgid "The 'set_angular_speed(new_angular_speed)' function is missing; did you remove it?"
 msgstr "Отсутствует функция «set_angular_speed(new_angular_speed)»; вы её удалили?"
 
 #: course/lesson-12-using-variables/fixing_error/TestFixingError.gd:78
-#, fuzzy
 msgid "The set_angular_speed() function doesn't seem to use the angular_speed variable."
-msgstr "Похоже, что функция `set_angular_speed()` не использует переменную `angular_speed`."
+msgstr "Похоже, что функция set_angular_speed() не использует переменную angular_speed."
 
 #: course/lesson-12-using-variables/visuals/ErrorAccess.gd:10
 msgid "The identifier \"angular_speed\" isn't declared in the current scope (at line 6)."
@@ -1432,167 +1396,136 @@ msgid "Make sure you define the [code]angular_speed[/code] variable in the [code
 msgstr "Убедитесь, что вы определили переменную [code]angular_speed[/code] в функции [code]set_angular_speed()[/code], или определили ее вне функций, чтобы она была доступна для всего сценария."
 
 #: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:13
-#, fuzzy
 msgid "Health Does Not Go Above 80"
-msgstr "Здоровье не превышает 80"
+msgstr "Значение health не превышает 80"
 
 #: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:14
-#, fuzzy
 msgid "Health Limit Is Not Too Low"
-msgstr "Предел здоровья не слишком низкий"
+msgstr "Предел значения health не слишком низкий"
 
 #: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:15
 #: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:15
-#, fuzzy
 msgid "Health Takes Different Values"
-msgstr "Здоровье принимает разные значения"
+msgstr "Переменная health принимает разные значения"
 
 #: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:20
-#, fuzzy
 msgid "The health goes above 80 when we heal the character a lot. Did you set the health to 80 when that happens?"
-msgstr "Здоровье превышает 80, когда мы сильно лечим персонажа. Вы установили значение здоровья равным 80 в этом случае?"
+msgstr "Значение health превышает 80, когда мы восстанавливаем персонажу большое количество здоровья. Вы установили health равным 80 в этом случае?"
 
 #: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:26
-#, fuzzy
 msgid "The health limit is too low when we heal the character. Did you set the correct limit?"
-msgstr "Предел здоровья слишком низкий при восстановлении здоровья персонажа. Вы установили правильный предел?"
+msgstr "Предел значения health слишком низкий при восстановлении здоровья персонажа. Вы установили правильный предел?"
 
 #: course/lesson-13-conditions/limiting_health/TestLimitingHealth.gd:35
-#, fuzzy
 msgid ""
 "When healing the character twice by 40 points, the health should go up to 60, then 80. Instead, we got %s.\n"
 "Are you using the amount parameter?"
 msgstr ""
-"При двукратном восстановлении здоровья персонажа на 40 единиц здоровье должно увеличиваться до 60, а затем до 80. Вместо этого мы получили %s.\n"
+"При двукратном восстановлении здоровья персонажа на 40 единиц значение health должно увеличиваться до 60, а затем до 80. Вместо этого мы получили %s.\n"
 "Используете ли вы параметр amount?"
 
 #: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:13
-#, fuzzy
 msgid "Health Reaches Zero"
-msgstr "Здоровье достигло нуля"
+msgstr "Значение health достигает нуля"
 
 #: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:14
-#, fuzzy
 msgid "Health Does Not Go Below Zero"
-msgstr "Здоровье не опускается ниже нуля"
+msgstr "Значение health не опускается ниже нуля"
 
 #: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:20
-#, fuzzy
 msgid "The health stays above 0 when we damage the character a lot. Did you set the health to 0 when that happens?"
-msgstr "Здоровье остаётся выше 0, когда мы наносим персонажу большой урон. Вы установили здоровье равным 0 в этом случае?"
+msgstr "Значение health остаётся выше 0, когда мы наносим персонажу большой урон. Вы установили health равным 0 в этом случае?"
 
 #: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:26
-#, fuzzy
 msgid "The health becomes negative if we deal 400 damage to the character. Did you set it to 0?"
-msgstr "Здоровье становится отрицательным, если мы наносим персонажу 400 единиц урона. Вы установили его значение равным 0?"
+msgstr "Значение health становится отрицательным, если мы наносим персонажу 400 единиц урона. Вы установили его равным 0?"
 
 #: course/lesson-13-conditions/prevent_zero_health/TestPreventZeroHealth.gd:32
-#, fuzzy
 msgid ""
 "When damaging the character three times by 10 points, the health should go down to 10, then 0. Instead, we got %s.\n"
 "Are you using the amount parameter?"
 msgstr ""
-"При нанесении персонажу трёх уронов по 10 единиц здоровье должно снизиться до 10, а затем до 0. Вместо этого мы получили %s.\n"
+"При нанесении персонажу урона три раза по 10 единиц значение health должно снизиться до 10, а затем до 0. Вместо этого мы получили %s.\n"
 "Используете ли вы параметр amount?"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:5
-#, fuzzy
 msgid "Statement 1 Is True"
 msgstr "Утверждение 1 верно"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:6
-#, fuzzy
 msgid "Statement 2 Is True"
 msgstr "Утверждение 2 верно"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:7
-#, fuzzy
 msgid "Statement 3 Is True"
 msgstr "Утверждение 3 верно"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:8
-#, fuzzy
 msgid "Statement 4 Is True"
 msgstr "Утверждение 4 верно"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:23
-#, fuzzy
 msgid "The first comparison is not correct. Did you use the right comparison?"
 msgstr "Первое сравнение некорректно. Вы использовали правильное сравнение?"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:39
-#, fuzzy
 msgid "The second comparison is not correct. Did you use the right comparison?"
 msgstr "Второе сравнение неверно. Вы использовали правильное сравнение?"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:55
-#, fuzzy
 msgid "The third comparison is not correct. Did you use the right comparison?"
 msgstr "Третье сравнение неверно. Вы использовали правильное сравнение?"
 
 #: course/lesson-13-conditions/using_conditions/TestUsingConditions.gd:71
-#, fuzzy
 msgid "The fourth comparison is not correct. Did you use the right comparison?"
 msgstr "Четвёртое сравнение неверно. Вы использовали правильное сравнение?"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:11
-#, fuzzy
 msgid "Addition Is Used To Increase Level"
 msgstr "Для повышения уровня используется сложение"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:12
-#, fuzzy
 msgid "Multiplication Is Used To Increase Max Health"
 msgstr "Для увеличения максимального здоровья используется умножение"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:13
-#, fuzzy
 msgid "Level Is The Correct Value"
-msgstr "Уровень соответствует правильному значению"
+msgstr "Значение переменной level верно"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:14
-#, fuzzy
 msgid "Max Health Is The Correct Value"
-msgstr "Максимальное здоровье имеет правильное значение"
+msgstr "Значение переменной max_health верно"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:28
-#, fuzzy
 msgid "It looks like level isn't increasing every level. Did you add 1 to it?"
 msgstr "Похоже, level не увеличивается с каждым уровнем. Вы прибавили к нему 1?"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:46
-#, fuzzy
 msgid "It looks like max_health isn't increasing exponentially. Did you multiply it by a value greater than 1?"
 msgstr "Похоже, что max_health не увеличивается экспоненциально. Вы умножили его на значение, большее 1?"
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:54
-#, fuzzy
 msgid "Level variable's value is %s; It should be 3 after levelling up twice."
-msgstr "Значение переменной `level` равно %s; после двух повышений уровня оно должно быть равно 3."
+msgstr "Значение переменной level равно %s; после двух повышений уровня оно должно быть равно 3."
 
 #: course/lesson-14-multiplying/increase_max_health/TestHealthIncreased.gd:61
-#, fuzzy
 msgid "Max health variable's value is %s; It should be 121 after levelling up twice."
-msgstr "Значение переменной максимального здоровья равно %s; после двух повышений уровня оно должно быть равно 121."
+msgstr "Значение переменной max_health равно %s; после двух повышений уровня оно должно быть равно 121."
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:28
-#, fuzzy
 msgid "Multiplication Is Used To Reduce Damage Amount"
 msgstr "Умножение используется для уменьшения величины урона"
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:29
-#, fuzzy
 msgid "Damage Amount Is Correct Value"
 msgstr "Величина урона верна"
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:36
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:29
-#, fuzzy
 msgid "It looks like the take_damage function is missing; did you remove it?"
 msgstr "Похоже, отсутствует функция `take_damage`; вы её удалили?"
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:108
-#, fuzzy
 msgid "It looks like amount isn't reduced by a percentage. Did you multiply it by a value less than 1?"
 msgstr "Похоже, величина amount не уменьшается на определенный процент. Вы умножили её на значение, меньшее 1?"
 
@@ -1601,7 +1534,6 @@ msgid "The character did not take half damage despite being level 3. Did you mul
 msgstr "Персонаж не получил половину урона, несмотря на то что находится на 3-м уровне. Вы умножили значение на 0.5, чтобы уменьшить его?"
 
 #: course/lesson-14-multiplying/reducing_damage/TestReducingDamage.gd:118
-#, fuzzy
 msgid "The character appears not to be taking full damage when their level is below 3. Did you use a condition to limit damage reduction to when the level is greater or equal to 3?"
 msgstr "Похоже, персонаж не получает полного урона, когда его уровень ниже 3. Вы использовали условие, ограничивающее уменьшение урона случаями, когда уровень не меньше 3?"
 
@@ -1618,131 +1550,114 @@ msgid "The Scale Is Correct After Gaining Multiple Levels"
 msgstr "Шкала Корректируется После Получения Нескольких Уровней"
 
 #: course/lesson-16-2d-vectors/increase_scale/TestScaleIncreased.gd:35
-#, fuzzy
 msgid "It looks like the scale isn't increasing by some vector. Did you add a vector to scale?"
-msgstr "Похоже, масштаб не увеличивается на некоторый вектор. Вы добавили вектор для масштабирования?"
+msgstr "Похоже, значение scale не увеличивается на вектор. Вы прибавили вектор к scale?"
 
 #: course/lesson-16-2d-vectors/increase_scale/TestScaleIncreased.gd:45
-#, fuzzy
 msgid "scale's value is %s; It should be (1.4, 1.4) after levelling up 2 times."
 msgstr "Значение scale равно %s; после 2 повышений уровня оно должно быть (1.4, 1.4)."
 
 #: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:11
-#, fuzzy
 msgid "Use Vector 2 To Reset Robot"
 msgstr "Используйте Vector2 для сброса настроек робота"
 
 #: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:12
-#, fuzzy
 msgid "Robot Scale Is Reset"
 msgstr "Масштаб робота сброшен"
 
 #: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:13
-#, fuzzy
 msgid "Robot Position Is Reset"
 msgstr "Положение робота сброшено"
 
 #: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:72
-#, fuzzy
 msgid "It looks like scale or position isn't reset using a Vector2 (directly or via a Vector2 variable)."
-msgstr "Похоже, масштаб или положение не сбрасываются с помощью Vector2 (напрямую или через переменную Vector2)."
+msgstr "Похоже, scale или position не сбрасываются с помощью Vector2 (напрямую или через переменную типа Vector2)."
 
 #: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:79
-#, fuzzy
 msgid "scale's value is %s; It should be (1.0, 1.0) after resetting."
 msgstr "Значение scale равно %s; после сброса оно должно быть (1.0, 1.0)."
 
 #: course/lesson-16-2d-vectors/resetting_robot/TestRobotReset.gd:86
-#, fuzzy
 msgid "position's value is %s; It should be (0.0, 0.0) after resetting."
 msgstr "Значение position равно %s; после сброса оно должно быть (0.0, 0.0)."
 
 #: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:13
 #: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:13
-#, fuzzy
 msgid "Robot Moves To Bottom Row"
-msgstr "Робот добирается до нижней части доски"
+msgstr "Робот перемещается к нижней строке игрового поля"
 
 #: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:15
 msgid "Use a While Loop to Move"
-msgstr "Используйте цикл «While» для движения"
+msgstr "Используйте цикл while для перемещения робота."
 
 #: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:23
 msgid "The robot stopped above the bottom row. The cell.y member variable should be equal to board_size.y - 1 (the last row in the board)."
-msgstr "Персонаж не получил половину урона, несмотря на то что находится на 3-м уровне. Вы умножили значение на 0,5, чтобы уменьшить его?"
+msgstr "Робот остановился выше последней строки игрового поля. Свойство cell.y должно быть равно board_size.y - 1 (номер последней строки игрового поля)."
 
 #: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:26
 msgid "The robot moved below the bottom row. The cell.y member variable should be equal to board_size.y - 1 (the last row in the board)."
-msgstr ""
+msgstr "Робот переместился ниже последней строки игрового поля. Свойство cell.y должно быть равно board_size.y - 1 (номер последней строки игрового поля)."
 
 #: course/lesson-17-while-loops/while_move/TestPracticeBoardWhile.gd:40
 msgid "Your while loop needs to contain the code that moves the robot."
-msgstr ""
+msgstr "Цикл while должен содержать код, перемещающий робота."
 
 #: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:15
-#, fuzzy
 msgid "Use a For Loop to Move"
-msgstr "Используйте цикл «For»"
+msgstr "Используйте цикл for для перемещения робота."
 
 #: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:23
 msgid "The robot stopped above the bottom row. Its cell.y should be equal to board_size.y - 1."
-msgstr ""
+msgstr "Робот остановился выше последней строки игрового поля. Значение cell.y должно быть равно board_size.y - 1."
 
 #: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:26
 msgid "The robot moved below the bottom row. Its cell.y should be equal to board_size.y - 1."
-msgstr ""
+msgstr "Робот переместился ниже последней строки игрового поля. Значение cell.y должно быть равно board_size.y - 1."
 
 #: course/lesson-18-for-loops/for_move/TestPracticeBoardFor.gd:40
 msgid "Your for loop needs to contain the code that moves the robot."
-msgstr ""
+msgstr "Цикл for должен содержать код, перемещающий робота."
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:40
 msgid "Use a For Loop to Draw Rectangles"
-msgstr ""
+msgstr "Нарисуйте прямоугольники с помощью цикла for"
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:41
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:40
-#, fuzzy
 msgid "Draw Three Squares"
 msgstr "Нарисуйте три квадрата"
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:43
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:41
-#, fuzzy
 msgid "Squares Are All 100 By 100"
 msgstr "Все квадраты имеют размер 100 на 100"
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:46
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:43
-#, fuzzy
 msgid "Shapes Are 100 Pixels Apart"
 msgstr "Фигуры расположены на расстоянии 100 пикселей друг от друга"
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:62
 msgid "Your for loop needs to contain the code to draw the rectangles."
-msgstr ""
+msgstr "Цикл for должен содержать код для рисования прямоугольников."
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:67
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:48
-#, fuzzy
 msgid "You drew %s squares but you need to draw 3."
 msgstr "Вы нарисовали %s квадратов, но нужно нарисовать 3."
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:81
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:56
-#, fuzzy
 msgid "Shape3D number %s is not a square of size 100 by 100."
 msgstr "Фигура Shape3D с номером %s не является квадратом размером 100 на 100."
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:88
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:74
-#, fuzzy
 msgid "There are fewer than 3 shapes, we can't test if shapes are 100 pixels apart."
 msgstr "Фигур меньше 3, поэтому мы не можем проверить, находятся ли они на расстоянии 100 пикселей друг от друга."
 
 #: course/lesson-18-for-loops/for_rectangles/ForTestsDrawingRectangles.gd:96
 #: course/lesson-7-member-variables/draw_rectangles_at_positions/TestsDrawingRectangles.gd:81
-#, fuzzy
 msgid "Shapes are not separated by 100 pixels on the X axis."
 msgstr "Фигуры не разделены расстоянием в 100 пикселей по оси X."
 
@@ -1751,59 +1666,48 @@ msgid "Path contains values that are not Vector2"
 msgstr "Путь содержит значения, которые не являются Vector2"
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:25
-#, fuzzy
 msgid "Path Is Contiguous"
 msgstr "Траектория является непрерывной"
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:26
-#, fuzzy
 msgid "Turtle Reaches The Robot"
 msgstr "Черепаха добирается до робота"
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:27
-#, fuzzy
 msgid "Path Does Not Hit Obstacles"
 msgstr "Траектория не сталкивается с препятствиями"
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:32
-#, fuzzy
 msgid "No points found in variable turtle_path. Did you write Vector2 coordinates in the variable's array?"
-msgstr "В переменной `turtle_path` не найдено ни одной точки. Вы записали координаты `Vector2` в массив этой переменной?"
+msgstr "В переменной turtle_path не найдено ни одной точки. Вы записали координаты Vector2 в массив этой переменной?"
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:37
-#, fuzzy
 msgid "We found at least two points that are not next to one another. Did you forget some coordinates, or did you try to move the turtle diagonally?"
 msgstr "Мы обнаружили как минимум две точки, которые не находятся рядом друг с другом. Вы забыли указать какие-то координаты или пытались переместить черепашку по диагонали?"
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:46
-#, fuzzy
 msgid "The last point should be at the robot's coordinates, %s, but it is %s instead."
 msgstr "Последняя точка должна находиться в координатах робота, %s, но вместо этого она находится в точке %s."
 
 #: course/lesson-19-creating-arrays/moving-turtle/TestMovingTurtle.gd:55
-#, fuzzy
 msgid "The turtle hit a rock at coordinates %s. You need to change its path."
 msgstr "Черепаха наткнулась на камень в координатах %s. Вам нужно изменить её траекторию."
 
 #: course/lesson-19-creating-arrays/selecting-units/TestSelectingUnits.gd:13
-#, fuzzy
 msgid "All Units Are Selected"
-msgstr "Выбраны все объекты"
+msgstr "Выбраны все юниты"
 
 #: course/lesson-19-creating-arrays/selecting-units/TestSelectingUnits.gd:14
-#, fuzzy
 msgid "Only Units Are Selected"
 msgstr "Выбраны только юниты"
 
 #: course/lesson-19-creating-arrays/selecting-units/TestSelectingUnits.gd:20
-#, fuzzy
 msgid "Unit in cell %s not selected."
 msgstr "Юнит в ячейке %s не выбран."
 
 #: course/lesson-19-creating-arrays/selecting-units/TestSelectingUnits.gd:27
-#, fuzzy
 msgid "Trying to select a cell that doesn't contain a unit: %s."
-msgstr "Попытка выбрать клетку, в которой нет юнита: %s."
+msgstr "Попытка выбрать ячейку, в которой нет юнита: %s."
 
 #: course/lesson-2-your-first-error/first-error/TestsFixError.gd:4
 msgid "Remove Errors"
@@ -1814,57 +1718,46 @@ msgid "There's still a comment in your code. You need to remove the comment sign
 msgstr "В вашем коде остался комментарий. Необходимо удалить знак комментария (#)."
 
 #: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:41
-#, fuzzy
 msgid "Rectangles Have The Correct Size"
 msgstr "Прямоугольники имеют правильный размер"
 
 #: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:42
-#, fuzzy
 msgid "Rectangles Do Not Overlap"
 msgstr "Прямоугольники не пересекаются"
 
 #: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:47
-#, fuzzy
 msgid "We expected 4 polygons, but you drew %s instead."
 msgstr "Мы ожидали 4 многоугольника, но вы нарисовали %s."
 
 #: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:51
-#, fuzzy
 msgid "At least one of the rectangles does not have the expected size."
 msgstr "По крайней мере один из прямоугольников не имеет ожидаемого размера."
 
 #: course/lesson-20-looping-over-arrays/drawing-in-loops/TestsDrawingInLoops.gd:62
-#, fuzzy
 msgid "At least two drawn shape intersect. Did you pass arguments big enough to the jump() function?"
-msgstr "По крайней мере две нарисованные фигуры пересекаются. Вы передали в функцию `jump()` аргументы достаточного размера?"
+msgstr "По крайней мере две нарисованные фигуры пересекаются. Вы передали в функцию jump() аргументы достаточного размера?"
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:18
-#, fuzzy
 msgid "Robot Moves Along Blue Path"
 msgstr "Робот движется по синей траектории"
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:20
-#, fuzzy
 msgid "Code Uses Move To"
 msgstr "В коде используется move_to()"
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:25
-#, fuzzy
 msgid "The robot's path changed. Did you change the robot_path array?"
 msgstr "Траектория робота изменилась. Вы изменили массив robot_path?"
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:28
-#, fuzzy
 msgid "The robot didn't move at all. Did you call robot.move_to()?"
 msgstr "Робот вообще не двинулся с места. Вы вызвали функцию robot.move_to()?"
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:33
-#, fuzzy
 msgid "The robot moved fewer times than it should have. Did you use a loop and move once for each point in the robot_path array?"
 msgstr "Робот совершил меньше шагов, чем должен был. Использовали ли вы цикл и выполняли ли движение один раз для каждой точки в массиве robot_path?"
 
 #: course/lesson-20-looping-over-arrays/robot-path/TestRobotPath.gd:45
-#, fuzzy
 msgid "The robot's movement path doesn't match the robot_path array. They should be the same."
 msgstr "Траектория движения робота не совпадает с массивом robot_path. Они должны быть одинаковыми."
 
@@ -1873,103 +1766,83 @@ msgid "Did you use a for loop to call robot.move_to() with each cell in robot_pa
 msgstr "Использовали ли вы цикл for для вызова robot.move_to() с каждой ячейкой в robot_path?"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:12
-#, fuzzy
 msgid "Use For Loop"
-msgstr "Используйте цикл «For»"
+msgstr "Используйте цикл for"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:13
-#, fuzzy
 msgid "Robot Combo Is Correct"
 msgstr "Комбинация действий робота верна"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:20
-#, fuzzy
 msgid "The run function is missing; did you remove it?"
 msgstr "Отсутствует функция run; вы её удалили?"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:23
-#, fuzzy
 msgid "Your code has no for loop. You need to use a for loop to complete this practice, even if there are other solutions!"
-msgstr "В вашем коде отсутствует цикл «for». Для выполнения этого упражнения необходимо использовать цикл «for», даже если существуют другие решения!"
+msgstr "В вашем коде отсутствует цикл for. Для выполнения этого упражнения необходимо использовать цикл for, даже если существуют другие решения!"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:34
-#, fuzzy
 msgid "Your code does not play any animations. Did you remember to call play_animation() in your for loop?"
 msgstr "Ваш код не воспроизводит никаких анимаций. Не забыли ли вы вызвать play_animation() в цикле for?"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:48
-#, fuzzy
 msgid "It seems you're passing the entire array of combos instead of a single animation name at a time."
 msgstr "Похоже, вы передаёте весь массив комбинаций, а не по одному имени анимации за раз."
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:63
-#, fuzzy
 msgid "Your code does not use the iterator. Did you remember to call play_animation(%s) in your for loop?"
 msgstr "В вашем коде не используется итератор. Не забыли ли вы вызвать play_animation(%s) в цикле for?"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:85
-#, fuzzy
 msgid "The combo isn't correct. Did you use the right actions in the right order?"
 msgstr "Комбинация действий неверна. Вы использовали правильные действия в правильном порядке?"
 
 #: course/lesson-21-strings/string_error/TestsStringError.gd:17
-#, fuzzy
 msgid "Robot Name Is A String"
 msgstr "Имя робота представляет собой строку"
 
 #: course/lesson-21-strings/string_error/TestsStringError.gd:22
-#, fuzzy
 msgid "The robot_name variable doesn't exist."
 msgstr "Переменная robot_name не существует."
 
 #: course/lesson-21-strings/string_error/TestsStringError.gd:26
-#, fuzzy
 msgid "The robot_name variable is set to 0. Did you change its value?"
 msgstr "Переменная robot_name имеет значение 0. Вы изменили её значение?"
 
 #: course/lesson-21-strings/string_error/TestsStringError.gd:28
-#, fuzzy
 msgid "The robot_name isn't a string. Did you add quotes around the value?"
 msgstr "robot_name не является строкой. Вы заключили значение в кавычки?"
 
 #: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:16
-#, fuzzy
 msgid "Function Maps Cell To World Coordinates"
-msgstr "Функция преобразует координаты ячейки в координаты мира"
+msgstr "Функция преобразует координаты ячейки в мировые координаты"
 
 #: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:21
-#, fuzzy
 msgid "Function convert_to_world_coordinates() does not exist. Did you make a typo or not define it?"
 msgstr "Функция convert_to_world_coordinates() не существует. Вы допустили опечатку или не определили её?"
 
 #: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:24
-#, fuzzy
 msgid "We didn't find any \"return\" keyword in your code. Did you forget to return the value from the convert_to_world_coordinates() function?"
 msgstr "Мы не нашли в вашем коде ключевого слова «return». Не забыли ли вы вернуть значение из функции convert_to_world_coordinates()?"
 
 #: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:30
-#, fuzzy
 msgid "When converting cell %s to world coordinates, we got %s, but we expected %s."
-msgstr "При преобразовании координат ячейки %s в координаты мировой системы мы получили %s, но ожидали %s."
+msgstr "При преобразовании координат ячейки %s в мировые координаты мы получили %s, но ожидали %s."
 
 #: course/lesson-22-functions-return-values/visuals/grid_demo/GridDemo.gd:35
 #: course/lesson-22-functions-return-values/visuals/grid_demo/GridDemo.gd:65
-#, fuzzy
 msgid "Hover over a cell to see its pixel position"
 msgstr "Наведите курсор на ячейку, чтобы увидеть её координаты в пикселях"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:13
-#, fuzzy
 msgid "Used Pop Front"
-msgstr "Использована функция Pop Front"
+msgstr "Использована функция pop_front()"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:14
-#, fuzzy
 msgid "Used Append"
-msgstr "Использована операция Append"
+msgstr "Использована функция append()"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:15
-#, fuzzy
 msgid "Completed Orders Contain All Elements"
 msgstr "Выполненные заказы содержат все элементы"
 
@@ -1978,294 +1851,240 @@ msgid "Starting Data Unchanged"
 msgstr "Исходные данные не изменились"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:21
-#, fuzzy
 msgid "We found no call to the pop_front() function. Did you forget to call it?"
 msgstr "Мы не обнаружили вызова функции pop_front(). Вы не забыли её вызвать?"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:27
-#, fuzzy
 msgid "We found no call to the append() function. Did you forget to call it?"
 msgstr "Мы не обнаружили вызова функции append(). Вы не забыли её вызвать?"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:35
-#, fuzzy
 msgid "The completed_orders array is empty. Are you sure you appended the elements?"
 msgstr "Массив completed_orders пуст. Вы уверены, что добавили элементы?"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:39
-#, fuzzy
 msgid "We expected %s, but got %s instead"
-msgstr "мы ожидали %s, но вместо этого получили %s"
+msgstr "Мы ожидали %s, но вместо этого получили %s"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:48
 msgid "It looks like you removed %s from waiting_orders."
 msgstr "Похоже, вы удалили %s из waiting_orders."
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:11
-#, fuzzy
 msgid "Used Pop Back"
-msgstr "Использован Pop Back"
+msgstr "Использована функция pop_back()"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:12
-#, fuzzy
 msgid "Used While Loop"
 msgstr "Использован цикл while"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:13
-#, fuzzy
 msgid "Crates Array Is Empty"
-msgstr "Массив ящиков пуст"
+msgstr "Массив crates пуст"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:30
-#, fuzzy
 msgid "We found no call to the pop_back() function. Did you forget to call it?"
 msgstr "Мы не обнаружили вызова функции pop_back(). Вы не забыли её вызвать?"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:36
-#, fuzzy
 msgid "You didn't use the while keyword"
 msgstr "Вы не использовали ключевое слово while"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:44
-#, fuzzy
 msgid "The crate array is not empty"
-msgstr "Массив crate не пуст"
+msgstr "Массив crates не пуст"
 
 #: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:27
-#, fuzzy
 msgid "First Track Is Well Positioned"
 msgstr "Первая дорожка расположена правильно"
 
 #: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:28
-#, fuzzy
 msgid "Third Track Is Well Positioned"
 msgstr "Третья дорожка расположена правильно"
 
 #: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:29
-#, fuzzy
 msgid "Fourth Track Is Well Positioned"
-msgstr "Первая дорожка расположена правильно"
+msgstr "Четвёртая дорожка расположена правильно"
 
 #: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:30
-#, fuzzy
 msgid "All Other Tracks Are Aligned To Grid"
-msgstr "Все остальные трассы выровнены по сетке"
+msgstr "Все остальные дорожки выровнены по сетке"
 
 #: course/lesson-24-access-array-indices/find-crystals/TestFindCrystals.gd:15
-#, fuzzy
 msgid "Correct Items Have Been Picked"
 msgstr "Выбраны правильные предметы"
 
 #: course/lesson-24-access-array-indices/find-crystals/TestFindCrystals.gd:16
-#, fuzzy
 msgid "Picked Correct Item Amount"
 msgstr "Выбрано правильное количество предметов"
 
 #: course/lesson-25-creating-dictionaries/adding-items/TestAddingItems.gd:16
-#, fuzzy
 msgid "Add Item Function Works As Intended"
-msgstr "Функция добавления предмета работает как положено"
+msgstr "Функция add_item() работает как положено"
 
 #: course/lesson-25-creating-dictionaries/adding-items/TestAddingItems.gd:17
-#, fuzzy
 msgid "Add Item Function Uses Addition"
-msgstr "Функция добавления предмета использует сложение"
+msgstr "Функция add_item() использует сложение"
 
 #: course/lesson-25-creating-dictionaries/adding-items/TestAddingItems.gd:30
-#, fuzzy
 msgid "The amount of items isn't correct. Does each key have the correct value?"
 msgstr "Количество предметов неверное. У каждого ключа правильное значение?"
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:17
-#, fuzzy
 msgid "Inventory Has Correct Keys"
 msgstr "В инвентаре есть нужные ключи"
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:18
-#, fuzzy
 msgid "Inventory Has Correct Values"
 msgstr "Значения в инвентаре верны"
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:26
-#, fuzzy
 msgid "The amount of items is not as expected. The inventory should have %s items but your inventory has %s."
 msgstr "Количество предметов не соответствует ожидаемому. В инвентаре должно быть %s предметов, но в вашем инвентаре их %s."
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:29
-#, fuzzy
 msgid "Are you missing any items?"
 msgstr "Не хватает ли каких-либо предметов?"
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:36
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:54
-#, fuzzy
 msgid "The inventory doesn't contain all the required items. Make sure you have '%s' as keys in your inventory dictionary."
-msgstr "В инвентаре отсутствуют все необходимые предметы. Убедитесь, что в словаре инвентаря в качестве ключей указаны «%s»."
+msgstr "В инвентаре не хватает необходимых предметов. Убедитесь, что в словаре inventory присутствуют ключи «%s»."
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:59
-#, fuzzy
 msgid "The values for one or more items aren't correct. You need %s healing hearts, %s gems, and %s sword."
 msgstr "Значения одного или нескольких предметов неверны. Вам нужно %s лечебных сердец, %s драгоценных камней и %s мечей."
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:11
-#, fuzzy
 msgid "All Items Are Displayed"
 msgstr "Все предметы отображаются"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:12
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:12
-#, fuzzy
 msgid "Code Uses A For Loop"
 msgstr "В коде используется цикл for"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:19
 msgid "The number of items displayed does not match the number of items in the inventory. Did you display each item exactly once?"
-msgstr ""
+msgstr "Количество отображённых предметов не совпадает с количеством предметов в инвентаре. Вы отобразили каждый предмет ровно один раз?"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:29
-#, fuzzy
 msgid "The displayed items do not match the inventory variable's content. Did you call the display_item() function for each item in the inventory?"
-msgstr "Отображаемые предметы не соответствуют содержимому переменной инвентаря. Вы вызвали функцию display_item() для каждого предмета в инвентаре?"
+msgstr "Отображаемые предметы не соответствуют содержимому переменной inventory. Вы вызвали функцию display_item() для каждого предмета в словаре inventory?"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:44
 msgid "Your code does not use a for loop to call display_item(). Please make sure you display each item inside the loop."
-msgstr ""
+msgstr "В вашем коде функция display_item() не вызывается в цикле for. Убедитесь, что вы отображаете каждый предмет внутри цикла."
 
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:11
-#, fuzzy
 msgid "All Units Are Displayed"
-msgstr "Отображаются все единицы"
+msgstr "Отображаются все юниты"
 
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:19
 msgid "The number of units displayed does not match the number of units in the units dictionary. Did you place each unit exactly once?"
-msgstr ""
+msgstr "Количество отображённых юнитов не совпадает с количеством юнитов в словаре units. Вы разместили каждый юнит ровно один раз?"
 
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:29
-#, fuzzy
 msgid "The displayed units do not match the units variable's content. Did you call the place_unit() function for each unit in the units dictionary?"
-msgstr "Отображаемые единицы измерения не совпадают с содержимым переменной units. Вы вызвали функцию place_unit() для каждой единицы в словаре units?"
+msgstr "Отображаемые юниты не совпадают с содержимым переменной units. Вы вызвали функцию place_unit() для каждого юнита в словаре units?"
 
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:43
 msgid "Your code does not use a for loop to call place_unit(). Please make sure you place each unit inside the loop."
-msgstr ""
+msgstr "В вашем коде функция place_unit() не вызывается в цикле for. Убедитесь, что вы размещаете каждый юнит внутри цикла."
 
 #: course/lesson-27-value-types/display-energy/TestDisplayingEnergy.gd:11
-#, fuzzy
 msgid "Displayed Energy Matches Energy Value"
-msgstr "Отображаемая энергия соответствует значению энергии"
+msgstr "Отображаемая энергия соответствует значению переменной energy"
 
 #: course/lesson-27-value-types/display-energy/TestDisplayingEnergy.gd:17
-#, fuzzy
 msgid "The energy variable is not an int anymore. Did you change the energy value?"
-msgstr "Переменная «energy» больше не является целым числом. Вы изменили значение «energy»?"
+msgstr "Переменная energy больше не является целым числом. Вы изменили значение energy?"
 
 #: course/lesson-27-value-types/display-energy/TestDisplayingEnergy.gd:21
-#, fuzzy
 msgid "The value of the energy variable does not match the displayed text. Did you call the str() function?"
 msgstr "Значение переменной energy не совпадает с отображаемым текстом. Вы вызвали функцию str()?"
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:13
-#, fuzzy
 msgid "Item Count Is Int"
 msgstr "Количество предметов — целое число"
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:14
-#, fuzzy
 msgid "Item Count Matches Player Input"
 msgstr "Количество предметов соответствует введённому игроком значению"
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:19
-#, fuzzy
 msgid "Item count is not of type int. Did you use the int() function to convert the player_input value?"
 msgstr "Тип переменной count не является int. Вы использовали функцию int() для преобразования значения player_input?"
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:27
-#, fuzzy
 msgid "Item count is not of type int. We can't compare it to the player_input value."
 msgstr "Тип переменной count не является int. Мы не можем сравнить её со значением player_input."
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:31
-#, fuzzy
 msgid "Player input is not of its original type anymore. Did you change its value?"
-msgstr "Ввод игрока больше не соответствует исходному типу. Вы изменили его значение?"
+msgstr "Переменная player_input больше не имеет исходного типа. Вы изменили её значение?"
 
 #: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:42
-#, fuzzy
 msgid "Vector Has Correct Hint"
-msgstr "Вектор содержит правильную подсказку"
+msgstr "Указание типа переменной vector верно"
 
 #: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:43
-#, fuzzy
 msgid "Text Has Correct Hint"
-msgstr "Текст содержит правильную подсказку"
+msgstr "Указание типа переменной text верно"
 
 #: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:44
-#, fuzzy
 msgid "Whole Number Has Correct Hint"
-msgstr "Целое число имеет правильную подсказку"
+msgstr "Указание типа переменной whole_number верно"
 
 #: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:45
-#, fuzzy
 msgid "Decimal Number Has Correct Hint"
-msgstr "Десятичное число имеет правильную подсказку"
+msgstr "Указание типа переменной decimal_number верно"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:80
-#, fuzzy
 msgid "Whole Number Has Correct Value"
-msgstr "Целое число имеет правильное значение"
+msgstr "Значение переменной whole_number верно"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:81
-#, fuzzy
 msgid "Text Has Correct Value"
-msgstr "Текст имеет правильное значение"
+msgstr "Значение переменной text верно"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:82
-#, fuzzy
 msgid "Vector Has Correct Value"
-msgstr "Вектор имеет правильное значение"
+msgstr "Значение переменной vector верно"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:83
-#, fuzzy
 msgid "Decimal Number Has Correct Value"
-msgstr "Десятичное число имеет правильное значение"
+msgstr "Значение переменной decimal_number верно"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:88
-#, fuzzy
 msgid "It looks like you changed the type hint of 'whole_number'. The type should stay 'int'. Only change the value after the '=' sign."
-msgstr "Похоже, вы изменили подсказку типа для 'whole_number'. Тип должен оставаться 'int'. Изменяйте только значение после знака '='."
+msgstr "Похоже, вы изменили указание типа для 'whole_number'. Тип должен оставаться 'int'. Изменяйте только значение после знака '='."
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:90
-#, fuzzy
 msgid "The value of 'whole_number' does not match its type hint (int). Change the value after '=' to a whole number with no decimal point, for example: 4"
-msgstr "Значение «whole_number» не соответствует указанию типа (int). Замените значение после «=» на целое число без десятичной запятой, например: 4"
+msgstr "Значение «whole_number» не соответствует указанию типа (int). Замените значение после «=» на целое число без десятичной точки, например: 4"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:96
-#, fuzzy
 msgid "It looks like you changed the type hint of 'text'. The type should stay 'String'. Only change the value after the '=' sign."
-msgstr "Похоже, вы изменили подсказку типа «text». Тип должен оставаться «String». Изменяйте только значение после знака «=»."
+msgstr "Похоже, вы изменили указание типа «text». Тип должен оставаться «String». Изменяйте только значение после знака «=»."
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:98
-#, fuzzy
 msgid "The value of 'text' does not match its type hint (String). Change the value after '=' to a text string surrounded by quotes, for example: \"Hello, world!\""
-msgstr "Значение «text» не соответствует указанию типа (String). Замените значение после «=» на текстовую строку, заключённую в кавычки, например: «Hello, world!»"
+msgstr "Значение «text» не соответствует указанию типа (String). Замените значение после «=» на текстовую строку, заключённую в кавычки, например: \"Hello, world!\""
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:104
-#, fuzzy
 msgid "It looks like you changed the type hint of 'vector'. The type should stay 'Vector2'. Only change the value after the '=' sign."
-msgstr "Похоже, вы изменили подсказку типа «vector». Тип должен оставаться «Vector2». Изменяйте только значение после знака «=»."
+msgstr "Похоже, вы изменили указание типа «vector». Тип должен оставаться «Vector2». Изменяйте только значение после знака «=»."
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:106
-#, fuzzy
 msgid "The value of 'vector' does not match its type hint (Vector2). Change the value after '=' to a Vector2, for example: Vector2(1, 1)"
-msgstr "Значение «vector» не соответствует указанию на тип (Vector2). Замените значение после «=» на Vector2, например: Vector2(1, 1)"
+msgstr "Значение «vector» не соответствует указанию типа (Vector2). Замените значение после «=» на Vector2, например: Vector2(1, 1)"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:112
-#, fuzzy
 msgid "It looks like you changed the type hint of 'decimal_number'. The type should stay 'float'. Only change the value after the '=' sign."
-msgstr "Похоже, вы изменили подсказку типа для «decimal_number». Тип должен оставаться «float». Изменяйте только значение после знака «=»."
+msgstr "Похоже, вы изменили указание типа для «decimal_number». Тип должен оставаться «float». Изменяйте только значение после знака «=»."
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:114
-#, fuzzy
 msgid "The value of 'decimal_number' does not match its type hint (float). Change the value after '=' to a decimal number with a decimal point, for example: 3.14"
 msgstr "Значение «decimal_number» не соответствует указанию типа (float). Замените значение после «=» на десятичное число с точкой, например: 3.14"
 
@@ -2381,7 +2200,6 @@ msgid "The squares should not overlap. Did you move the turtle between drawing e
 msgstr "Квадраты не должны перекрывать друг друга. Передвигали ли вы черепашку между рисованием каждого квадрата?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:14
-#, fuzzy
 msgid "Draw Corners Of Varying Lengths"
 msgstr "Нарисуйте углы разной длины"
 
@@ -2391,7 +2209,6 @@ msgstr "Нарисуйте углы разной длины"
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:21
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:41
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:56
-#, fuzzy
 msgid "The turtle did not draw anything. Make sure your function calls move_forward(length) to move the turtle."
 msgstr "Черепаха ничего не нарисовала. Убедитесь, что ваша функция вызывает move_forward(length) для перемещения черепахи."
 
@@ -2410,113 +2227,92 @@ msgstr "Черепаха нарисовала менее 2 фигур. Убед�
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:25
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:45
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:60
-#, fuzzy
 msgid "The turtle drew more than 2 shapes. Make sure your function only draws one shape."
-msgstr "Черепаха ничего не нарисовала. Убедитесь, что ваша функция вызывает move_forward(length) для перемещения черепахи."
+msgstr "Черепаха нарисовала больше двух фигур. Убедитесь, что ваша функция рисует только одну фигуру."
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:28
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:28
-#, fuzzy
 msgid "The drawn shape has too few points. Did you call move_forward() less than 2 times?"
 msgstr "Нарисованная фигура имеет слишком мало точек. Вы вызвали функцию move_forward() менее 2 раз?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:30
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:30
-#, fuzzy
 msgid "The drawn shape has too many points. Did you call move_forward() more than 2 times?"
 msgstr "Нарисованная фигура имеет слишком много точек. Вы вызвали функцию move_forward() более 2 раз?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners/TestsDrawingCorners.gd:32
-#, fuzzy
 msgid "The drawn shape doesn't have the expected size. Did you use the length parameter?"
 msgstr "Нарисованная фигура не имеет ожидаемого размера. Вы использовали параметр «length»?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:14
-#, fuzzy
 msgid "Draw Corners Of Varying Sizes And Angles"
-msgstr "Нарисуйте углы разного размера и под разными углами"
+msgstr "Нарисуйте углы разной величины с отрезками разной длины."
 
 #: course/lesson-6-multiple-function-parameters/drawing_corners_advanced/TestsDrawingCornersAdvanced.gd:32
-#, fuzzy
 msgid "The drawn corner doesn't match the expected corner. Are you not using the angle parameter in your code?"
-msgstr "Нарисованный угол не совпадает с ожидаемым. Вы не используете параметр угла в своём коде?"
+msgstr "Нарисованный угол не совпадает с ожидаемым. Вы не используете параметр «angle» в своём коде?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:18
-#, fuzzy
 msgid "Draw Rectangles Of Varying Sizes"
 msgstr "Нарисуйте прямоугольники разных размеров"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:32
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:68
-#, fuzzy
 msgid "The drawn shape has too few points. Did you call move_forward() less than 4 times?"
 msgstr "Нарисованная фигура имеет слишком мало точек. Вы вызвали функцию move_forward() менее 4 раз?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:34
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:64
-#, fuzzy
 msgid "The drawn shape has too many points. Did you call move_forward() more than 4 times?"
 msgstr "Нарисованная фигура имеет слишком много точек. Вы вызывали функцию move_forward() более 4 раз?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:37
-#, fuzzy
 msgid "The length and height are inverted. Did you swap the length and height function arguments?"
 msgstr "Длина и высота перепутаны. Вы поменяли местами аргументы длины и высоты?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_rectangles/TestsDrawingRectangles.gd:39
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:31
-#, fuzzy
 msgid "The drawn shapes don't have the expected length and height. Did you forget to use the length and height parameter?"
 msgstr "Нарисованные фигуры не имеют ожидаемой длины и высоты. Вы забыли использовать параметры длины и высоты?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:14
-#, fuzzy
 msgid "Turtle Ends Facing Towards The Right"
 msgstr "Черепаха заканчивает движение, обратившись вправо"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:15
-#, fuzzy
 msgid "Turtle Starts Each Square Facing Towards The Right"
 msgstr "Черепаха начинает каждый квадрат, обратившись вправо"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:16
-#, fuzzy
 msgid "Draw Squares Of Varying Sizes"
 msgstr "Нарисуйте квадраты разного размера"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:35
-#, fuzzy
 msgid "The turtle should turn four times to draw a square so that it always starts drawing the squares in the same direction. Did you call turn_right() four times?"
 msgstr "Черепаха должна повернуть четыре раза, чтобы нарисовать квадрат, при этом всегда начиная рисовать квадраты в одном и том же направлении. Вы вызвали функцию turn_right() четыре раза?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:48
-#, fuzzy
 msgid "The turtle should be facing towards the right to draw squares in the same direction every time. Did you call turn_right(90) four times in your function?"
 msgstr "Черепаха должна быть повернута вправо, чтобы каждый раз рисовать квадраты в одном и том же направлении. Вы четыре раза вызвали turn_right(90) в своей функции?"
 
 #: course/lesson-6-multiple-function-parameters/drawing_squares/TestsDrawingSquares.gd:72
-#, fuzzy
 msgid "The shape is not a square or not turned in the expected direction. Did you use 90 degree angles when calling turn_right()?"
 msgstr "Фигура не является квадратом или повернута не в ожидаемом направлении. Вы использовали углы 90 градусов при вызове turn_right()?"
 
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:11
-#, fuzzy
 msgid "Rectangle Starts At 120 By 100"
-msgstr "Прямоугольник начинается с координат 120 × 100"
+msgstr "Прямоугольник начинается в точке (120, 100)."
 
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:12
-#, fuzzy
 msgid "Rectangle Size Is 200 By 120"
 msgstr "Размер прямоугольника — 200 на 120"
 
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:17
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:29
-#, fuzzy
 msgid "We didn't find any drawn rectangles. Did you forget to call draw_rectangle()?"
 msgstr "Мы не обнаружили ни одного нарисованного прямоугольника. Вы забыли вызвать функцию draw_rectangle()?"
 
 #: course/lesson-7-member-variables/draw_rectangle_at_position/TestsDrawingRectangles.gd:23
-#, fuzzy
 msgid "The rectangle doesn't start at position (120, 100). Did you not set the position right?"
 msgstr "Прямоугольник не начинается в точке (120, 100). Может быть, вы неправильно задали координаты?"
 
@@ -2533,87 +2329,72 @@ msgid "The first square should be drawn at (100, 100). Instead, you drew it at %
 msgstr "Первый квадрат должен быть нарисован в точке (100, 100). Вместо этого вы нарисовали его в точке %s."
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:15
-#, fuzzy
 msgid "Has Health Variable"
-msgstr "Имеет переменную Health"
+msgstr "Имеет переменную health"
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:16
-#, fuzzy
 msgid "Health Has Value Of 100"
-msgstr "Здоровье равно 100"
+msgstr "Переменная health равна 100"
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:21
-#, fuzzy
 msgid "The health variable doesn't exist. Did you define it with the var keyword?"
 msgstr "Переменная health отсутствует. Вы определили её с помощью ключевого слова var?"
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:27
-#, fuzzy
 msgid "Health variable doesn't exist, can't test if it has a value of 100."
 msgstr "Переменной health не существует, поэтому невозможно проверить, имеет ли она значение 100."
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:31
-#, fuzzy
 msgid "Health's value is a text string. It should be a number. You need to remove quotes around the value."
-msgstr "Значение Health представляет собой текстовую строку. Оно должно быть числом. Вам нужно удалить кавычки вокруг этого значения."
+msgstr "Значение переменной health представляет собой текстовую строку. Оно должно быть числом. Вам нужно удалить кавычки вокруг этого значения."
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:33
-#, fuzzy
 msgid "Health's value should be a whole number. Instead it's a %s."
-msgstr "Значение Health должно быть целым числом. Вместо этого оно имеет тип %s."
+msgstr "Значение переменной health должно быть целым числом. Вместо этого оно имеет тип %s."
 
 #: course/lesson-8-defining-variables/define-health-variable/TestHasHealthVar.gd:36
-#, fuzzy
 msgid "Health variable's value is %s; It should be 100."
 msgstr "Значение переменной health равно %s; оно должно быть равно 100."
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:11
-#, fuzzy
 msgid "Robot Heals The Right Amount"
-msgstr "Робот исцеляет на нужное количество"
+msgstr "Робот восстанавливает нужное количество здоровья."
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:12
-#, fuzzy
 msgid "Heal Function Uses Addition"
-msgstr "Функция «Heal» использует сложение"
+msgstr "Функция «heal» использует сложение"
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:17
-#, fuzzy
 msgid "The robot's health decreased instead of increasing. Did you add the amount to health?"
-msgstr "Здоровье робота уменьшилось, а не увеличилось. Вы добавили это значение к здоровью?"
+msgstr "Значение переменной health у робота уменьшилось, а не увеличилось. Вы прибавили amount к health?"
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:20
-#, fuzzy
 msgid "The robot didn't heal as expected. It has %s, but it should have 100 health."
 msgstr "Робот не восстановил здоровье, как ожидалось. У него %s, а должно быть 100 единиц здоровья."
 
 #: course/lesson-9-adding-and-subtracting/healing/TestHealingRobot.gd:29
 msgid "It doesn't look like you're adding anything to health."
-msgstr "Не похоже, что вы что-то добавляете здоровью."
+msgstr "Похоже, вы ничего не прибавляете к health."
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:13
 msgid "Robot Takes The Right Amount Of Damage"
 msgstr "Робот получает нужное количество урона"
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:14
-#, fuzzy
 msgid "Subtract Amount From Health"
-msgstr "Вычесть количество из здоровья"
+msgstr "Вычесть amount из health"
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:19
-#, fuzzy
 msgid "The health goes above 100 when we damage the robot. Did you subract amount from health?"
-msgstr "Здоровье превышает 100, когда мы наносим урон роботу. Вы вычли amount из здоровья?"
+msgstr "Значение health превышает 100, когда мы наносим урон роботу. Вы вычли amount из health?"
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:22
-#, fuzzy
 msgid "The robot didn't take as much damage as expected. It has %s health, but it should have 50 health after taking damage."
 msgstr "Робот получил не столько урона, сколько ожидалось. У него %s единиц здоровья, но после получения урона у него должно быть 50 единиц здоровья."
 
 #: course/lesson-9-adding-and-subtracting/taking-damage/TestDamagingRobot.gd:51
-#, fuzzy
 msgid "It doesn't look like you're subtracting amount from health."
-msgstr "Похоже, вы не вычитаете amount из здоровья."
+msgstr "Похоже, вы не вычитаете amount из health."
 
 #: ui/UILesson.gd:306
 msgid "Learn More"
