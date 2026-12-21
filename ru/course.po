@@ -5196,13 +5196,11 @@ msgstr "Дайте роботу читабельное имя используя
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-21-strings/lesson.bbcode:52
-#, fuzzy
 msgid "Strings need to be wrapped in quotes like \"Robi\"."
-msgstr "Строки необходимо заключать в кавычки, например «Robi»."
+msgstr "Строки необходимо заключать в кавычки, например \"Robi\"."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-21-strings/lesson.bbcode:52
-#, fuzzy
 msgid "Replace the number 0 with your string (the robot's name)."
 msgstr "Замените число 0 на свою строку (имя робота)."
 
@@ -5223,21 +5221,20 @@ msgstr "Робот имеет несколько именованных аним
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-21-strings/lesson.bbcode:73
-#, fuzzy
 msgid ""
 "- [code]\"jab\"[/code] (makes the robot perform a quick punch)\n"
 "- [code]\"uppercut\"[/code] (the robot uses a powerful jumping punch)"
-msgstr "- [code]jab[/code] (робот делает быстрый удар рукой) - [code]uppercut[/code] (робот использует мощный удар рукой в прыжке)"
+msgstr ""
+"- [code]\"jab\"[/code] (робот делает быстрый удар рукой)\n"
+"- [code]\"uppercut\"[/code] (робот использует мощный удар рукой в прыжке)"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-21-strings/lesson.bbcode:73
-#, fuzzy
 msgid "I defined the [code]combo[/code] variable at the top of the script. Fill its array with three animation names: two jabs followed by one uppercut."
-msgstr "Я определил переменную [code]combo[/code] в начале скрипта. Заполните её массив тремя названиями анимаций: двумя ударами в корпус, за которыми следует один апперкот."
+msgstr "Я определил переменную [code]combo[/code] в начале скрипта. Заполните её массив тремя названиями анимаций: двумя быстрыми ударами, за которыми следует апперкот."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-21-strings/lesson.bbcode:73
-#, fuzzy
 msgid "Then, in the [code]run()[/code] function, write a [code]for[/code] loop that goes through each item in the [code]combo[/code] variable and calls [code]play_animation()[/code] with that animation name."
 msgstr "Затем в функции [code]run()[/code] напишите цикл [code]for[/code], который проходит по каждому элементу переменной [code]combo[/code] и вызывает [code]play_animation()[/code] с этим именем анимации."
 
@@ -5248,13 +5245,11 @@ msgstr "Определите массив строк для выполнения
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-21-strings/lesson.bbcode:73
-#, fuzzy
 msgid "Make sure to use (\"\") for each animation name when you add them to the combo array"
 msgstr "Обязательно используйте (\"\") для каждого имени анимации при добавлении их в массив combo"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-21-strings/lesson.bbcode:73
-#, fuzzy
 msgid "Use a for loop and the [code]play_animation()[/code] function for each animation name"
 msgstr "Используйте цикл for и функцию [code]play_animation()[/code] для каждого названия анимации"
 
@@ -5269,9 +5264,8 @@ msgstr "Теперь вы знаете, что функции — это спо�
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-22-functions-return-values/lesson.bbcode:6
-#, fuzzy
 msgid "Functions can also make calculations and [glossary term=\"return\"]return[/glossary] new values."
-msgstr "Функции также могут выполнять вычисления и [glossary term=return]возвращать[/glossary] новые значения."
+msgstr "Функции также могут выполнять вычисления и [glossary term=\"return\"]возвращать[/glossary] новые значения."
 
 #: course/lesson-22-functions-return-values/lesson.bbcode:7
 msgid "Let's look at some examples to see why this is useful."
@@ -5443,7 +5437,7 @@ msgstr "Чтобы конвертировать, умножьте координ
 #. TRANSLATORS: Practice goal
 #: course/lesson-22-functions-return-values/lesson.bbcode:96
 msgid "I will call the [code]convert_to_world_coordinates()[/code] function three times in total with three different cell coordinates to test your code."
-msgstr ""
+msgstr "Для проверки вашего кода я трижды вызову функцию [code]convert_to_world_coordinates()[/code], каждый раз с разными координатами ячейки."
 
 #. TRANSLATORS: Practice description
 #: course/lesson-22-functions-return-values/lesson.bbcode:96
@@ -5452,13 +5446,11 @@ msgstr "Нам нужна функция для преобразования к�
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-22-functions-return-values/lesson.bbcode:96
-#, fuzzy
 msgid "To convert a cell coordinate to pixels, multiply the [code]cell[/code] by [code]cell_size[/code]."
 msgstr "Чтобы преобразовать координату ячейки в пиксели, умножьте [code]cell[/code] на [code]cell_size[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-22-functions-return-values/lesson.bbcode:96
-#, fuzzy
 msgid "Use the [code]return[/code] keyword to send the result back. For example: [code]return cell * cell_size[/code]"
 msgstr "Используйте ключевое слово [code]return[/code], чтобы вернуть результат. Например: [code]return cell * cell_size[/code]"
 
@@ -5595,9 +5587,8 @@ msgstr "Выполнение заказов"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
-#, fuzzy
 msgid "The [code]waiting_orders[/code] array starts with four orders waiting to be prepared."
-msgstr "Массив [code]waiting_orders[/code] будет заполняться постепенно."
+msgstr "Изначально в массиве [code]waiting_orders[/code] находятся четыре заказа, которые нужно приготовить."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
@@ -5607,7 +5598,7 @@ msgstr "Ваша задача — перемещать заказы из спи�
 #. TRANSLATORS: Practice goal
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
 msgid "I will call the [code]complete_current_order()[/code] function once for each order. It means the function will run four times in total, once per order."
-msgstr ""
+msgstr "Я буду вызывать функцию [code]complete_current_order()[/code] один раз для каждого заказа. Всего функция выполнится четыре раза — по одному разу на заказ."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
@@ -5621,13 +5612,11 @@ msgstr "Заказы накапливаются на кухне и нам нуж
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
-#, fuzzy
 msgid "You first need to pop the first value from the pending orders array. To pop a value from the front of an array, you call [code]array.pop_front()[/code]."
 msgstr "Сначала вам нужно извлечь первое значение из массива ожидающих заказов. Чтобы извлечь значение из начала массива, нужно вызвать [code]array.pop_front()[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
-#, fuzzy
 msgid "You then need to append the popped value to the completed_orders array. To append a value to an array, you can call [code]array.append()[/code]."
 msgstr "Затем вам нужно добавить извлечённое значение в массив [code]completed_orders[/code]. Чтобы добавить значение в массив, можно вызвать [code]array.append()[/code]."
 
@@ -5668,19 +5657,16 @@ msgstr "На платформе скапливаются ящики. Убери�
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-23-append-to-arrays/lesson.bbcode:110
-#, fuzzy
 msgid "Think about how [code]while[/code] loops work."
 msgstr "Подумайте, как работают циклы [code]while[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-23-append-to-arrays/lesson.bbcode:110
-#, fuzzy
 msgid "Every time you [code]pop[/code] an item, the array's [code]size[/code] gets smaller."
 msgstr "Каждый раз, когда вы удаляете элемент с помощью [code]pop[/code], размер массива [code]size[/code] уменьшается."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-23-append-to-arrays/lesson.bbcode:110
-#, fuzzy
 msgid "You can write [code]while crates:[/code] to run code in a loop while there are values in the [code]crates[/code] array."
 msgstr "Вы можете написать [code]while crates:[/code], чтобы запускать код в цикле, пока в массиве [code]crates[/code] есть значения."
 
@@ -5766,7 +5752,6 @@ msgstr "При использовании отрицательных индек�
 
 #. TRANSLATORS: Quiz explanation
 #: course/lesson-24-access-array-indices/lesson.bbcode:41
-#, fuzzy
 msgid "It can be a little confusing as it seems to work differently from positive indices. However, it's because there's no difference between index [code]0[/code] and [code]-0[/code]: they both point to the first item in the array."
 msgstr "Это может немного запутать, ведь всё выглядит так, будто отрицательные и положительные индексы работают по-разному. На самом же деле, они работают одинаково, просто между индексами [code]0[/code] и [code]-0[/code] нет разницы: они оба указывают на первый элемент массива."
 
@@ -5799,9 +5784,8 @@ msgstr "[b]Проверка количества элементов в масс�
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-24-access-array-indices/lesson.bbcode:60
-#, fuzzy
 msgid "Arrays come with a [glossary term=\"member function\"]member function[/glossary] named [code]size()[/code]. You can call it on the array anytime to know its [i]current[/i] size."
-msgstr "Массивы имеют [glossary term='member function']внутреннюю функцию[/glossary] [code]size()[/code]. Вы можете вызвать её в любое время, чтобы узнать [i]текущий[/i] размер массива."
+msgstr "У массивов есть [glossary term=\"member function\"]метод[/glossary] [code]size()[/code]. Вы можете вызвать его в любое время, чтобы узнать [i]текущий[/i] размер массива."
 
 #: course/lesson-24-access-array-indices/lesson.bbcode:63
 msgid "The maximum index you can access in an array is [code]array.size() - 1[/code]: it's the last item in the array."
@@ -5828,7 +5812,6 @@ msgstr "Игрок знает, что где-то в его инвентаре �
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
-#, fuzzy
 msgid "Your task is to find the sword and the shield in the array using their index, then call [code]use_item()[/code] on each of them so the player can equip those items."
 msgstr "Ваша задача — найти один меч и один щит в массиве, используя их индекс, а затем вызвать [code]use_item()[/code] для каждого из них, чтобы игрок мог экипировать эти предметы."
 
@@ -5840,7 +5823,7 @@ msgstr "Справа вы можете увидеть инвентарь, а т�
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
 msgid "The [code]inventory[/code] array in the code contains the same items in the same order as on the right."
-msgstr ""
+msgstr "Массив [code]inventory[/code] в коде содержит те же предметы в том же порядке, что и на изображении справа."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
@@ -5854,13 +5837,11 @@ msgstr "Найдите нужные предметы в инвентаре иг�
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
-#, fuzzy
 msgid "Use the function [code]use_item(inventory[index])[/code], where [code]index[/code] is the position of an item in the [code]inventory[/code] array"
 msgstr "Используйте функцию [code]use_item(inventory[index])[/code], где [code]index[/code] — это позиция элемента в массиве [code]inventory[/code]"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-24-access-array-indices/lesson.bbcode:67
-#, fuzzy
 msgid "Use [code]square brackets[/code] to access specific array indices"
 msgstr "Используйте [code]квадратные скобки[/code] для доступа к конкретным индексам массива"
 
@@ -5897,11 +5878,10 @@ msgstr "Несколько частей железной дороги распо
 #. TRANSLATORS: Practice hint
 #: course/lesson-24-access-array-indices/lesson.bbcode:99
 msgid "The syntax to access an item by index in an array uses square brackets with a number in between right after the array name. For example, write [code]tracks[-1][/code] to access the [i]last[/i] element in the array."
-msgstr ""
+msgstr "Чтобы обратиться к элементу массива по индексу, сразу после имени массива укажите число в квадратных скобках. Например, напишите [code]tracks[-1][/code], чтобы получить [i]последний[/i] элемент массива."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-24-access-array-indices/lesson.bbcode:99
-#, fuzzy
 msgid "To align the second chunk, call [code]align(tracks[-3])[/code]. You need to call the same function another two times with the other chunks."
 msgstr "Чтобы выровнять второй фрагмент, вызовите функцию [code]align(tracks[-3])[/code]. Вам нужно вызвать эту же функцию ещё два раза для остальных фрагментов."
 
@@ -5920,9 +5900,8 @@ msgstr "Однако, в массиве, содержащем только на�
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:9
-#, fuzzy
 msgid "Instead, we can bundle the item names and amounts into a single [glossary term=\"dictionary\"]dictionary[/glossary]."
-msgstr "Вместо этого мы можем объединить названия предметов и их количество в один [glossary term='dictionary']словарь[/glossary]."
+msgstr "Вместо этого мы можем объединить названия предметов и их количество в один [glossary term=\"dictionary\"]словарь[/glossary]."
 
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:10
 msgid "A dictionary is a data structure that allows you to map pairs of values. In the pair, we call the first value a [i]key[/i] as we use it to access the second."
@@ -6008,15 +5987,13 @@ msgstr "Для этого словари используют [i]алгорит�
 
 #. TRANSLATORS: Note content
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:47
-#, fuzzy
 msgid "In this case, hashing consists of converting a given key into a whole number. The dictionary then uses that number as an array's index!"
-msgstr "В нашем случае, хеширование состоит в конвертации переданного значения в уникальное целое число. Затем словари используют это число для получения значения по индексу из массива!"
+msgstr "В данном случае хеширование заключается в преобразовании заданного ключа в целое число. Затем словарь использует это число в качестве индекса массива!"
 
 #. TRANSLATORS: Note content
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:48
-#, fuzzy
 msgid "That's how a dictionary works: when you give it a key, it converts it into a index and uses that index to retrieve the corresponding value in the computer's memory."
-msgstr "Вот как работают словари: когда вы передаёте ему ключ, он преобразует его в уникальный индекс и использует этот индекс для извлечения сопоставленного значения из памяти компьютера."
+msgstr "Так работает словарь: получив ключ, он преобразует его в индекс и использует этот индекс, чтобы извлечь соответствующее значение из памяти компьютера."
 
 #. TRANSLATORS: Note content
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:49
@@ -6118,15 +6095,13 @@ msgstr "Собирать предметы весело, но нам нужен �
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:83
-#, fuzzy
 msgid "Don't forget to add commas to separate each key and value pair."
 msgstr "Не забудьте добавить запятые для разделения каждой пары «ключ-значение»."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:83
-#, fuzzy
 msgid "To define a key and give it an item count, use [code]\"item name\" : number[/code]."
-msgstr "Чтобы определить ключ и задать ему количество предметов, используйте [code]«название предмета» : число[/code]."
+msgstr "Чтобы определить ключ и задать ему количество предметов, используйте [code]\"название предмета\" : число[/code]."
 
 #. TRANSLATORS: Practice title
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:110
@@ -6160,13 +6135,11 @@ msgstr "Игрок может поднять предмет с пола или �
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:110
-#, fuzzy
 msgid "You can access the value in the [code]inventory[/code] dictionary by using [code]inventory[item_name][/code]"
 msgstr "Вы можете получить доступ к значению в словаре [code]inventory[/code], используя [code]inventory[item_name][/code]"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:110
-#, fuzzy
 msgid "Remember to add [code]amount[/code] to the value. You can do this directly with [code]+=[/code]"
 msgstr "Не забудьте добавить [code]amount[/code] к значению. Это можно сделать напрямую с помощью [code]+=[/code]"
 
@@ -6280,13 +6253,11 @@ msgstr "Инвентарь игрока должен появиться на э�
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:59
-#, fuzzy
 msgid "The [code]display_item()[/code] function needs the item name and its amount. You need to get the amount using the item name as a key in the [code]inventory[/code] dictionary."
 msgstr "Функции [code]display_item()[/code] нужно название предмета и его количество. Вам нужно получить количество, используя название предмета как ключ в словаре [code]inventory[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:59
-#, fuzzy
 msgid "Inside the for loop, you can get the amount of each item using the syntax [code]inventory[item_name][/code], where [code]item_name[/code] is the loop variable you created after the [code]for[/code] keyword."
 msgstr "Внутри цикла for вы можете получить значение каждого элемента, используя синтаксис [code]inventory[item_name][/code], где [code]item_name[/code] — это переменная цикла, которую вы создали после ключевого слова [code]for[/code]."
 
@@ -6312,13 +6283,11 @@ msgstr "В начале каждой битвы юниты должны появ
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:86
-#, fuzzy
 msgid "The dictionary keys are cell coordinates. You can use them to access the unit type from the [code]units[/code] dictionary."
-msgstr "Ключи словаря — это координаты ячеек. С их помощью вы можете получить доступ к типу единицы из словаря [code]units[/code]."
+msgstr "Ключи словаря — это координаты ячеек. С их помощью вы можете получить доступ к типу юнита из словаря [code]units[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-26-looping-over-dictionaries/lesson.bbcode:86
-#, fuzzy
 msgid "Inside the for loop, you can get a unit's type using the syntax [code]units[cell][/code], where [code]cell[/code] is the loop variable you created after the [code]for[/code] keyword."
 msgstr "Внутри цикла for вы можете получить тип юнита, используя синтаксис [code]units[cell][/code], где [code]cell[/code] — это переменная цикла, которую вы создали после ключевого слова [code]for[/code]."
 
@@ -6329,9 +6298,8 @@ msgstr "Типы значений"
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-27-value-types/lesson.bbcode:3
-#, fuzzy
 msgid "In your code, values have a particular [glossary term=\"type\"]type[/glossary]. You have already learned about several: whole numbers, decimal numbers, strings, 2D vectors, arrays, and dictionaries."
-msgstr "В вашем коде значения имеют определённый [glossary term='type']. Вы уже знакомы с несколькими: целые числа, десятичные дроби, строки, двумерные векторы, массивы и словари."
+msgstr "В вашем коде значения имеют определённый [glossary term=\"type\"]тип[/glossary]. Вы уже знакомы с несколькими: целые числа, десятичные дроби, строки, двумерные векторы, массивы и словари."
 
 #: course/lesson-27-value-types/lesson.bbcode:4
 msgid "The computer uses the type of a value to know which operations and functions you can use with them."
@@ -6367,7 +6335,6 @@ msgid "But when running the code, we get this strange error."
 msgstr "Но при его выполнении мы получим эту странную ошибку."
 
 #: course/lesson-27-value-types/lesson.bbcode:33
-#, fuzzy
 msgid "It tells you that you can't add values of type [code]String[/code] and [code]int[/code]: they're incompatible."
 msgstr "Она говорит вам о том, что вы не можете складывать значения типов [code]String[/code] и [code]int[/code]: они несовместимы."
 
@@ -6543,7 +6510,7 @@ msgstr "Мы хотим позволить игроку выбирать кол�
 #. TRANSLATORS: Lesson header
 #: course/lesson-28-specifying-types/lesson.bbcode:1
 msgid "Specifying types with type hints"
-msgstr "Обозначение типов"
+msgstr "Указание типов"
 
 #: course/lesson-28-specifying-types/lesson.bbcode:7
 msgid "By default, GDScript is what we call a dynamically-typed language. That means that you can just write variables, assign them a value with a number, and assign them another value with a different type."
@@ -6609,19 +6576,19 @@ msgstr "А при большой кодовой базе, ошибка може�
 #. TRANSLATORS: Heading
 #: course/lesson-28-specifying-types/lesson.bbcode:45
 msgid "Using type hints"
-msgstr "Использование строгой типизации"
+msgstr "Использование указаний типов"
 
 #: course/lesson-28-specifying-types/lesson.bbcode:53
 msgid "Fortunately, GDScript has optional [i]type hints[/i]."
-msgstr "К счастью, GDScript имеет опциональные средства [i]строгого обозначения типов[/i] (строгой типизации)."
+msgstr "К счастью, в GDScript можно использовать необязательные [i]указания типов[/i]."
 
 #: course/lesson-28-specifying-types/lesson.bbcode:54
 msgid "Type hints let the computer know the value type you want for variables and report errors before running the code."
-msgstr "Обозначение типа позволяет компьютеру понять, какого типа значения вы хотите хранить в переменных, и оповестить вас об ошибках до выполнения кода."
+msgstr "Указание типов позволяет компьютеру понять, какого типа значения вы хотите хранить в переменных, и оповестить вас об ошибках до выполнения кода."
 
 #: course/lesson-28-specifying-types/lesson.bbcode:55
 msgid "To specify the type a variable can accept, you can write a colon and a type after the name when defining a new variable."
-msgstr "Для обозначения типа переменной вы можете написать двоеточие и тип после имени, при определении новой переменной."
+msgstr "Чтобы указать тип переменной, при её определении вы можете написать двоеточие и тип после имени."
 
 #: course/lesson-28-specifying-types/lesson.bbcode:57
 msgid "You could tell the computer you want [code]cell_size[/code] only to accept [code]Vector2[/code] values like so."
@@ -6646,33 +6613,33 @@ msgstr "Для того, чтобы ею воспользоваться, нап�
 
 #: course/lesson-28-specifying-types/lesson.bbcode:75
 msgid "This takes little typing, yet you get the benefits of using type hints, like the computer reporting errors better and faster."
-msgstr "Это почти не требует дополнительных усилий, но позволяет вам получить преимущества использования строгой типизации, с которой компьютер будет находить ошибки лучше и быстрее."
+msgstr "Это почти не требует дополнительных усилий, но позволяет получить преимущества указания типов: компьютер сможет обнаруживать ошибки точнее и быстрее."
 
 #. TRANSLATORS: Heading
 #: course/lesson-28-specifying-types/lesson.bbcode:75
 msgid "Why bother to add hints?"
-msgstr "Чем полезно обозначение типов?"
+msgstr "Чем полезно указание типов?"
 
 #: course/lesson-28-specifying-types/lesson.bbcode:85
 msgid "When you give the language hints like that, it will [i]prevent[/i] major type errors. When you work in Godot, you will see that the computer can report issues as you write the code. It makes the benefit even greater."
-msgstr "Когда вы даёте языку подобные подсказки, это [i]предотвращает[/i] большую часть ошибок, связанных с неправильным использованием типов. При работе в Godot вы увидите, что компьютер будет оповещать вас об ошибках сразу же после написания кода. В дальнейшем это даст свои плоды."
+msgstr "Указание типов позволяет [i]предотвратить[/i] серьёзные ошибки, связанные с неправильным использованием типов. При работе в Godot вы увидите, что компьютер может сообщать об ошибках прямо во время написания кода. Это делает указание типов ещё полезнее."
 
 #: course/lesson-28-specifying-types/lesson.bbcode:86
 msgid "Type hints can also help improve the readability of your code. It can help to put more information directly in the code. As we saw, types are essential when coding, and when using type hints, the computer will add them to the engine's built-in code documentation system."
-msgstr "Обозначение типов также помогает улучшить читабельность вашего кода. Оно помогает поместить больше информации напрямую в код. Как мы сказали, типы — существенная часть программирования, строгое указание типов позволит компьютеру добавить их во встроенную в движок систему документации кода."
+msgstr "Указание типов также помогает улучшить читаемость вашего кода. Оно позволяет поместить больше информации непосредственно в код. Как мы уже убедились, типы важны при программировании, и при их указании компьютер добавит их во встроенную систему документации кода движка."
 
 #: course/lesson-28-specifying-types/lesson.bbcode:87
 msgid "There's an incredible third benefit for you: by using type hints, you will learn types much faster. It's excellent for learning."
-msgstr "Ещё одно мощное дополнительное преимущество: осмысленное использование типов позволит вам освоить их гораздо быстрее. Это великолепно для обучения."
+msgstr "Есть и третье замечательное преимущество: указание типов позволит вам освоить их гораздо быстрее. Это особенно полезно при обучении."
 
 #: course/lesson-28-specifying-types/lesson.bbcode:88
 msgid "In the following practices, you will write the correct type hints to make the code error-free."
-msgstr "В следующих упражнениях вы будете обозначать правильные типы для уменьшения количества ошибок в коде."
+msgstr "В следующих упражнениях вы будете добавлять правильные указания типов, чтобы устранить ошибки в коде."
 
 #. TRANSLATORS: Practice title
 #: course/lesson-28-specifying-types/lesson.bbcode:85
 msgid "Add the correct type hints to variables"
-msgstr "Строгая типизация переменных"
+msgstr "Добавьте правильные указания типов к переменным"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-28-specifying-types/lesson.bbcode:85
@@ -6692,43 +6659,40 @@ msgstr "Замечание: использовать механизм вывод
 #. TRANSLATORS: Practice description
 #: course/lesson-28-specifying-types/lesson.bbcode:85
 msgid "Our variables have the wrong type hints, causing errors. Correct them to make the code run."
-msgstr "Наши переменные имеют неправильные типы, что приводит к ошибкам. Исправьте их, чтобы починить код."
+msgstr "У наших переменных неправильные указания типов, что приводит к ошибкам. Исправьте их, чтобы код заработал."
 
 #. TRANSLATORS: Practice title
 #: course/lesson-28-specifying-types/lesson.bbcode:105
 msgid "Fix the values to match the type hints"
-msgstr "Исправьте значения"
+msgstr "Исправьте значения в соответствии с указаниями типов"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-28-specifying-types/lesson.bbcode:105
 msgid "It is the other way around in this practice: the type hints are fine, but the values are not."
-msgstr "В коде этого упражнения типы переменных обозначены правильно, а вот их значения — неверны."
+msgstr "В этом упражнении всё наоборот: указания типов верны, а значения — нет."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-28-specifying-types/lesson.bbcode:105
 msgid "Your task is to fix the values after the equal sign, so they match the type hint of each variable."
-msgstr "Ваша задача — заменить значения после знаков равенства на значения правильных типов."
+msgstr "Ваша задача — исправить значения после знака равенства, чтобы они соответствовали указанию типа каждой переменной."
 
 #. TRANSLATORS: Practice description
 #: course/lesson-28-specifying-types/lesson.bbcode:105
 msgid "This time, it's the other way around: variables have the correct type hints but the wrong values. Change the values to make the code run."
-msgstr "В этот раз типы переменных обозначены корректно, но их значения — ошибочны. Исправьте их, чтобы починить код."
+msgstr "В этот раз всё наоборот: у переменных правильные указания типов, но неверные значения. Исправьте значения, чтобы код заработал."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-28-specifying-types/lesson.bbcode:105
-#, fuzzy
 msgid "The type [code]float[/code] means decimal number, so you need to write a number with a decimal part, like [code]3.14[/code]."
 msgstr "Тип [code]float[/code] означает десятичное число, поэтому вам нужно ввести число с десятичной частью, например [code]3.14[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-28-specifying-types/lesson.bbcode:105
-#, fuzzy
 msgid "The type [code]int[/code] stands for integer or whole number, so you need the value to be a whole number without a decimal part."
 msgstr "Тип [code]int[/code] обозначает целое число, поэтому значение должно быть целым числом без десятичной части."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-28-specifying-types/lesson.bbcode:105
-#, fuzzy
 msgid "The type [code]String[/code] means you need to write a text string, a value surrounded by quotes."
 msgstr "Тип [code]String[/code] означает, что вам нужно ввести текстовую строку — значение, заключённое в кавычки."
 

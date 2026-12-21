@@ -1766,103 +1766,83 @@ msgid "Did you use a for loop to call robot.move_to() with each cell in robot_pa
 msgstr "Использовали ли вы цикл for для вызова robot.move_to() с каждой ячейкой в robot_path?"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:12
-#, fuzzy
 msgid "Use For Loop"
-msgstr "Используйте цикл «For»"
+msgstr "Используйте цикл for"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:13
-#, fuzzy
 msgid "Robot Combo Is Correct"
 msgstr "Комбинация действий робота верна"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:20
-#, fuzzy
 msgid "The run function is missing; did you remove it?"
 msgstr "Отсутствует функция run; вы её удалили?"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:23
-#, fuzzy
 msgid "Your code has no for loop. You need to use a for loop to complete this practice, even if there are other solutions!"
-msgstr "В вашем коде отсутствует цикл «for». Для выполнения этого упражнения необходимо использовать цикл «for», даже если существуют другие решения!"
+msgstr "В вашем коде отсутствует цикл for. Для выполнения этого упражнения необходимо использовать цикл for, даже если существуют другие решения!"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:34
-#, fuzzy
 msgid "Your code does not play any animations. Did you remember to call play_animation() in your for loop?"
 msgstr "Ваш код не воспроизводит никаких анимаций. Не забыли ли вы вызвать play_animation() в цикле for?"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:48
-#, fuzzy
 msgid "It seems you're passing the entire array of combos instead of a single animation name at a time."
 msgstr "Похоже, вы передаёте весь массив комбинаций, а не по одному имени анимации за раз."
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:63
-#, fuzzy
 msgid "Your code does not use the iterator. Did you remember to call play_animation(%s) in your for loop?"
 msgstr "В вашем коде не используется итератор. Не забыли ли вы вызвать play_animation(%s) в цикле for?"
 
 #: course/lesson-21-strings/string_array/TestsStringArray.gd:85
-#, fuzzy
 msgid "The combo isn't correct. Did you use the right actions in the right order?"
 msgstr "Комбинация действий неверна. Вы использовали правильные действия в правильном порядке?"
 
 #: course/lesson-21-strings/string_error/TestsStringError.gd:17
-#, fuzzy
 msgid "Robot Name Is A String"
 msgstr "Имя робота представляет собой строку"
 
 #: course/lesson-21-strings/string_error/TestsStringError.gd:22
-#, fuzzy
 msgid "The robot_name variable doesn't exist."
 msgstr "Переменная robot_name не существует."
 
 #: course/lesson-21-strings/string_error/TestsStringError.gd:26
-#, fuzzy
 msgid "The robot_name variable is set to 0. Did you change its value?"
 msgstr "Переменная robot_name имеет значение 0. Вы изменили её значение?"
 
 #: course/lesson-21-strings/string_error/TestsStringError.gd:28
-#, fuzzy
 msgid "The robot_name isn't a string. Did you add quotes around the value?"
 msgstr "robot_name не является строкой. Вы заключили значение в кавычки?"
 
 #: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:16
-#, fuzzy
 msgid "Function Maps Cell To World Coordinates"
-msgstr "Функция преобразует координаты ячейки в координаты мира"
+msgstr "Функция преобразует координаты ячейки в мировые координаты"
 
 #: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:21
-#, fuzzy
 msgid "Function convert_to_world_coordinates() does not exist. Did you make a typo or not define it?"
 msgstr "Функция convert_to_world_coordinates() не существует. Вы допустили опечатку или не определили её?"
 
 #: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:24
-#, fuzzy
 msgid "We didn't find any \"return\" keyword in your code. Did you forget to return the value from the convert_to_world_coordinates() function?"
 msgstr "Мы не нашли в вашем коде ключевого слова «return». Не забыли ли вы вернуть значение из функции convert_to_world_coordinates()?"
 
 #: course/lesson-22-functions-return-values/convert-grid-coordinates/TestConvertGridCoordinates.gd:30
-#, fuzzy
 msgid "When converting cell %s to world coordinates, we got %s, but we expected %s."
-msgstr "При преобразовании координат ячейки %s в координаты мировой системы мы получили %s, но ожидали %s."
+msgstr "При преобразовании координат ячейки %s в мировые координаты мы получили %s, но ожидали %s."
 
 #: course/lesson-22-functions-return-values/visuals/grid_demo/GridDemo.gd:35
 #: course/lesson-22-functions-return-values/visuals/grid_demo/GridDemo.gd:65
-#, fuzzy
 msgid "Hover over a cell to see its pixel position"
 msgstr "Наведите курсор на ячейку, чтобы увидеть её координаты в пикселях"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:13
-#, fuzzy
 msgid "Used Pop Front"
-msgstr "Использована функция Pop Front"
+msgstr "Использована функция pop_front()"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:14
-#, fuzzy
 msgid "Used Append"
-msgstr "Использована операция Append"
+msgstr "Использована функция append()"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:15
-#, fuzzy
 msgid "Completed Orders Contain All Elements"
 msgstr "Выполненные заказы содержат все элементы"
 
@@ -1871,294 +1851,240 @@ msgid "Starting Data Unchanged"
 msgstr "Исходные данные не изменились"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:21
-#, fuzzy
 msgid "We found no call to the pop_front() function. Did you forget to call it?"
 msgstr "Мы не обнаружили вызова функции pop_front(). Вы не забыли её вызвать?"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:27
-#, fuzzy
 msgid "We found no call to the append() function. Did you forget to call it?"
 msgstr "Мы не обнаружили вызова функции append(). Вы не забыли её вызвать?"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:35
-#, fuzzy
 msgid "The completed_orders array is empty. Are you sure you appended the elements?"
 msgstr "Массив completed_orders пуст. Вы уверены, что добавили элементы?"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:39
-#, fuzzy
 msgid "We expected %s, but got %s instead"
-msgstr "мы ожидали %s, но вместо этого получили %s"
+msgstr "Мы ожидали %s, но вместо этого получили %s"
 
 #: course/lesson-23-append-to-arrays/clearing-meals/TestClearingMeals.gd:48
 msgid "It looks like you removed %s from waiting_orders."
 msgstr "Похоже, вы удалили %s из waiting_orders."
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:11
-#, fuzzy
 msgid "Used Pop Back"
-msgstr "Использован Pop Back"
+msgstr "Использована функция pop_back()"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:12
-#, fuzzy
 msgid "Used While Loop"
 msgstr "Использован цикл while"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:13
-#, fuzzy
 msgid "Crates Array Is Empty"
-msgstr "Массив ящиков пуст"
+msgstr "Массив crates пуст"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:30
-#, fuzzy
 msgid "We found no call to the pop_back() function. Did you forget to call it?"
 msgstr "Мы не обнаружили вызова функции pop_back(). Вы не забыли её вызвать?"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:36
-#, fuzzy
 msgid "You didn't use the while keyword"
 msgstr "Вы не использовали ключевое слово while"
 
 #: course/lesson-23-append-to-arrays/popping-crates/TestPoppingCrates.gd:44
-#, fuzzy
 msgid "The crate array is not empty"
-msgstr "Массив crate не пуст"
+msgstr "Массив crates не пуст"
 
 #: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:27
-#, fuzzy
 msgid "First Track Is Well Positioned"
 msgstr "Первая дорожка расположена правильно"
 
 #: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:28
-#, fuzzy
 msgid "Third Track Is Well Positioned"
 msgstr "Третья дорожка расположена правильно"
 
 #: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:29
-#, fuzzy
 msgid "Fourth Track Is Well Positioned"
-msgstr "Первая дорожка расположена правильно"
+msgstr "Четвёртая дорожка расположена правильно"
 
 #: course/lesson-24-access-array-indices/align-tracks/TestAlignTracks.gd:30
-#, fuzzy
 msgid "All Other Tracks Are Aligned To Grid"
-msgstr "Все остальные трассы выровнены по сетке"
+msgstr "Все остальные дорожки выровнены по сетке"
 
 #: course/lesson-24-access-array-indices/find-crystals/TestFindCrystals.gd:15
-#, fuzzy
 msgid "Correct Items Have Been Picked"
 msgstr "Выбраны правильные предметы"
 
 #: course/lesson-24-access-array-indices/find-crystals/TestFindCrystals.gd:16
-#, fuzzy
 msgid "Picked Correct Item Amount"
 msgstr "Выбрано правильное количество предметов"
 
 #: course/lesson-25-creating-dictionaries/adding-items/TestAddingItems.gd:16
-#, fuzzy
 msgid "Add Item Function Works As Intended"
-msgstr "Функция добавления предмета работает как положено"
+msgstr "Функция add_item() работает как положено"
 
 #: course/lesson-25-creating-dictionaries/adding-items/TestAddingItems.gd:17
-#, fuzzy
 msgid "Add Item Function Uses Addition"
-msgstr "Функция добавления предмета использует сложение"
+msgstr "Функция add_item() использует сложение"
 
 #: course/lesson-25-creating-dictionaries/adding-items/TestAddingItems.gd:30
-#, fuzzy
 msgid "The amount of items isn't correct. Does each key have the correct value?"
 msgstr "Количество предметов неверное. У каждого ключа правильное значение?"
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:17
-#, fuzzy
 msgid "Inventory Has Correct Keys"
 msgstr "В инвентаре есть нужные ключи"
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:18
-#, fuzzy
 msgid "Inventory Has Correct Values"
 msgstr "Значения в инвентаре верны"
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:26
-#, fuzzy
 msgid "The amount of items is not as expected. The inventory should have %s items but your inventory has %s."
 msgstr "Количество предметов не соответствует ожидаемому. В инвентаре должно быть %s предметов, но в вашем инвентаре их %s."
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:29
-#, fuzzy
 msgid "Are you missing any items?"
 msgstr "Не хватает ли каких-либо предметов?"
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:36
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:54
-#, fuzzy
 msgid "The inventory doesn't contain all the required items. Make sure you have '%s' as keys in your inventory dictionary."
-msgstr "В инвентаре отсутствуют все необходимые предметы. Убедитесь, что в словаре инвентаря в качестве ключей указаны «%s»."
+msgstr "В инвентаре не хватает необходимых предметов. Убедитесь, что в словаре inventory присутствуют ключи «%s»."
 
 #: course/lesson-25-creating-dictionaries/creating-inventory/TestInventory.gd:59
-#, fuzzy
 msgid "The values for one or more items aren't correct. You need %s healing hearts, %s gems, and %s sword."
 msgstr "Значения одного или нескольких предметов неверны. Вам нужно %s лечебных сердец, %s драгоценных камней и %s мечей."
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:11
-#, fuzzy
 msgid "All Items Are Displayed"
 msgstr "Все предметы отображаются"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:12
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:12
-#, fuzzy
 msgid "Code Uses A For Loop"
 msgstr "В коде используется цикл for"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:19
 msgid "The number of items displayed does not match the number of items in the inventory. Did you display each item exactly once?"
-msgstr ""
+msgstr "Количество отображённых предметов не совпадает с количеством предметов в инвентаре. Вы отобразили каждый предмет ровно один раз?"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:29
-#, fuzzy
 msgid "The displayed items do not match the inventory variable's content. Did you call the display_item() function for each item in the inventory?"
-msgstr "Отображаемые предметы не соответствуют содержимому переменной инвентаря. Вы вызвали функцию display_item() для каждого предмета в инвентаре?"
+msgstr "Отображаемые предметы не соответствуют содержимому переменной inventory. Вы вызвали функцию display_item() для каждого предмета в словаре inventory?"
 
 #: course/lesson-26-looping-over-dictionaries/display-inventory/TestDisplayInventory.gd:44
 msgid "Your code does not use a for loop to call display_item(). Please make sure you display each item inside the loop."
-msgstr ""
+msgstr "В вашем коде функция display_item() не вызывается в цикле for. Убедитесь, что вы отображаете каждый предмет внутри цикла."
 
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:11
-#, fuzzy
 msgid "All Units Are Displayed"
-msgstr "Отображаются все единицы"
+msgstr "Отображаются все юниты"
 
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:19
 msgid "The number of units displayed does not match the number of units in the units dictionary. Did you place each unit exactly once?"
-msgstr ""
+msgstr "Количество отображённых юнитов не совпадает с количеством юнитов в словаре units. Вы разместили каждый юнит ровно один раз?"
 
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:29
-#, fuzzy
 msgid "The displayed units do not match the units variable's content. Did you call the place_unit() function for each unit in the units dictionary?"
-msgstr "Отображаемые единицы измерения не совпадают с содержимым переменной units. Вы вызвали функцию place_unit() для каждой единицы в словаре units?"
+msgstr "Отображаемые юниты не совпадают с содержимым переменной units. Вы вызвали функцию place_unit() для каждого юнита в словаре units?"
 
 #: course/lesson-26-looping-over-dictionaries/place-units/TestPlaceUnits.gd:43
 msgid "Your code does not use a for loop to call place_unit(). Please make sure you place each unit inside the loop."
-msgstr ""
+msgstr "В вашем коде функция place_unit() не вызывается в цикле for. Убедитесь, что вы размещаете каждый юнит внутри цикла."
 
 #: course/lesson-27-value-types/display-energy/TestDisplayingEnergy.gd:11
-#, fuzzy
 msgid "Displayed Energy Matches Energy Value"
-msgstr "Отображаемая энергия соответствует значению энергии"
+msgstr "Отображаемая энергия соответствует значению переменной energy"
 
 #: course/lesson-27-value-types/display-energy/TestDisplayingEnergy.gd:17
-#, fuzzy
 msgid "The energy variable is not an int anymore. Did you change the energy value?"
-msgstr "Переменная «energy» больше не является целым числом. Вы изменили значение «energy»?"
+msgstr "Переменная energy больше не является целым числом. Вы изменили значение energy?"
 
 #: course/lesson-27-value-types/display-energy/TestDisplayingEnergy.gd:21
-#, fuzzy
 msgid "The value of the energy variable does not match the displayed text. Did you call the str() function?"
 msgstr "Значение переменной energy не совпадает с отображаемым текстом. Вы вызвали функцию str()?"
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:13
-#, fuzzy
 msgid "Item Count Is Int"
 msgstr "Количество предметов — целое число"
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:14
-#, fuzzy
 msgid "Item Count Matches Player Input"
 msgstr "Количество предметов соответствует введённому игроком значению"
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:19
-#, fuzzy
 msgid "Item count is not of type int. Did you use the int() function to convert the player_input value?"
 msgstr "Тип переменной count не является int. Вы использовали функцию int() для преобразования значения player_input?"
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:27
-#, fuzzy
 msgid "Item count is not of type int. We can't compare it to the player_input value."
 msgstr "Тип переменной count не является int. Мы не можем сравнить её со значением player_input."
 
 #: course/lesson-27-value-types/player-input/TestPlayerInput.gd:31
-#, fuzzy
 msgid "Player input is not of its original type anymore. Did you change its value?"
-msgstr "Ввод игрока больше не соответствует исходному типу. Вы изменили его значение?"
+msgstr "Переменная player_input больше не имеет исходного типа. Вы изменили её значение?"
 
 #: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:42
-#, fuzzy
 msgid "Vector Has Correct Hint"
-msgstr "Вектор содержит правильную подсказку"
+msgstr "Указание типа переменной vector верно"
 
 #: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:43
-#, fuzzy
 msgid "Text Has Correct Hint"
-msgstr "Текст содержит правильную подсказку"
+msgstr "Указание типа переменной text верно"
 
 #: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:44
-#, fuzzy
 msgid "Whole Number Has Correct Hint"
-msgstr "Целое число имеет правильную подсказку"
+msgstr "Указание типа переменной whole_number верно"
 
 #: course/lesson-28-specifying-types/fix-hints/TestFixHints.gd:45
-#, fuzzy
 msgid "Decimal Number Has Correct Hint"
-msgstr "Десятичное число имеет правильную подсказку"
+msgstr "Указание типа переменной decimal_number верно"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:80
-#, fuzzy
 msgid "Whole Number Has Correct Value"
-msgstr "Целое число имеет правильное значение"
+msgstr "Значение переменной whole_number верно"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:81
-#, fuzzy
 msgid "Text Has Correct Value"
-msgstr "Текст имеет правильное значение"
+msgstr "Значение переменной text верно"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:82
-#, fuzzy
 msgid "Vector Has Correct Value"
-msgstr "Вектор имеет правильное значение"
+msgstr "Значение переменной vector верно"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:83
-#, fuzzy
 msgid "Decimal Number Has Correct Value"
-msgstr "Десятичное число имеет правильное значение"
+msgstr "Значение переменной decimal_number верно"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:88
-#, fuzzy
 msgid "It looks like you changed the type hint of 'whole_number'. The type should stay 'int'. Only change the value after the '=' sign."
-msgstr "Похоже, вы изменили подсказку типа для 'whole_number'. Тип должен оставаться 'int'. Изменяйте только значение после знака '='."
+msgstr "Похоже, вы изменили указание типа для 'whole_number'. Тип должен оставаться 'int'. Изменяйте только значение после знака '='."
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:90
-#, fuzzy
 msgid "The value of 'whole_number' does not match its type hint (int). Change the value after '=' to a whole number with no decimal point, for example: 4"
-msgstr "Значение «whole_number» не соответствует указанию типа (int). Замените значение после «=» на целое число без десятичной запятой, например: 4"
+msgstr "Значение «whole_number» не соответствует указанию типа (int). Замените значение после «=» на целое число без десятичной точки, например: 4"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:96
-#, fuzzy
 msgid "It looks like you changed the type hint of 'text'. The type should stay 'String'. Only change the value after the '=' sign."
-msgstr "Похоже, вы изменили подсказку типа «text». Тип должен оставаться «String». Изменяйте только значение после знака «=»."
+msgstr "Похоже, вы изменили указание типа «text». Тип должен оставаться «String». Изменяйте только значение после знака «=»."
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:98
-#, fuzzy
 msgid "The value of 'text' does not match its type hint (String). Change the value after '=' to a text string surrounded by quotes, for example: \"Hello, world!\""
-msgstr "Значение «text» не соответствует указанию типа (String). Замените значение после «=» на текстовую строку, заключённую в кавычки, например: «Hello, world!»"
+msgstr "Значение «text» не соответствует указанию типа (String). Замените значение после «=» на текстовую строку, заключённую в кавычки, например: \"Hello, world!\""
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:104
-#, fuzzy
 msgid "It looks like you changed the type hint of 'vector'. The type should stay 'Vector2'. Only change the value after the '=' sign."
-msgstr "Похоже, вы изменили подсказку типа «vector». Тип должен оставаться «Vector2». Изменяйте только значение после знака «=»."
+msgstr "Похоже, вы изменили указание типа «vector». Тип должен оставаться «Vector2». Изменяйте только значение после знака «=»."
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:106
-#, fuzzy
 msgid "The value of 'vector' does not match its type hint (Vector2). Change the value after '=' to a Vector2, for example: Vector2(1, 1)"
-msgstr "Значение «vector» не соответствует указанию на тип (Vector2). Замените значение после «=» на Vector2, например: Vector2(1, 1)"
+msgstr "Значение «vector» не соответствует указанию типа (Vector2). Замените значение после «=» на Vector2, например: Vector2(1, 1)"
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:112
-#, fuzzy
 msgid "It looks like you changed the type hint of 'decimal_number'. The type should stay 'float'. Only change the value after the '=' sign."
-msgstr "Похоже, вы изменили подсказку типа для «decimal_number». Тип должен оставаться «float». Изменяйте только значение после знака «=»."
+msgstr "Похоже, вы изменили указание типа для «decimal_number». Тип должен оставаться «float». Изменяйте только значение после знака «=»."
 
 #: course/lesson-28-specifying-types/fix-values/TestFixValues.gd:114
-#, fuzzy
 msgid "The value of 'decimal_number' does not match its type hint (float). Change the value after '=' to a decimal number with a decimal point, for example: 3.14"
 msgstr "Значение «decimal_number» не соответствует указанию типа (float). Замените значение после «=» на десятичное число с точкой, например: 3.14"
 
