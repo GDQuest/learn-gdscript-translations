@@ -5587,9 +5587,8 @@ msgstr "Выполнение заказов"
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
-#, fuzzy
 msgid "The [code]waiting_orders[/code] array starts with four orders waiting to be prepared."
-msgstr "Массив [code]waiting_orders[/code] будет заполняться постепенно."
+msgstr "Изначально в массиве [code]waiting_orders[/code] находятся четыре заказа, которые нужно приготовить."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
@@ -5599,7 +5598,7 @@ msgstr "Ваша задача — перемещать заказы из спи�
 #. TRANSLATORS: Practice goal
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
 msgid "I will call the [code]complete_current_order()[/code] function once for each order. It means the function will run four times in total, once per order."
-msgstr ""
+msgstr "Я буду вызывать функцию [code]complete_current_order()[/code] один раз для каждого заказа. Всего функция выполнится четыре раза — по одному разу на заказ."
 
 #. TRANSLATORS: Practice goal
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
@@ -5613,13 +5612,11 @@ msgstr "Заказы накапливаются на кухне и нам нуж
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
-#, fuzzy
 msgid "You first need to pop the first value from the pending orders array. To pop a value from the front of an array, you call [code]array.pop_front()[/code]."
 msgstr "Сначала вам нужно извлечь первое значение из массива ожидающих заказов. Чтобы извлечь значение из начала массива, нужно вызвать [code]array.pop_front()[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-23-append-to-arrays/lesson.bbcode:79
-#, fuzzy
 msgid "You then need to append the popped value to the completed_orders array. To append a value to an array, you can call [code]array.append()[/code]."
 msgstr "Затем вам нужно добавить извлечённое значение в массив [code]completed_orders[/code]. Чтобы добавить значение в массив, можно вызвать [code]array.append()[/code]."
 
@@ -5660,19 +5657,16 @@ msgstr "На платформе скапливаются ящики. Убери�
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-23-append-to-arrays/lesson.bbcode:110
-#, fuzzy
 msgid "Think about how [code]while[/code] loops work."
 msgstr "Подумайте, как работают циклы [code]while[/code]."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-23-append-to-arrays/lesson.bbcode:110
-#, fuzzy
 msgid "Every time you [code]pop[/code] an item, the array's [code]size[/code] gets smaller."
 msgstr "Каждый раз, когда вы удаляете элемент с помощью [code]pop[/code], размер массива [code]size[/code] уменьшается."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-23-append-to-arrays/lesson.bbcode:110
-#, fuzzy
 msgid "You can write [code]while crates:[/code] to run code in a loop while there are values in the [code]crates[/code] array."
 msgstr "Вы можете написать [code]while crates:[/code], чтобы запускать код в цикле, пока в массиве [code]crates[/code] есть значения."
 
