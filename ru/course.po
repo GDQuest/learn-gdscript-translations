@@ -5900,9 +5900,8 @@ msgstr "Однако, в массиве, содержащем только на�
 
 #. TRANSLATORS: The "term" in [glossary term="<term>"] should NOT be translated here
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:9
-#, fuzzy
 msgid "Instead, we can bundle the item names and amounts into a single [glossary term=\"dictionary\"]dictionary[/glossary]."
-msgstr "Вместо этого мы можем объединить названия предметов и их количество в один [glossary term='dictionary']словарь[/glossary]."
+msgstr "Вместо этого мы можем объединить названия предметов и их количество в один [glossary term=\"dictionary\"]словарь[/glossary]."
 
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:10
 msgid "A dictionary is a data structure that allows you to map pairs of values. In the pair, we call the first value a [i]key[/i] as we use it to access the second."
@@ -5988,15 +5987,13 @@ msgstr "Для этого словари используют [i]алгорит�
 
 #. TRANSLATORS: Note content
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:47
-#, fuzzy
 msgid "In this case, hashing consists of converting a given key into a whole number. The dictionary then uses that number as an array's index!"
-msgstr "В нашем случае, хеширование состоит в конвертации переданного значения в уникальное целое число. Затем словари используют это число для получения значения по индексу из массива!"
+msgstr "В данном случае хеширование заключается в преобразовании заданного ключа в целое число. Затем словарь использует это число в качестве индекса массива!"
 
 #. TRANSLATORS: Note content
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:48
-#, fuzzy
 msgid "That's how a dictionary works: when you give it a key, it converts it into a index and uses that index to retrieve the corresponding value in the computer's memory."
-msgstr "Вот как работают словари: когда вы передаёте ему ключ, он преобразует его в уникальный индекс и использует этот индекс для извлечения сопоставленного значения из памяти компьютера."
+msgstr "Так работает словарь: получив ключ, он преобразует его в индекс и использует этот индекс, чтобы извлечь соответствующее значение из памяти компьютера."
 
 #. TRANSLATORS: Note content
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:49
@@ -6098,15 +6095,13 @@ msgstr "Собирать предметы весело, но нам нужен �
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:83
-#, fuzzy
 msgid "Don't forget to add commas to separate each key and value pair."
 msgstr "Не забудьте добавить запятые для разделения каждой пары «ключ-значение»."
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:83
-#, fuzzy
 msgid "To define a key and give it an item count, use [code]\"item name\" : number[/code]."
-msgstr "Чтобы определить ключ и задать ему количество предметов, используйте [code]«название предмета» : число[/code]."
+msgstr "Чтобы определить ключ и задать ему количество предметов, используйте [code]\"название предмета\" : число[/code]."
 
 #. TRANSLATORS: Practice title
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:110
@@ -6140,13 +6135,11 @@ msgstr "Игрок может поднять предмет с пола или �
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:110
-#, fuzzy
 msgid "You can access the value in the [code]inventory[/code] dictionary by using [code]inventory[item_name][/code]"
 msgstr "Вы можете получить доступ к значению в словаре [code]inventory[/code], используя [code]inventory[item_name][/code]"
 
 #. TRANSLATORS: Practice hint
 #: course/lesson-25-creating-dictionaries/lesson.bbcode:110
-#, fuzzy
 msgid "Remember to add [code]amount[/code] to the value. You can do this directly with [code]+=[/code]"
 msgstr "Не забудьте добавить [code]amount[/code] к значению. Это можно сделать напрямую с помощью [code]+=[/code]"
 
