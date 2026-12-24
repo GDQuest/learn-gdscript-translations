@@ -9,15 +9,15 @@ msgstr ""
 "Project-Id-Version: Learn GDScript From Zero\n"
 "Report-Msgid-Bugs-To: https://github.com/GDQuest/learn-gdscript\n"
 "POT-Creation-Date: 2026-01-21 11:55+0100\n"
-"PO-Revision-Date: 2026-09-15 20:20+0000\n"
-"Last-Translator: QWERTYUIOP733 <sgsy_0813152546728@qq.com>\n"
+"PO-Revision-Date: 2026-12-24 09:51+0000\n"
+"Last-Translator: U0H1 <u0h1@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/projects/learn-gdscript-from-zero/supplementary/zh_Hans/>\n"
 "Language: zh_Hans\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.10.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: Babel 2.10.3\n"
 
 #: script_checking/error_database.csv
@@ -30,72 +30,71 @@ msgstr "错误建议"
 
 #: script_checking/error_database.csv
 msgid "You get this error when:"
-msgstr ""
+msgstr "你会得到这个错误消息，当你："
 
 #: script_checking/error_database.csv
 msgid "[ul]"
-msgstr ""
+msgstr "[ul]"
 
 #: script_checking/error_database.csv
 msgid "You write a function inside another function."
-msgstr ""
+msgstr "你将函数写在另一个函数体内部。"
 
 #: script_checking/error_database.csv
 msgid "You write a piece of code that calculates a value, but that value is not used or assigned to a variable."
-msgstr ""
+msgstr "你写了一个产生运算结果的代码片段，但是结果值没有被使用或赋值给变量。"
 
 #: script_checking/error_database.csv
 msgid "[/ul]"
-msgstr ""
+msgstr "[/ul]"
 
 #: script_checking/error_database.csv
 msgid "The error means that you have a piece of code that's not having any effect because it is not used or placed in the correct context."
-msgstr ""
+msgstr "这个错误意味着你有一个无效的代码片段，因为它没有被使用于或放置在正确的位置。"
 
 #: script_checking/error_database.csv
 msgid "If you wrote a function inside of another function, extract the inner function, place it later in your code, and remove the indentation."
-msgstr ""
+msgstr "如果你将函数编写在另一个函数体内部，请提取该内部函数，放置在你代码的后续位置，并且移除它的缩进。"
 
 #: script_checking/error_database.csv
 msgid "If you wrote some conditions or a piece of code that is meant to produce a value, make sure to store the result in a variable or use it in an [code]if[/code] statement or something that will use the value."
-msgstr ""
+msgstr "如果你编写了一些条件判断代码，或者一个用于产生某个值的代码片段，确保将结果值存储在变量中，也可以将其用在[code]if[/code]语句或其他能用这个值的结构里。"
 
 #: script_checking/error_database.csv
-#, fuzzy
 msgid "You get this error when you use the result of a function that doesn't return a value."
-msgstr "当您使用 GDScript 无法识别的特殊字符时，就会出现此错误。"
+msgstr "当你使用一个没有返回值的函数结果时，就会出现此错误。"
 
 #: script_checking/error_database.csv
 msgid "Some functions only do an action, like [code]rotate()[/code] or [code]move_local_x()[/code]. These functions return no result, so there is no value to use in a calculation or to store in a variable."
-msgstr ""
+msgstr "有些函数仅仅执行某个操作，就像[code]rotate()[/code] 或 [code]move_local_x()[/code]。这类函数没有返回值，所以没有值可以被用于运算或存储在变量中。"
 
 #: script_checking/error_database.csv
 msgid "For example, if you write [code]rotate(2) * delta[/code], you are asking Godot to multiply the result of [code]rotate(2)[/code] by [code]delta[/code]. But [code]rotate()[/code] doesn't return any result; it only rotates a sprite. So there is nothing to multiply by delta and you get this error."
-msgstr ""
+msgstr "举个例子，如果你写下[code]rotate(2) * delta[/code]，你在要求Godot将 [code]rotate(2)[/code] 乘以 [code]delta[/code]。但是[code]rotate()[/code]函数并不返回任何结果，它仅仅执行旋转精灵的操作。所以没有任何东西在和delta相乘，你就收到了这个报错。"
 
 #: script_checking/error_database.csv
 msgid "To solve this problem, you need to use a function that returns a value in your code or make the calculation somewhere else without using the result of a function call."
-msgstr ""
+msgstr "要解决这个问题，你需要在你的代码里使用一个有返回值的函数，或者在别的地方进行不需要使用函数调用结果的运算。"
 
 #: script_checking/error_database.csv
 msgid "For example, instead of writing [code]rotate(2) * delta[/code], you would write [code]rotate(2 * delta)[/code]."
-msgstr ""
+msgstr "举个例子，你不使用[code]rotate(2) * delta[/code]，而是使用 [code]rotate(2 * delta)[/code]。"
 
 #: script_checking/error_database.csv
 msgid "If you're not sure if a function returns a value, check the code reference."
-msgstr ""
+msgstr "如果你不确定一个函数是否有返回值，可以查阅参考代码。"
 
 #: script_checking/error_database.csv
 msgid "You get this error when you put parentheses [code]()[/code] after a variable, as if you were calling a function."
-msgstr ""
+msgstr "当你就像调用函数那样在变量后加上符号[code]()[/code] ，就会得到这个错误信息。"
 
 #: script_checking/error_database.csv
 msgid "The parentheses tell Godot to call that name as a function. The problem is that the variable holds a value like a number, a string, part of a vector, etc., and not a function, so you cannot call it as a function."
-msgstr ""
+msgstr "圆括号告诉Godot要将这个名称作为函数来调用。问题是，该变量存储一个值，比如数字、字符串、向量的分量...等，不是一个函数，所以你不能把它当函数来调用。"
 
 #: script_checking/error_database.csv
 msgid "For example, [code]position.x[/code] is a [code]float[/code]. Writing [code]position.x()[/code] makes Godot try to call a function named [code]x[/code]."
-msgstr ""
+msgstr "举个例子， [code]position.x[/code] 是一个 [code]float[/code]类型。写 [code]position.x()[/code]会让Godot尝试调用一个名为 [code]x[/code]的函数。"
 
 #: script_checking/error_database.csv
 msgid "Look at the name right before the parentheses in the error message, and remove those parentheses."
